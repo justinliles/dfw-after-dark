@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:5df4ad79a60e3afab03e4e5f8d7ca0605d757f1e",
+    "type": "technology",
+    "date": "2026-11-29T15:39:05Z",
+    "title": "Keep the homepage shortlist consistent",
+    "description": "Align dynamic and static highlights to three cards; calculate the visible count and attach the surprise picker even when cards are pre-rendered.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/5df4ad79a60e3afab03e4e5f8d7ca0605d757f1e"
+  },
+  {
     "id": "added:309551a939b123e7b77f072dc0b8dc9196df9036:dallas-boho-market-2026-12-05",
     "type": "added",
     "date": "2026-11-29T15:38:40+00:00",
