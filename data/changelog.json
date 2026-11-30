@@ -1,5 +1,405 @@
 [
   {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-elvis-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Elvis Christmas Special — Kraig Parker",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/elvis-christmas-special-starring-kraig-parker/41905/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-holiday-caravan-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Holiday Caravan — Festive Photos & Activities",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/coca%E2%80%91cola-holiday-caravan-at-gaylord-texan-resort/42487/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-judy-pie-gingerbread-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Hanukkah Gingerbread House Decorating",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/gingerbread-house-decorating/42515/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-mrs-claus-storytime-2026-12-05",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Mrs. Claus Storytime at Settlement to City Museums",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/mrs-claus-storytime-at-settlement-to-city-museums/42538/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-mrs-claus-storytime-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Mrs. Claus Storytime at Settlement to City Museums",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/mrs-claus-storytime-at-settlement-to-city-museums/42538/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-train-show-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Train-A-Palooza Christmas Model Train Show",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/train-a-palooza-christmas-model-train-show/42023/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-history-museum-2026-12-05",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Collin County History Museum — Extended Holiday Hours",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.collincountyhistorymuseum.org/upcoming-events.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-history-museum-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Collin County History Museum — Extended Holiday Hours",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.collincountyhistorymuseum.org/upcoming-events.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-holiday-homes-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "53rd Holiday Tour of Homes",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.chestnutsquare.org/events-tours/53rd-holiday-tour-of-homes",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-assembly-lights-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-dark-hour-winter-market-2026-12-05",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Dark Hour Winter Market & Toy Drive",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/dark-hour-winter-market-toy-drive",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-deerfield-lights-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Deerfield Holiday Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-farmstead-lights-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Lights on the Farmstead",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/lights-on-the-farm-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-paint-your-home-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Paint Your Home — Guided Art Workshop",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/paint-your-home-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-shopping-days-2026-12-05",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Shopping Days Christmas Edition",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/plano_event_center",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "added:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-shopping-days-2026-12-06",
+    "type": "added",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Shopping Days Christmas Edition",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/plano_event_center",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:dallas-arboretum-day-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Holiday at the Arboretum — Sunday Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:dallas-arboretum-night-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Holiday at the Arboretum — Sunday Night Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:dallas-city-rink-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "City Rink — Sunday Downtown Ice Skating",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://cityrink.culturemap.com/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:dallas-floral-candles-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Floral Candles Workshop — Seasonal Garden Scents",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/floral-candles-workshop-2/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:dallas-zoo-lights-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Dallas Zoo Lights — Sunday Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallaszoo.com/event/lights/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:fortworth-artists-sunday-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Artists Sunday — Fort Worth Galleries and Makers",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://www.fortworth.com/event/artists-sunday/43389/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:fortworth-jubilee-scrooge-sun-mat-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "If Scrooge Was a Brother — Sunday Matinee",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://www.jubileetheatre.org/scrooge",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-hometown-exhibit-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Hometown Christmas Exhibit — Historic Grapevine",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/christmas-capital-of-texas/north-pole-neighborhood/hometown-christmas-exhibit/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-loteria-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Lotería — Illustrated Card Game",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.harvesthall.com/events/grapevine/lotera",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-peace-rink-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Peace Plaza Ice Rink — Sunday Sessions",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/peace-plaza-ice-rink/42324/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-rudolph-gift-escape-2026-11-23",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Rudolph's Gift — Holiday Escape Room",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/rudolphs-gift/42387/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:grapevine-sinatra-tribute-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "A Frank Sinatra Christmas Tribute — Live Band",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-frank-sinatra-christmas-tribute-presented-by-tribute-masters/41903/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-dksc-soccer-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "DKSC Thanksgiving Showcase — Sunday Spectator Day",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.visitmckinney.com/events/dksc-thanksgiving-showcase-qdagpi03",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-farmhouse-shop-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "FarmHouse Fresh — Sunday Shop",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.visitmckinney.com/events/farmhouse-fresh-animal-sanctuary-black-friday-event-1fhibutx",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-home-for-holidays-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Home for the Holidays — Sunday on the Square",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.visitmckinney.com/events/home-for-the-holidays-e2o7wedu",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:mckinney-pottery-wheel-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Come Clay with Me — Sunday Pottery Wheel",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.visitmckinney.com/events/come-clay-with-me-pottery-experience-hkwhe2xp",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-assembly-lights-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Holiday Lights at Assembly Park — Sunday",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-fluid-art-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Fluid Art Workshop — Sunday Painting",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/fluid-art-workshop-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-legacy-runclub-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Legacy West Run or Walk Club — Sunday",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/legacy-west-run-club-at-nike-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-macarons-class-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "The Art of French Macarons — Hands-on Dessert Class",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/the-art-of-french-macarons-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-mistletoe-mall-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Mistletoe Mall — Sunday Local Maker Pop-Ups",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/legacy-west-mistletoe-mall-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-paw-patrol-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "PAW Patrol Rescue Pups — Sunday Immersive Experience",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/paw-patrol-rescue-pups-an-immersive-experience",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:plano-shop-small-passport-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Brickstreet Collection — Shop Small Passport",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/brickstreet-collection-a-shop-small-passport-adventure",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
+    "id": "removed:dffdbf07a250ef229aad01f517f47a0a5d4b445b:richardson-nutcracker-2026-11-29",
+    "type": "removed",
+    "date": "2026-11-30T15:58:06+00:00",
+    "title": "Chamberlain Ballet — The Nutcracker Sunday Matinee",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Richardson",
+    "url": "https://events.visitplano.com/event/chamberlain-ballet-presents-the-nutcracker-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dffdbf07a250ef229aad01f517f47a0a5d4b445b"
+  },
+  {
     "id": "tech:5df4ad79a60e3afab03e4e5f8d7ca0605d757f1e",
     "type": "technology",
     "date": "2026-11-29T15:39:05Z",
