@@ -647,3 +647,7 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 
 /* Keep all six discovery destinations usable on narrow screens. */
 @media(max-width:820px){.site-nav{display:flex;flex-wrap:wrap;row-gap:2px;column-gap:12px}.site-nav a{font-size:12px;white-space:nowrap}.top{height:auto;min-height:68px;padding-block:10px}}
+
+/* Community and advertising entry points shared across the site. */
+.intake-footer-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-block:.45rem .8rem}
+.intake-footer-links a{font-weight:700;text-underline-offset:.2em}

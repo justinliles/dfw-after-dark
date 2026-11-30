@@ -21,7 +21,7 @@ const active = [...unique.values()].sort((a,b)=>Date.parse(a.start)-Date.parse(b
 const eventDir = path.join(root,'event');
 fs.mkdirSync(eventDir,{recursive:true});
 const keep = new Set();
-const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html'];
+const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/'];
 function dateLabel(e) {
  const d = new Date(e.start);
  if (dayKey(d)<today && dayKey(new Date(e.end))>=today) {
@@ -70,7 +70,7 @@ body.event-detail-page{margin:0;max-width:100%;overflow-x:clip;background:#142a3
 .event-detail-page .event-title{font-size:clamp(2rem,10vw,2.8rem);line-height:1.12;letter-spacing:-.025em;margin:.8rem 0 1.5rem}
 .event-detail-page .event-cta{width:100%}
 }
-</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · Hours: See organizer':''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main></body></html>`;
+</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · Hours: See organizer':''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer></body></html>`;
  fs.writeFileSync(path.join(eventDir,slug),html);
 }
 for(const filename of fs.readdirSync(eventDir)) {
