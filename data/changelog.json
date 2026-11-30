@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:ac5a376052064d4f48ed24c5c51f3f5963c05704",
+    "type": "technology",
+    "date": "2026-11-30T16:51:56+00:00",
+    "title": "Document DFW intake forms and CultureMap discovery in changelog",
+    "description": "Website files updated: changelog.html, how-it-works.html, index.html, mood.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ac5a376052064d4f48ed24c5c51f3f5963c05704"
+  },
+  {
     "id": "technology:7b945b7bfcdaad1074e9ac5437a6747ad3b264e7",
     "type": "technology",
     "date": "2026-11-30T16:51:22Z",
