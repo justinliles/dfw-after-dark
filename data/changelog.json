@@ -1,5 +1,205 @@
 [
   {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:addison-aglow-2026-12-05",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Addison Aglow",
+    "description": "Added to the upcoming events feed",
+    "area": "Addison",
+    "url": "https://www.addisontx.gov/Events-directory/2026-Events/Addison-Aglow",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:dallas-tbt-nutcracker-2026-12-03-1900",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Texas Ballet Theater — The Nutcracker",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:dallas-tbt-nutcracker-2026-12-04-2000",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Texas Ballet Theater — The Nutcracker",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:dallas-tbt-nutcracker-2026-12-05-1400",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Texas Ballet Theater — The Nutcracker",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:dallas-tbt-nutcracker-2026-12-05-2000",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Texas Ballet Theater — The Nutcracker",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:dallas-tbt-nutcracker-2026-12-06-1400",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Texas Ballet Theater — The Nutcracker",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:grapevine-drone-show-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Merry & Bright Drone Show",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://gograpevine.com/event/merry-bright-drone-show/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:grapevine-muppet-carol-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "The Muppet Christmas Carol (1992)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/the-muppet-christmas-carol-%281992%29/42079/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:mckinney-farmers-market-2026-12-05",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "McKinney Farmers Market",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.chestnutsquare.org/farmers-market",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:mckinney-holiday-tea-2026-12-06",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Holiday Tea & Mansion Tour",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.visitmckinney.com/events/holiday-tea-and-luncheon-0169xuyj",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-assembly-lights-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-deerfield-lights-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Deerfield Holiday Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-menorah-lighting-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Chanukah Menorah Lighting & Live Music",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.legacywest.com/eventcalendar/legacy-west-north-pole-chanukah-menorah-lighting",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-wood-cutout-ornaments-2026-12-04",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Wood Cutout Ornament Workshop",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4438380/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "added:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-wooden-ornaments-2026-12-07",
+    "type": "added",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Round Wooden Ornament Workshop",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4438369/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "removed:101051451bd025a5fbc1722975dcb3a758b6b56d:grapevine-christmas-carol-2026-11-30",
+    "type": "removed",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "A Christmas Carol (1951) — Classic Cinema",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-christmas-carol-%281951%29/42077/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "removed:101051451bd025a5fbc1722975dcb3a758b6b56d:grapevine-peace-rink-2026-11-30",
+    "type": "removed",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Peace Plaza Ice Rink — Monday Sessions",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/peace-plaza-ice-rink/42324/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "removed:101051451bd025a5fbc1722975dcb3a758b6b56d:grapevine-places-within-us-nov10",
+    "type": "removed",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "The Places Within Us — Art Exhibition",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/the-places-within-us-art-exhibit/42471/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "removed:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-assembly-lights-2026-11-30",
+    "type": "removed",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Holiday Lights at Assembly Park — Monday",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
+    "id": "removed:101051451bd025a5fbc1722975dcb3a758b6b56d:plano-fluid-art-2026-11-30",
+    "type": "removed",
+    "date": "2026-12-01T15:54:43+00:00",
+    "title": "Fluid Art Workshop — Monday",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/fluid-art-workshop-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/101051451bd025a5fbc1722975dcb3a758b6b56d"
+  },
+  {
     "id": "tech:ac5a376052064d4f48ed24c5c51f3f5963c05704",
     "type": "technology",
     "date": "2026-11-30T16:51:56+00:00",
