@@ -1,5 +1,45 @@
 [
   {
+    "id": "added:91d2561e005640277f60d480617a5007b581e33d:dallas-stomping-ground-drawing-room-2026-12-05",
+    "type": "added",
+    "date": "2026-12-02T22:10:23+00:00",
+    "title": "The Drawing Room — Improvised Regency Play",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://stompinggroundcomedy.org/calendar/the-drawing-room-an-improvised-regency-play-8/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/91d2561e005640277f60d480617a5007b581e33d"
+  },
+  {
+    "id": "added:91d2561e005640277f60d480617a5007b581e33d:dallas-stomping-ground-youth-improv-2026-12-05",
+    "type": "added",
+    "date": "2026-12-02T22:10:23+00:00",
+    "title": "Youth Improv House Team Show",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://stompinggroundcomedy.org/calendar/youth-improv-house-team-show-3/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/91d2561e005640277f60d480617a5007b581e33d"
+  },
+  {
+    "id": "added:91d2561e005640277f60d480617a5007b581e33d:fortworth-casa-johnny-mathis-2026-12-03",
+    "type": "added",
+    "date": "2026-12-02T22:10:23+00:00",
+    "title": "The Music of Johnny Mathis",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://secure.casamanana.org/johnnymathis/3152",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/91d2561e005640277f60d480617a5007b581e33d"
+  },
+  {
+    "id": "added:91d2561e005640277f60d480617a5007b581e33d:fortworth-critical-role-2026-12-03",
+    "type": "added",
+    "date": "2026-12-02T22:10:23+00:00",
+    "title": "Critical Role Live — Echoes of Exandria",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://ariatarena.com/event/2026-12-3-critical-role/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/91d2561e005640277f60d480617a5007b581e33d"
+  },
+  {
     "id": "added:2b00fc159d776673a3783be3e6ba932d6ff68f11:dallas-dso-muppet-carol-2026-12-04",
     "type": "added",
     "date": "2026-12-02T22:04:01+00:00",
