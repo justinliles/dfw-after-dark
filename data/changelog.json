@@ -1,5 +1,13 @@
 [
   {
+    "id": "technology:publisher-daily-dfw-2026-12-02",
+    "type": "technology",
+    "date": "2026-12-02T18:33:11+00:00",
+    "title": "New discovery publisher: Daily DFW",
+    "description": "Added Daily DFW’s events calendar as a discovery source for community and ticketed events. Before a lead appears in the guide, we verify details with the organizer, venue or ticket issuer and remove duplicates.",
+    "url": "https://www.dailydfw.com/events"
+  },
+  {
     "id": "added:d1602230ea0c0d5d7981aa50458ae8ce5f9f6f35:addison-vitruvian-havana-2026-12-05",
     "type": "added",
     "date": "2026-12-02T15:36:50+00:00",

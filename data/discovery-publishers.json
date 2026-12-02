@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "publishers": [
+    {
+      "id": "culturemap-dallas",
+      "name": "CultureMap Dallas",
+      "url": "https://dallas.culturemap.com/events/",
+      "mode": "editorial-discovery",
+      "requiresOrganizerVerification": true
+    },
+    {
+      "id": "daily-dfw",
+      "name": "Daily DFW",
+      "url": "https://www.dailydfw.com/events",
+      "mode": "editorial-discovery",
+      "requiresOrganizerVerification": true
+    }
+  ]
+}
