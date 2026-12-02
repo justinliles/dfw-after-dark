@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:4522a5ad79e294b3125f57a7ba7a3400b042f9ec",
+    "type": "technology",
+    "date": "2026-12-02T23:38:19+00:00",
+    "title": "Connect Saved Plans, event attribution, and the DFW visitor guide",
+    "description": "Website files updated: app.js, changelog.html, how-it-works.html, index.html, mood.html, mood.js, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/4522a5ad79e294b3125f57a7ba7a3400b042f9ec"
+  },
+  {
     "id": "added:91d2561e005640277f60d480617a5007b581e33d:dallas-stomping-ground-drawing-room-2026-12-05",
     "type": "added",
     "date": "2026-12-02T22:10:23+00:00",
