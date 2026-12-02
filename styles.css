@@ -651,3 +651,21 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 /* Community and advertising entry points shared across the site. */
 .intake-footer-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-block:.45rem .8rem}
 .intake-footer-links a{font-weight:700;text-underline-offset:.2em}
+
+/* Saved plans, exact source credits and visitor guide. */
+.dfw-event-extras{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem .85rem;margin-block-start:.75rem;min-width:0}
+.dfw-source{display:block;max-width:100%;font-size:.83rem;line-height:1.5;color:inherit;overflow-wrap:anywhere}
+.dfw-source a{text-underline-offset:.2em;color:inherit}
+.dfw-favorite{font:inherit;font-size:.88rem;font-weight:700;padding:.55rem .8rem;min-height:44px;border:1px solid currentColor;border-radius:999px;cursor:pointer;background:transparent;color:inherit}
+.dfw-favorite[aria-pressed="true"]{background:#eae998;color:#102b36}
+.dfw-favorite:focus-visible,.dfw-source a:focus-visible,.how-jumps a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.dfw-saved-card,.dfw-guide-card{padding:clamp(1rem,3vw,1.55rem);border:1px solid currentColor;border-radius:1rem;min-width:0;overflow-wrap:anywhere}
+.dfw-saved-card{margin-block:.75rem}
+.dfw-guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.dfw-guide-card{scroll-margin-top:6rem}
+.dfw-guide-card h3{margin:.45rem 0}
+.how-jumps{margin:1.25rem 0;display:flex;flex-wrap:wrap;gap:.5rem}
+@media(max-width:680px){.dfw-guide-grid{grid-template-columns:minmax(0,1fr)}}
+
+.search-hit>.dfw-event-extras{grid-column:1/-1;margin-top:0}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}

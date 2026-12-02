@@ -5,7 +5,6 @@
   'use strict';
 
   const TZ = 'America/Chicago';
-  const SAVE_KEY = 'dfw-after-dark-saves';
   const WINDOW_DAYS = 7;
   const DEFAULT_DURATION_MS = 3 * 60 * 60 * 1000;
 
@@ -21,22 +20,14 @@
 
   const state = {
     events: [], places: [],
-    day: 'all', category: 'all', area: 'all', q: '', savedOnly: false,
-    page: 1, pageSize: 6, saved: loadSaves()
+    day: 'all', category: 'all', area: 'all', q: '', savedOnly: new URLSearchParams(location.search).get('saved') === '1',
+    page: 1, pageSize: 6
   };
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const icon = (name) => `<svg class="ico" aria-hidden="true"><use href="#i-${name}"/></svg>`;
   const isHttps = (u) => typeof u === 'string' && /^https:\/\//i.test(u);
-
-  /* ---------- storage ---------- */
-  function loadSaves() {
-    try { return new Set(JSON.parse(localStorage.getItem(SAVE_KEY) || '[]')); } catch { return new Set(); }
-  }
-  function persistSaves() {
-    try { localStorage.setItem(SAVE_KEY, JSON.stringify([...state.saved])); } catch { /* private mode: saves last for this visit */ }
-  }
 
   /* ---------- time ---------- */
   const fmt = (opts, locale = 'en-US') => new Intl.DateTimeFormat(locale, { timeZone: TZ, ...opts });
@@ -118,7 +109,7 @@
     if (skip !== 'day' && state.day !== 'all' && !e._keys.includes(state.day)) return false;
     if (skip !== 'category' && state.category !== 'all' && e.category !== state.category) return false;
     if (state.area !== 'all' && e.area !== state.area) return false;
-    if (state.savedOnly && !state.saved.has(e.id)) return false;
+    if (state.savedOnly && !window.DFWSaved.has(e.id)) return false;
     if (state.q && ![e.title, e.venue, e.area, e.description, e.category].join(' ').toLowerCase().includes(state.q)) return false;
     return true;
   }
@@ -191,7 +182,7 @@
   }
 
   function renderSavedBadge() {
-    const n = state.events.filter((e) => state.saved.has(e.id)).length;
+    const n = state.events.filter((e) => window.DFWSaved.has(e.id)).length;
     const b = $('savedCount');
     b.hidden = n === 0;
     b.textContent = n;
@@ -212,8 +203,8 @@
   }
 
   function ticket(e, big = false) {
-    const saved = state.saved.has(e.id);
-    const details = isHttps(e.url) ? `<a class="btn primary" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Details &amp; tickets ${icon('out')}</a>` : '';
+    const saved = window.DFWSaved.has(e.id);
+    const details = isHttps(e.url) ? `<a class="btn primary" href="/event/${encodeURIComponent(e.id)}.html">Event details ${icon('out')}</a>` : '';
     const directions = e.address ? `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.address)}" target="_blank" rel="noopener noreferrer">${icon('nav')}Directions</a>` : '';
     return `<article class="ticket${big ? ' big' : ''}" data-id="${esc(e.id)}" style="--cat:${catColor(e.category)}">
       <div class="stub">${stubFor(e)}</div>
@@ -228,6 +219,7 @@
         </div>
         <p class="desc">${esc(e.description)}</p>
         <div class="actions">${details}${directions}<button type="button" class="btn" data-ics="${esc(e.id)}">${icon('cal')}Add to calendar</button></div>
+        ${window.DFWSaved.source(e)}
       </div>
     </article>`;
   }
@@ -374,6 +366,7 @@
   function refreshListOnly() { state.page = 1; renderHero(); renderDays(); renderChips(); renderSavedBadge(); renderList(); }
 
   function bind() {
+    document.addEventListener('dfw-saves-changed', () => { if(state.events.length) {renderHero();renderSavedBadge();renderList();} });
     $('pagination')?.addEventListener('click', ev => {
       const target = ev.target.closest('[data-page]');
       if (!target) return;
@@ -403,9 +396,9 @@
       const save = ev.target.closest('[data-save]');
       if (save) {
         const id = save.dataset.save;
-        state.saved.has(id) ? state.saved.delete(id) : state.saved.add(id);
-        persistSaves();
-        renderHero(); renderSavedBadge(); renderList();
+        const e = state.events.find(item => item.id === id);
+        if (e) window.DFWSaved.set(e, !window.DFWSaved.has(id));
+        document.querySelector(`[data-save="${CSS.escape(id)}"]`)?.focus({preventScroll:true});
         return;
       }
       const cal = ev.target.closest('[data-ics]');

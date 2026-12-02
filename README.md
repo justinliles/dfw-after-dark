@@ -9,7 +9,7 @@ A static, mobile-first DFW events guide: rolling seven-day events, interactive m
 ## One-time publication
 
 1. Create GitHub repository **justinliles/dfw-after-dark** and upload this directory's *contents* to its default branch (not the enclosing `dfw-after-dark/` folder).
-2. In Netlify, open the existing project **dfw-after-dark** in Curematics team and link the GitHub repository for continuous deployment. Publish directory is repo root `.`; build command is blank (see `netlify.toml`).
+2. In Netlify, open the existing project **dfw-after-dark** in Curematics team and link the GitHub repository for continuous deployment. Publish directory is repo root `.`; build command is `node scripts/build-event-pages.cjs` (see `netlify.toml`).
 3. Verify first production deploy shows events, map and links. Check next scheduled ChatGPT run writes a new `data/events.json` commit and triggers the Netlify deployment. Until verified, do not claim the website is auto-updating.
 
 ## ChatGPT daily publishing contract
@@ -47,3 +47,9 @@ The public-facing brand is **Out & About DFW** (tagline: **Less scrolling. More 
 - `search.html` is a separate text-first, Google-style search experience. `discover.js` reads the same GitHub-published `data/events.json` file and returns compact clickable titles, dates, venues and descriptions, 12 per results page.
 - "I'm Feeling Lucky" uses only events actually found in the live feed and displays an event choice rather than inventing one. Homepage lucky uses the week's featured/curated listings; search lucky honors matching results when possible.
 - The daily ChatGPT research and publishing contract, data files, domain and no-API-key architecture are unchanged.
+
+## Visitor-facing release checklist
+
+Every change to discovery, sources, favoriting, search, privacy or another visitor workflow must review `how-it-works.html` for accuracy and add an explicit Technology entry to `data/changelog.json`. Update the guide when behavior changes, and verify both pages on the same published Netlify deploy. Do not count Technology updates as event-feed changes. Exercise the changed workflow in a desktop and a phone-width browser before calling the release complete.
+
+The daily feed's existing `url` remains the verified event-detail fallback. When known, record an exact HTTPS `sourceUrl` and `sourceName`, separate verified `ticketUrl`, and the exact `discoveryUrl` with `discoveryPublisher`. Never substitute a generic publisher homepage for the exact event or infer a ticket vendor from the discovery publisher. Preserve existing fields for carried-forward listings.

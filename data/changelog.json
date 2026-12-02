@@ -11230,5 +11230,13 @@
     "date": "2026-11-08T19:14:55Z",
     "title": "The first homepage",
     "description": "Launched the website with its homepage published from the correct GitHub repository path."
+  },
+  {
+    "id": "technology:dfw-saved-plans-source-guide-2026-12-02",
+    "type": "technology",
+    "date": "2026-12-02T23:37:09.770Z",
+    "title": "Saved Plans, exact event sources, and a refreshed visitor guide",
+    "description": "Save events across the guide with no account, revisit upcoming or past plans in this browser, and open the exact credited event listing or a separately verified ticket link. The updated How It Works guide covers daily curation, publishers, search, Mood Finder, privacy and the changelog.",
+    "url": "https://dfwdaily.midnightmeta.dev/how-it-works.html"
   }
 ]

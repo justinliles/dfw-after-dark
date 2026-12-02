@@ -100,9 +100,9 @@
     const day=e._startKey<today?today:e._startKey;
     const dateLabel=fmt(toNoon(day),{weekday:'short',month:'short',day:'numeric'});
     const hours=e.timeTBD?'Hours: See organizer':e._startKey!==e._endKey?'Multi-day event; check daily hours':fmt(e._start,{hour:'numeric',minute:'2-digit'});
-    const details='<a href="'+esc(e.url)+'" target="_blank" rel="noopener noreferrer">Event details ↗</a>';
+    const details='<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a>';
     const directions=e.address?'<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.address)+'" target="_blank" rel="noopener noreferrer">Directions ↗</a>':'';
-    return '<article class="mood-result-card"><div class="mood-result-number">'+String(n+1).padStart(2,'0')+'</div><div class="mood-result-main"><span class="mood-result-category">'+esc(e.category||'Local experience')+'</span><h3>'+esc(e.title)+'</h3><p class="mood-result-why">'+esc(why(e,p))+'</p><p class="mood-result-detail">'+esc(dateLabel)+' · '+esc(hours)+' · '+esc(e.venue||'Venue details')+', '+esc(e.area||'DFW')+'</p><p>'+esc(e.description||'Check the organizer for the full details.')+'</p><p class="mood-price">'+esc(e.price||'Price: See organizer')+'</p><div class="mood-links">'+details+directions+'</div></div></article>';
+    return '<article class="mood-result-card"><div class="mood-result-number">'+String(n+1).padStart(2,'0')+'</div><div class="mood-result-main" data-dfw-event="'+esc(e.id)+'"><span class="mood-result-category">'+esc(e.category||'Local experience')+'</span><h3>'+esc(e.title)+'</h3><p class="mood-result-why">'+esc(why(e,p))+'</p><p class="mood-result-detail">'+esc(dateLabel)+' · '+esc(hours)+' · '+esc(e.venue||'Venue details')+', '+esc(e.area||'DFW')+'</p><p>'+esc(e.description||'Check the organizer for the full details.')+'</p><p class="mood-price">'+esc(e.price||'Price: See organizer')+'</p><div class="mood-links">'+details+directions+'</div></div></article>';
   }
   function render(){
     if(!selections)return;

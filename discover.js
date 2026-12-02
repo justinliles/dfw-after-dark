@@ -21,10 +21,10 @@ function valid(e){
 let events=[];
 function textFor(e){return [e.title,e.venue,e.area,e.category,e.description,e.price].join(' ').toLowerCase()}
 function details(e){
- return '<a href="'+escape(e.url)+'" target="_blank" rel="noopener noreferrer">Details ↗</a>';
+ return '<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a>';
 }
 function luckyCard(e){
- return '<div class="lucky-note"><span>✦ YOUR SURPRISE PICK</span><h3>'+escape(e.title)+'</h3><p>'+escape(pretty(e))+' · '+escape(time(e))+' · '+escape(e.venue)+' · '+escape(e.area)+'</p><p>'+escape(e.description)+'</p>'+details(e)+'</div>';
+ return '<div class="lucky-note" data-dfw-event="'+escape(e.id)+'"><span>✦ YOUR SURPRISE PICK</span><h3>'+escape(e.title)+'</h3><p>'+escape(pretty(e))+' · '+escape(time(e))+' · '+escape(e.venue)+' · '+escape(e.area)+'</p><p>'+escape(e.description)+'</p>'+details(e)+'</div>';
 }
 function pick(pool){if(!pool.length)return null;const candidates=pool.filter(e=>e.featured);const arr=candidates.length?candidates:pool;let i=0;try{const n=new Uint32Array(1);crypto.getRandomValues(n);i=n[0]%arr.length}catch{i=Math.floor(Math.random()*arr.length)}return arr[i]}
 function home(){
@@ -36,7 +36,7 @@ function home(){
  const preRendered=list.children.length>0 && list.dataset.prerendered==='true';
  const count=preRendered?list.querySelectorAll('.home-pick').length:sample.length;
  status.textContent=events.length?events.length+' upcoming listings · '+count+' handpicked highlights':'No upcoming listings right now';
- if(!preRendered) list.innerHTML=sample.length?sample.map(e=>'<article class="home-pick"><span class="home-pick-date">'+escape(pretty(e))+' · '+escape(time(e))+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.venue)+' · '+escape(e.area)+'</p><p>'+escape(e.description||'')+'</p>'+details(e)+'</article>').join(''):'<p class="home-muted">Nothing scheduled right now. Browse the anytime destinations on the Events page.</p>';
+ if(!preRendered) list.innerHTML=sample.length?sample.map(e=>'<article class="home-pick" data-dfw-event="'+escape(e.id)+'"><span class="home-pick-date">'+escape(pretty(e))+' · '+escape(time(e))+'</span><h3>'+escape(e.title)+'</h3><p>'+escape(e.venue)+' · '+escape(e.area)+'</p><p>'+escape(e.description||'')+'</p>'+details(e)+'</article>').join(''):'<p class="home-muted">Nothing scheduled right now. Browse the anytime destinations on the Events page.</p>';
  if(lucky)lucky.addEventListener('click',()=>{const e=pick(events);box.hidden=false;box.innerHTML=e?luckyCard(e):'<p>No upcoming events to choose from yet.</p>';box.scrollIntoView({behavior:'smooth',block:'nearest'})});
 }
 function search(){
@@ -58,7 +58,7 @@ function search(){
    const slice=arr.slice((page-1)*SIZE,page*SIZE);
    count.textContent=arr.length+' matching events';
    q('#result-heading').textContent=input.value.trim()?'Results for “'+input.value.trim()+'”':'Explore this week';
-   results.innerHTML=slice.length?slice.map(e=>'<article class="search-hit"><div class="search-hit-date">'+escape(pretty(e))+'<small>'+escape(time(e))+'</small></div><div><a class="search-title" href="'+escape(e.url)+'" target="_blank" rel="noopener noreferrer">'+escape(e.title)+'</a><p>'+escape(e.venue)+' · '+escape(e.area)+' · '+escape(e.category)+'</p><p>'+escape(e.description||'')+'</p></div><a class="search-arrow" href="'+escape(e.url)+'" target="_blank" rel="noopener noreferrer" aria-label="View '+escape(e.title)+'">↗</a></article>').join(''):'<p class="search-empty">No verified events match. Try a different keyword or day.</p>';
+   results.innerHTML=slice.length?slice.map(e=>'<article class="search-hit" data-dfw-event="'+escape(e.id)+'"><div class="search-hit-date">'+escape(pretty(e))+'<small>'+escape(time(e))+'</small></div><div><a class="search-title" href="/event/'+encodeURIComponent(e.id)+'.html">'+escape(e.title)+'</a><p>'+escape(e.venue)+' · '+escape(e.area)+' · '+escape(e.category)+'</p><p>'+escape(e.description||'')+'</p></div><a class="search-arrow" href="/event/'+encodeURIComponent(e.id)+'.html" aria-label="View '+escape(e.title)+'">↗</a></article>').join(''):'<p class="search-empty">No verified events match. Try a different keyword or day.</p>';
    pagination.innerHTML=arr.length>SIZE?'<button type="button" data-step="-1" '+(page===1?'disabled':'')+'>← Previous</button><span>Page '+page+' of '+pages+'</span><button type="button" data-step="1" '+(page===pages?'disabled':'')+'>Next →</button>':'';
  }
  pagination.addEventListener('click',ev=>{const el=ev.target.closest('[data-step]');if(!el)return;page+=Number(el.dataset.step);draw();q('#search-results').scrollIntoView()});
