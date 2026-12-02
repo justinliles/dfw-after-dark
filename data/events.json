@@ -380,6 +380,40 @@
     "timeTBD": true
   },
   {
+    "id": "fortworth-critical-role-2026-12-03",
+    "title": "Critical Role Live — Echoes of Exandria",
+    "category": "Games & Play",
+    "start": "2026-12-03T00:00:00-06:00",
+    "end": "2026-12-03T23:59:00-06:00",
+    "venue": "Ariat Arena",
+    "area": "Fort Worth",
+    "address": "1911 Montgomery St, Fort Worth, TX 76107",
+    "lat": null,
+    "lng": null,
+    "price": "Varies; see organizer",
+    "url": "https://ariatarena.com/event/2026-12-3-critical-role/",
+    "description": "Live tabletop storytelling performance. Doors 5:45 PM, show 7 PM; end time not published. Daily DFW discovery; venue confirms Thursday, not Wednesday.",
+    "featured": false,
+    "timeTBD": true
+  },
+  {
+    "id": "fortworth-casa-johnny-mathis-2026-12-03",
+    "title": "The Music of Johnny Mathis",
+    "category": "Music & Jazz",
+    "start": "2026-12-03T00:00:00-06:00",
+    "end": "2026-12-03T23:59:00-06:00",
+    "venue": "Casa Mañana",
+    "area": "Fort Worth",
+    "address": "3101 W Lancaster Ave, Fort Worth, TX 76107",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://secure.casamanana.org/johnnymathis/3152",
+    "description": "Tribute to Johnny Mathis. Show starts 7:30 PM; end time and price not published on the performance page. Daily DFW discovery; date confirmed by venue.",
+    "featured": false,
+    "timeTBD": true
+  },
+  {
     "id": "plano-assembly-lights-2026-12-03",
     "title": "Holiday Lights at Assembly Park",
     "category": "Outdoor & Nature",
@@ -1223,6 +1257,22 @@
     "featured": true
   },
   {
+    "id": "dallas-stomping-ground-youth-improv-2026-12-05",
+    "title": "Youth Improv House Team Show",
+    "category": "Movies & Theatre",
+    "start": "2026-12-05T16:00:00-06:00",
+    "end": "2026-12-05T17:30:00-06:00",
+    "venue": "Stomping Ground Comedy Theater",
+    "area": "Dallas",
+    "address": "1350 Manufacturing St #109, Dallas, TX 75207",
+    "lat": null,
+    "lng": null,
+    "price": "$5 under 18; $10 adults, plus fees",
+    "url": "https://stompinggroundcomedy.org/calendar/youth-improv-house-team-show-3/",
+    "description": "Young performers from three house teams improvise scenes. Rated E for everyone.",
+    "featured": false
+  },
+  {
     "id": "addison-aglow-2026-12-05",
     "title": "Addison Aglow",
     "category": "Markets & Festivals",
@@ -1413,6 +1463,22 @@
     "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
     "description": "Residential light displays; respect residents and traffic guidance.",
     "featured": false
+  },
+  {
+    "id": "dallas-stomping-ground-drawing-room-2026-12-05",
+    "title": "The Drawing Room — Improvised Regency Play",
+    "category": "Movies & Theatre",
+    "start": "2026-12-05T19:30:00-06:00",
+    "end": "2026-12-05T20:30:00-06:00",
+    "venue": "Stomping Ground Comedy Theater",
+    "area": "Dallas",
+    "address": "1350 Manufacturing St #109, Dallas, TX 75207",
+    "lat": null,
+    "lng": null,
+    "price": "$15 plus fees advance; $20 at door",
+    "url": "https://stompinggroundcomedy.org/calendar/the-drawing-room-an-improvised-regency-play-8/",
+    "description": "Audience suggestions inspire an original Regency-era comedy. Rated T, ages 13+; parental discretion advised.",
+    "featured": true
   },
   {
     "id": "dallas-tbt-nutcracker-2026-12-05-2000",
