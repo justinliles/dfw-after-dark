@@ -4,7 +4,7 @@
     "type": "technology",
     "date": "2026-12-02T18:33:11+00:00",
     "title": "New discovery publisher: Daily DFW",
-    "description": "Added Daily DFW’s events calendar as a discovery source for community and ticketed events. Before a lead appears in the guide, we verify details with the organizer, venue or ticket issuer and remove duplicates.",
+    "description": "Added Daily DFW’s events calendar to the daily discovery run for local community and ticketed events. Potential listings are deduplicated and checked with the organizer, venue or ticket issuer for the date, location and admission before publication.",
     "url": "https://www.dailydfw.com/events"
   },
   {
