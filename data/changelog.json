@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:1f8641b5965cdb89cea1bf493c23a14bc821e543",
+    "type": "technology",
+    "date": "2026-12-03T23:28:53+00:00",
+    "title": "Restore the event map and improve Family Picks contrast",
+    "description": "Website files updated: app.js, how-it-works.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/1f8641b5965cdb89cea1bf493c23a14bc821e543"
+  },
+  {
     "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dallas-arboretum-day-2026-12-05",
     "type": "added",
     "date": "2026-12-03T22:01:43+00:00",
