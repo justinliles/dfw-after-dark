@@ -1,25 +1,5 @@
 [
   {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:addison-vitruvian-lights-2026-12-09",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Vitruvian Lights — Evening Walk",
-    "description": "Added to the upcoming events feed",
-    "area": "Addison",
-    "url": "https://visitaddison.com/events/vitruvian-park/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:grapevine-white-christmas-2026-12-09",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "White Christmas (1954)",
-    "description": "Added to the upcoming events feed",
-    "area": "Grapevine",
-    "url": "https://www.grapevinetexasusa.com/event/white-christmas-%281954%29/42091/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
     "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-03",
     "type": "added",
     "date": "2026-12-03T15:02:22+00:00",
@@ -40,66 +20,6 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-05",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Dinosaurs Live!",
-    "description": "Added to the upcoming events feed",
-    "area": "McKinney",
-    "url": "https://www.heardmuseum.org/dinosaurs-live/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-06",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Dinosaurs Live!",
-    "description": "Added to the upcoming events feed",
-    "area": "McKinney",
-    "url": "https://www.heardmuseum.org/dinosaurs-live/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-08",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Dinosaurs Live!",
-    "description": "Added to the upcoming events feed",
-    "area": "McKinney",
-    "url": "https://www.heardmuseum.org/dinosaurs-live/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-09",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Dinosaurs Live!",
-    "description": "Added to the upcoming events feed",
-    "area": "McKinney",
-    "url": "https://www.heardmuseum.org/dinosaurs-live/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-assembly-lights-2026-12-09",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Holiday Lights at Assembly Park",
-    "description": "Added to the upcoming events feed",
-    "area": "Plano",
-    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-deerfield-lights-2026-12-09",
-    "type": "added",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Deerfield Holiday Lights",
-    "description": "Added to the upcoming events feed",
-    "area": "Plano",
-    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
     "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-gift-christmas-2026-12-04-1930",
     "type": "added",
     "date": "2026-12-03T15:02:22+00:00",
@@ -107,6 +27,16 @@
     "description": "Added to the upcoming events feed",
     "area": "Plano",
     "url": "https://prestonwoodgoc.org/index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-05",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
@@ -140,6 +70,16 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-06",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
     "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-gift-christmas-2026-12-06-1500",
     "type": "added",
     "date": "2026-12-03T15:02:22+00:00",
@@ -157,6 +97,66 @@
     "description": "Added to the upcoming events feed",
     "area": "Plano",
     "url": "https://prestonwoodgoc.org/index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-08",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-09",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-assembly-lights-2026-12-09",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:addison-vitruvian-lights-2026-12-09",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Added to the upcoming events feed",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:grapevine-white-christmas-2026-12-09",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "White Christmas (1954)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/white-christmas-%281954%29/42091/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-deerfield-lights-2026-12-09",
+    "type": "added",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Deerfield Holiday Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
@@ -180,26 +180,6 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:addison-vitruvian-lights-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Vitruvian Lights — Evening Walk",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Addison",
-    "url": "https://visitaddison.com/events/vitruvian-park/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:dallas-dma-wee-wednesday-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Winter Whimsy — Art & Marionettes",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Dallas",
-    "url": "https://www.dma.org/programs/event/wee-wednesdays-winter-whimsy",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
     "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:dallas-dtc-carol-2026-12-02-1930",
     "type": "removed",
     "date": "2026-12-03T15:02:22+00:00",
@@ -207,36 +187,6 @@
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:dallas-sammons-coltrane-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Sammons Jazz: Keys to Coltrane",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Dallas",
-    "url": "https://sammonsartcenter.org/event/sammons-jazz-keys-to-coltrane/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:fortworth-museum-sensory-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Sensory Time at the Museum of Science and History",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Fort Worth",
-    "url": "https://www.fwmuseum.org/calendar/category/sensory-friendly/day/2026-12-02/",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
-  },
-  {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:fortworth-mutant-bazaar-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Mutant Bazaar — Christmas in Space",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Fort Worth",
-    "url": "https://fwcinema.org/mb61/",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
@@ -250,13 +200,33 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:grapevine-wonderful-life-2026-12-02",
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-gingerbread-lane-2026-12-02",
     "type": "removed",
     "date": "2026-12-03T15:02:22+00:00",
-    "title": "It's a Wonderful Life (1946) — Classic Cinema",
+    "title": "Gingerbread Lane — House Decorating Workshop",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Grapevine",
-    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
+    "area": "Plano",
+    "url": "https://www.prekindle.com/event/63996-gingerbread-lane-at-legacy-hall-6-pm-plano",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-spoon-ring-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Spoon Ring Workshop",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/spoon-ring-workshops",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:dallas-dma-wee-wednesday-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Winter Whimsy — Art & Marionettes",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dma.org/programs/event/wee-wednesdays-winter-whimsy",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
@@ -270,6 +240,26 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-paw-patrol-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "PAW Patrol Rescue Pups — Immersive Experience",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/paw-patrol-rescue-pups-an-immersive-experience",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:fortworth-museum-sensory-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Sensory Time at the Museum of Science and History",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://www.fwmuseum.org/calendar/category/sensory-friendly/day/2026-12-02/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
     "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-assembly-lights-2026-12-02",
     "type": "removed",
     "date": "2026-12-03T15:02:22+00:00",
@@ -277,6 +267,36 @@
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Plano",
     "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:addison-vitruvian-lights-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:fortworth-mutant-bazaar-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "Mutant Bazaar — Christmas in Space",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://fwcinema.org/mb61/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+  },
+  {
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:grapevine-wonderful-life-2026-12-02",
+    "type": "removed",
+    "date": "2026-12-03T15:02:22+00:00",
+    "title": "It's a Wonderful Life (1946) — Classic Cinema",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
@@ -300,34 +320,30 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-gingerbread-lane-2026-12-02",
+    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:dallas-sammons-coltrane-2026-12-02",
     "type": "removed",
     "date": "2026-12-03T15:02:22+00:00",
-    "title": "Gingerbread Lane — House Decorating Workshop",
+    "title": "Sammons Jazz: Keys to Coltrane",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Plano",
-    "url": "https://www.prekindle.com/event/63996-gingerbread-lane-at-legacy-hall-6-pm-plano",
+    "area": "Dallas",
+    "url": "https://sammonsartcenter.org/event/sammons-jazz-keys-to-coltrane/",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-paw-patrol-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "PAW Patrol Rescue Pups — Immersive Experience",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Plano",
-    "url": "https://events.visitplano.com/event/paw-patrol-rescue-pups-an-immersive-experience",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+    "id": "tech:63b3926e3c6cd44189901aad0c7a4f040a4eabfc",
+    "type": "technology",
+    "date": "2026-12-02T23:24:13Z",
+    "title": "Add shared browser-local saved plans and subtle verified source attribution",
+    "description": "Saved Plans feature implementation.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/63b3926e3c6cd44189901aad0c7a4f040a4eabfc"
   },
   {
-    "id": "removed:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:plano-spoon-ring-2026-12-02",
-    "type": "removed",
-    "date": "2026-12-03T15:02:22+00:00",
-    "title": "Spoon Ring Workshop",
-    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
-    "area": "Plano",
-    "url": "https://events.visitplano.com/event/spoon-ring-workshops",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
+    "id": "tech:cc9509b8f92f738797bcd6391dc36082ae6fd1f8",
+    "type": "technology",
+    "date": "2026-12-02T23:24:23Z",
+    "title": "Add dedicated Saved Plans page with upcoming and past saved events",
+    "description": "Saved Plans feature implementation.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cc9509b8f92f738797bcd6391dc36082ae6fd1f8"
   },
   {
     "id": "tech:4522a5ad79e294b3125f57a7ba7a3400b042f9ec",
