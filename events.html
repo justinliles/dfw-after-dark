@@ -15,7 +15,7 @@
   <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=20261203-map-age">
 </head>
 <body data-view="list">
 
@@ -64,7 +64,7 @@
 
     <div class="wrap">
       <div class="heading">
-        <h2 id="radar-title">The next seven days</h2><a class="events-mood-link" href="/mood.html">✦ Not sure? Find your vibe →</a>
+        <h2 id="radar-title" tabindex="-1">The next seven days</h2><a class="events-mood-link" href="/mood.html">✦ Not sure? Find your vibe →</a>
         <p class="range" id="period"></p>
       </div>
 
@@ -111,7 +111,8 @@
         <aside class="mapcol" id="mapPanel" aria-label="Map of event venues">
           <div class="mapcard">
             <div id="map" role="application" aria-label="Map of event venues. Event details are in the list."></div>
-            <p class="mapnote"><span class="key key-event"></span>Event <span class="key key-place"></span>Open any day · Pins show approximate locations. Use Directions for the exact spot.</p>
+            <div id="mapUnavailable" class="map-unavailable" hidden><p role="status">The map background couldn’t load. The event list and directions are still available.</p><button id="mapBackToList" class="toggle" type="button">Back to event list</button></div>
+            <p class="mapnote"><span class="key key-event"></span>Event <span class="key key-place"></span>Open any day · Pins show approximate locations. Use Directions for the exact spot. <span id="eventPinCount" role="status"></span></p>
           </div>
         </aside>
       </div>
@@ -141,6 +142,6 @@
 
 <noscript><p class="noscript">Out & About DFW needs JavaScript to load the event list.</p></noscript>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="/family-picks.js" defer></script><script src="/saved-plans.js" defer></script><script src="app.js" defer></script>
+<script src="/family-picks.js" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20261203-map-age" defer></script>
 </body>
 </html>

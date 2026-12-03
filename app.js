@@ -265,6 +265,8 @@
   /* ---------- map ---------- */
   let map, layer, placeLayer;
   const markers = new Map();
+  let latestMapItems = [];
+  const mapLayout = matchMedia('(max-width: 980px)');
 
   function spread(items) {
     // Venues that share a block would stack on one pin, so nudge them apart in a small circle.
@@ -289,17 +291,36 @@
   function ensureMap() {
     if (map || !window.L) return Boolean(map);
     map = L.map('map', { scrollWheelZoom: false, zoomControl: true }).setView([32.92, -96.87], 9);
-    L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { attribution: '&copy; OpenStreetMap &copy; CARTO', maxZoom: 18 }).addTo(map);
+    const notice = $('mapUnavailable');
+    let loaded = 0;
+    let failed = 0;
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>',
+      maxZoom: 18
+    }).on('loading', () => { loaded = 0; failed = 0; })
+      .on('tileload', () => { loaded++; notice.hidden = true; })
+      .on('tileerror', () => { failed++; })
+      .on('load', (event) => {
+        // Cached tiles can remain visible after a pan; do not hide a usable map.
+        const hasTiles = [...(event.target.getContainer()?.querySelectorAll('.leaflet-tile-loaded') || [])].some(tile => tile.naturalWidth > 0);
+        notice.hidden = loaded > 0 || failed === 0 || Boolean(hasTiles);
+      }).addTo(map);
     layer = L.featureGroup().addTo(map);
     placeLayer = L.layerGroup().addTo(map);
     return true;
   }
 
   function renderMap(items) {
-    if (!ensureMap()) return;
+    latestMapItems = items;
+    if (!$('mapPanel').getClientRects().length) return;
+    const eventPins = spread(items);
+    $('eventPinCount').textContent = eventPins.length
+      ? `${eventPins.length} of ${items.length} matching ${items.length === 1 ? 'event' : 'events'} have map pins.`
+      : (items.length ? 'No matching events have map coordinates yet.' : 'No events match these filters.');
+    if (!ensureMap()) { $('mapUnavailable').hidden = false; return; }
     layer.clearLayers();
     markers.clear();
-    spread(items).forEach(({ e, lat, lng }) => {
+    eventPins.forEach(({ e, lat, lng }) => {
       const html = `<div class="pinwrap"><div class="pin" style="--pc:${catColor(e.category)}"></div></div>`;
       const m = L.marker([lat, lng], { icon: L.divIcon({ className: '', html, iconSize: [28, 28], iconAnchor: [14, 14] }), title: e.title, keyboard: true }).addTo(layer);
       const link = isHttps(e.url) ? `<br><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Event details</a>` : '';
@@ -432,19 +453,40 @@
       document.body.dataset.view = v;
       $('viewList').setAttribute('aria-pressed', String(v === 'list'));
       $('viewMap').setAttribute('aria-pressed', String(v === 'map'));
-      if (v === 'map' && map) setTimeout(() => { map.invalidateSize(); if (layer.getLayers().length) map.fitBounds(layer.getBounds().pad(0.25), { maxZoom: 12 }); }, 60);
+      if (v === 'map') requestAnimationFrame(() => { map?.invalidateSize(); renderMap(latestMapItems); });
     };
     $('viewList').addEventListener('click', () => setView('list'));
     $('viewMap').addEventListener('click', () => setView('map'));
+    $('mapBackToList').addEventListener('click', () => {
+      setView('list');
+      $('radar-title').focus();
+    });
+    mapLayout.addEventListener('change', () => {
+      if ($('mapPanel').getClientRects().length) {
+        map?.invalidateSize();
+        renderMap(latestMapItems);
+      }
+    });
   }
 
   async function start() {
     bind();
     try {
-      const [a, b] = await Promise.all([fetch('data/events.json', { cache: 'no-store' }), fetch('data/places.json', { cache: 'no-store' })]);
+      const [a, b, geocodes] = await Promise.all([
+        fetch('data/events.json', { cache: 'no-store' }),
+        fetch('data/places.json', { cache: 'no-store' }),
+        fetch('/data/venue-coordinates.json').then(r => r.ok ? r.json() : null).catch(() => null)
+      ]);
       if (!a.ok || !b.ok) throw new Error('Data request failed');
-      state.events = prepare(await a.json());
-      state.places = await b.json();
+      const withCoordinates = (item) => {
+        if (Number.isFinite(item.lat) && Number.isFinite(item.lng)) return item;
+        const key = String(item.address || '').trim().toLowerCase().replace(/\s+/g, ' ');
+        const pair = geocodes?.addresses?.[key];
+        if (!Array.isArray(pair) || !pair.every(Number.isFinite) || pair.length !== 2) return item;
+        return { ...item, lat: pair[0], lng: pair[1] };
+      };
+      state.events = prepare((await a.json()).map(withCoordinates));
+      state.places = (await b.json()).map(withCoordinates);
       buildAreaOptions();
       renderPlaces();
       render();

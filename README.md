@@ -34,7 +34,7 @@ A static, mobile-first DFW events guide: rolling seven-day events, interactive m
 
 ## Runtime details
 
-All data loads from local JSON; no backend or account logins. Leaflet tiles use a public CARTO/OSM tile service. Saved events persist only in local browser storage. The page hides events outside its rolling seven-day window. Map pins are only drawn when coordinates are present. External map tiles require internet access for visitors but **no credentials**.
+All data loads from local JSON; no backend or account logins. Leaflet uses attributed OpenStreetMap standard tiles in the browser. Do not prefetch, bulk-download or force-refresh tiles. Saved events persist only in local browser storage. The page hides events outside its rolling seven-day window. Map pins use coordinates in the event or place record first, then an exact normalized address lookup in `data/venue-coordinates.json`. The lookup contains approximate street positions from the U.S. Census Geocoder Exact matches, and unknown addresses remain unmapped. External map tiles require internet access for visitors but **no credentials**.
 
 ## Brand and domain
 

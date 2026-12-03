@@ -1,0 +1,243 @@
+{
+  "source": "U.S. Census Geocoder: Public_AR_Current, exact public street-address matches. Street positions are approximate.",
+  "sourceUrl": "https://geocoding.geo.census.gov/geocoder/",
+  "asOf": "2026-12-03",
+  "addresses": {
+    "1 nature place, mckinney, tx 75069": [
+      33.161431,
+      -96.617035
+    ],
+    "1021 e 15th st, plano, tx": [
+      33.019726,
+      -96.700465
+    ],
+    "1024 e 15th st, plano, tx 75074": [
+      33.019613,
+      -96.700401
+    ],
+    "105 w louisiana st, mckinney, tx 75069": [
+      33.1972,
+      -96.61596
+    ],
+    "11221 lochwood boulevard, dallas, tx 75218": [
+      32.848374,
+      -96.68747
+    ],
+    "1209 s main st, grapevine, tx 76051": [
+      32.928565,
+      -97.078293
+    ],
+    "1350 manufacturing st #109, dallas, tx 75207": [
+      32.797475,
+      -96.829798
+    ],
+    "1350 manufacturing st. #109, dallas, tx 75207": [
+      32.797475,
+      -96.829798
+    ],
+    "1501 gaylord trail, grapevine, tx 76051": [
+      32.952245,
+      -97.062654
+    ],
+    "1713 preston rd ste b, plano, tx": [
+      33.023319,
+      -96.795252
+    ],
+    "1713 preston rd suite b, plano, tx": [
+      33.023319,
+      -96.795252
+    ],
+    "1713 preston rd suite b, plano, tx 75093": [
+      33.023319,
+      -96.795252
+    ],
+    "1900 w 15th st, plano, tx": [
+      33.019348,
+      -96.730479
+    ],
+    "1900 w 15th st, plano, tx 75075": [
+      33.019348,
+      -96.730479
+    ],
+    "1911 montgomery st, fort worth, tx 76107": [
+      32.740548,
+      -97.369951
+    ],
+    "200 w virginia st, mckinney, tx": [
+      33.198021,
+      -96.616733
+    ],
+    "2012 woodall rodgers freeway, dallas, tx 75201": [
+      32.788973,
+      -96.801395
+    ],
+    "205 w hunt st, mckinney, tx 75069": [
+      33.199209,
+      -96.617672
+    ],
+    "206 w hudgins st, grapevine, tx 76051": [
+      32.934434,
+      -97.07926
+    ],
+    "208 e louisiana st, mckinney, tx": [
+      33.197206,
+      -96.614901
+    ],
+    "208 e louisiana st, mckinney, tx 75069": [
+      33.197206,
+      -96.614901
+    ],
+    "211 n kentucky st, mckinney, tx": [
+      33.198083,
+      -96.615936
+    ],
+    "2301 flora st, dallas, tx 75201": [
+      32.789543,
+      -96.798102
+    ],
+    "2351 performance dr, richardson, tx": [
+      32.984106,
+      -96.70846
+    ],
+    "2400 flora st, dallas, tx 75201": [
+      32.790205,
+      -96.797103
+    ],
+    "2403 flora st, dallas, tx 75201": [
+      32.789885,
+      -96.797686
+    ],
+    "300 e virginia st, mckinney, tx 75069": [
+      33.197929,
+      -96.612199
+    ],
+    "300 s main st, grapevine, tx 76051": [
+      32.938802,
+      -97.078418
+    ],
+    "301 e 5th st, fort worth, tx 76102": [
+      32.754744,
+      -97.329122
+    ],
+    "304 coit rd ste 500, plano, tx 75075": [
+      33.001343,
+      -96.767634
+    ],
+    "305 e virginia st suite 103, mckinney, tx 75069": [
+      33.198043,
+      -96.612172
+    ],
+    "305 e virginia st suite 104, mckinney, tx 75069": [
+      33.198043,
+      -96.612172
+    ],
+    "3101 w lancaster ave, fort worth, tx 76107": [
+      32.747342,
+      -97.361954
+    ],
+    "314 s main st, grapevine, tx 76051": [
+      32.938649,
+      -97.078419
+    ],
+    "315 s chestnut st, mckinney, tx 75069": [
+      33.194376,
+      -96.613413
+    ],
+    "334 s barton st, grapevine, tx 76051": [
+      32.938229,
+      -97.07898
+    ],
+    "3630 harry hines blvd, dallas, tx 75219": [
+      32.800145,
+      -96.816844
+    ],
+    "3966 vitruvian way, addison, tx 75001": [
+      32.937502,
+      -96.849273
+    ],
+    "4010 w university dr, mckinney, tx 75071": [
+      33.21771,
+      -96.664785
+    ],
+    "402 n tennessee st, mckinney, tx": [
+      33.20062,
+      -96.614928
+    ],
+    "4100 cedar springs road, dallas, tx 75219": [
+      32.812057,
+      -96.812442
+    ],
+    "4700 w eldorado pkwy suite 210, mckinney, tx 75070": [
+      33.173779,
+      -96.680971
+    ],
+    "4721 w park blvd, plano, tx 75093": [
+      33.027115,
+      -96.789207
+    ],
+    "4970 addison circle, addison, tx 75001": [
+      32.961391,
+      -96.826466
+    ],
+    "520 s main st #200, grapevine, tx 76051": [
+      32.936234,
+      -97.078422
+    ],
+    "5871 virginia pkwy, mckinney, tx 75071": [
+      33.198559,
+      -96.695729
+    ],
+    "6121 w park blvd ste b216, plano, tx 75093": [
+      33.027768,
+      -96.833508
+    ],
+    "6200 k ave, plano, tx 75074": [
+      33.05843,
+      -96.689629
+    ],
+    "626 ball st, grapevine, tx 76051": [
+      32.935163,
+      -97.084402
+    ],
+    "6641 mediterranean drive, mckinney, tx": [
+      33.196451,
+      -96.70549
+    ],
+    "6801 w park blvd, plano, tx 75093": [
+      33.026341,
+      -96.842258
+    ],
+    "6861 w eldorado pkwy, mckinney, tx 75070": [
+      33.174052,
+      -96.706047
+    ],
+    "701 taylor dr, plano, tx": [
+      33.008329,
+      -96.705233
+    ],
+    "7310 lake june road, dallas, tx 75217": [
+      32.734157,
+      -96.695765
+    ],
+    "7800 windrose ave, plano, tx 75024": [
+      33.08803,
+      -96.825842
+    ],
+    "818 s main st, grapevine, tx 76051": [
+      32.933404,
+      -97.078426
+    ],
+    "8525 garland road, dallas, tx 75218": [
+      32.821691,
+      -96.71624
+    ],
+    "902 e 16th st, plano, tx": [
+      33.021322,
+      -96.702743
+    ],
+    "902 e 16th st, plano, tx 75074": [
+      33.021322,
+      -96.702743
+    ]
+  }
+}

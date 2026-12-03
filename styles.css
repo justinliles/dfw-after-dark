@@ -673,9 +673,17 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 /* Family Picks: age is the primary signal; the score is supporting detail. */
 .family-home{scroll-margin-top:5rem}
 .family-filter{margin-bottom:.7rem;gap:.7rem;align-items:center;flex-wrap:wrap}
-.family-filter label{display:inline-flex;align-items:center;gap:.45rem;font-weight:650}
-.family-filter select{min-height:44px;min-width:6rem}
-.family-filter a{font-size:.85rem;color:inherit;text-underline-offset:3px}
+.family-filter label{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;color:var(--text)}
+.family-filter select{
+  color-scheme:light;color:#15323d;background:#fff9f0;border:1px solid #bcd8d8;
+  border-radius:10px;padding:0 .65rem;min-height:46px;min-width:7rem;font:inherit;font-weight:750
+}
+.family-filter select option{color:#15323d;background:#fff9f0}
+.family-filter :is(select,button,a):focus-visible{outline:2px solid #ffcf72;outline-offset:3px}
+.family-filter button[aria-pressed=false]{color:var(--text);border-color:#8bb3b9}
+.map-unavailable{padding:1rem;background:#173a45;color:#fff8e8}
+.map-unavailable .toggle{margin-top:.5rem}
+.family-filter a{font-size:.9rem;color:#d8eeed;text-decoration:underline;text-underline-offset:3px}
 .family-filter button[aria-pressed=true]{background:#e6f6e5;color:#164335;border-color:#164335}
 .family-signal{margin:.75rem 0;padding:.55rem .65rem;border:1px solid #1c6b5a33;border-radius:.65rem;background:#e6f6e5;color:#164335;overflow-wrap:anywhere}
 .family-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
