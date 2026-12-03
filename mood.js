@@ -18,7 +18,6 @@
     explore:[['Markets & Festivals',9],['Pets & Animals',8],['market',4],['festival',5],['history',3],['historic',3],['walking',4],['tour',3],['animals',4],['rescue',4],['shop',2],['fair',2]]
   };
   function covers(e,day){return e._startKey<=day&&e._endKey>=day}
-  function isAdultRestricted(e){const s=[e.title,e.description].join(' ').toLowerCase();return /\b(?:21\+|18\+|21 and (?:over|up)|18 and (?:over|up)|adults? only|age 21|age 18|must be 21|must be 18)\b/i.test(s)}
   function budgetOf(e){
     const p=String(e.price||'').toLowerCase();
     if (/\bfree\b/.test(p)&&!/\$\s*\d/.test(p)) return 0;
@@ -53,7 +52,7 @@
     if(p.day!=='all'&&!covers(e,p.day))return false;
     if(p.area!=='all'&&e.area!==p.area)return false;
     if(p.budget!=='any'&&(e._budget===null||(p.budget==='free'?e._budget!==0:e._budget>Number(p.budget))))return false;
-    if(p.group==='family'&&isAdultRestricted(e))return false;
+    if(p.group==='family'&&!window.DFWFamily.qualifies(window.DFWFamily.assess(e)))return false;
     if(p.mood==='afterdark' && !/night|evening|jazz|comedy|improv|lights|late|concert|music|arcade/i.test([e.title,e.description,e.category].join(' ')))return false;
     return true;
   }
@@ -63,7 +62,7 @@
     const keywords=keywordRules[p.mood]||[];
     for(const [word,n] of keywords)if(hay.includes(word.toLowerCase()))points+=n;
     if(p.mood==='surprise'){points+=5;if(e.category==='Music & Jazz'||e.category==='Art & Culture')points+=2}
-    if(p.group==='family'&&/all ages|family|kid|child|pet|festival|market|craft/i.test(hay))points+=3;
+    if(p.group==='family')points+=(window.DFWFamily.assess(e).score??0)/25;
     if(p.group==='solo'&&/museum|gallery|tour|book|market|workshop|art/i.test(hay))points+=2;
     if(p.group==='couple'&&/jazz|music|art|book|walk|market|pottery|show/i.test(hay))points+=2;
     if(p.group==='friends'&&/game|music|festival|market|show|improv|comedy/i.test(hay))points+=2;
@@ -102,7 +101,7 @@
     const hours=e.timeTBD?'Hours: See organizer':e._startKey!==e._endKey?'Multi-day event; check daily hours':fmt(e._start,{hour:'numeric',minute:'2-digit'});
     const details='<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a>';
     const directions=e.address?'<a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(e.address)+'" target="_blank" rel="noopener noreferrer">Directions ↗</a>':'';
-    return '<article class="mood-result-card"><div class="mood-result-number">'+String(n+1).padStart(2,'0')+'</div><div class="mood-result-main" data-dfw-event="'+esc(e.id)+'"><span class="mood-result-category">'+esc(e.category||'Local experience')+'</span><h3>'+esc(e.title)+'</h3><p class="mood-result-why">'+esc(why(e,p))+'</p><p class="mood-result-detail">'+esc(dateLabel)+' · '+esc(hours)+' · '+esc(e.venue||'Venue details')+', '+esc(e.area||'DFW')+'</p><p>'+esc(e.description||'Check the organizer for the full details.')+'</p><p class="mood-price">'+esc(e.price||'Price: See organizer')+'</p><div class="mood-links">'+details+directions+'</div></div></article>';
+    return '<article class="mood-result-card"><div class="mood-result-number">'+String(n+1).padStart(2,'0')+'</div><div class="mood-result-main" data-dfw-event="'+esc(e.id)+'"><span class="mood-result-category">'+esc(e.category||'Local experience')+'</span><h3>'+esc(e.title)+'</h3>'+window.DFWFamily.badge(e)+'<p class="mood-result-why">'+esc(why(e,p))+'</p><p class="mood-result-detail">'+esc(dateLabel)+' · '+esc(hours)+' · '+esc(e.venue||'Venue details')+', '+esc(e.area||'DFW')+'</p><p>'+esc(e.description||'Check the organizer for the full details.')+'</p><p class="mood-price">'+esc(e.price||'Price: See organizer')+'</p><div class="mood-links">'+details+directions+'</div></div></article>';
   }
   function render(){
     if(!selections)return;

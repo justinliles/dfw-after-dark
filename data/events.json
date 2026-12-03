@@ -202,6 +202,75 @@
     "featured": false
   },
   {
+    "id": "dpl-reindeer-rockets",
+    "title": "Reindeer Straw Rockets",
+    "start": "2026-12-03T16:00:00-06:00",
+    "end": "2026-12-03T17:00:00-06:00",
+    "venue": "Hampton-Illinois Branch Library",
+    "area": "Dallas",
+    "address": "2951 S Hampton Road, Dallas, TX 75224",
+    "category": "Games & Play",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://dallaslibrary.librarymarket.com/event/reindeer-rockets",
+    "sourceName": "Dallas Public Library",
+    "sourceUrl": "https://dallaslibrary.librarymarket.com/event/reindeer-rockets",
+    "description": "Build and launch a paper reindeer rocket using a straw. The library lists this program for school-age children.",
+    "featured": false,
+    "familyEvidence": {
+      "audienceMin": 6,
+      "audienceMax": 12,
+      "audienceLabel": "Dallas Public Library audience guidance"
+    }
+  },
+  {
+    "id": "dpl-afterschool-steam-523398",
+    "title": "Afterschool STEAM",
+    "start": "2026-12-03T16:30:00-06:00",
+    "end": "2026-12-03T17:00:00-06:00",
+    "venue": "Lochwood Branch Library",
+    "area": "Dallas",
+    "address": "11221 Lochwood Boulevard, Dallas, TX 75218",
+    "category": "Games & Play",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://dallaslibrary.librarymarket.com/event/afterschool-steam-523398",
+    "sourceName": "Dallas Public Library",
+    "sourceUrl": "https://dallaslibrary.librarymarket.com/event/afterschool-steam-523398",
+    "description": "A 30-minute after-school STEAM activity for school-age learners at Lochwood Branch.",
+    "featured": false,
+    "familyEvidence": {
+      "audienceMin": 6,
+      "audienceMax": 12,
+      "audienceLabel": "Dallas Public Library audience guidance"
+    }
+  },
+  {
+    "id": "dpl-afterschool-stemmanualidades-extraescolares-523493",
+    "title": "Afterschool STEM/STEM Extraescolar - 3D Ornaments!",
+    "start": "2026-12-03T16:30:00-06:00",
+    "end": "2026-12-03T17:15:00-06:00",
+    "venue": "Pleasant Grove Branch Library",
+    "area": "Dallas",
+    "address": "7310 Lake June Road, Dallas, TX 75217",
+    "category": "Art & Culture",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://dallaslibrary.librarymarket.com/event/afterschool-stemmanualidades-extraescolares-523493",
+    "sourceName": "Dallas Public Library",
+    "sourceUrl": "https://dallaslibrary.librarymarket.com/event/afterschool-stemmanualidades-extraescolares-523493",
+    "description": "School-age kids can make 3D ornaments in an after-school STEM program at Pleasant Grove.",
+    "featured": false,
+    "familyEvidence": {
+      "audienceMin": 6,
+      "audienceMax": 12,
+      "audienceLabel": "Dallas Public Library audience guidance"
+    }
+  },
+  {
     "id": "addison-vitruvian-lights-2026-12-03",
     "title": "Vitruvian Lights — Evening Walk",
     "category": "Outdoors",
@@ -232,6 +301,29 @@
     "url": "https://events.visitplano.com/event/lights-on-the-farm-2026",
     "description": "Historic farm illuminated for a quarter-mile walk. Last entry 9 PM; closes 9:30 PM.",
     "featured": false
+  },
+  {
+    "id": "dpl-stargazing-515821",
+    "title": "Stargazing",
+    "start": "2026-12-03T18:00:00-06:00",
+    "end": "2026-12-03T19:30:00-06:00",
+    "venue": "Paul Laurence Dunbar Lancaster-Kiest Branch Library",
+    "area": "Dallas",
+    "address": "2008 East Kiest Blvd., Dallas, TX 75216",
+    "category": "Games & Play",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://dallaslibrary.librarymarket.com/event/stargazing-515821",
+    "sourceName": "Dallas Public Library",
+    "sourceUrl": "https://dallaslibrary.librarymarket.com/event/stargazing-515821",
+    "description": "An evening astronomy program at the library for school-age kids.",
+    "featured": false,
+    "familyEvidence": {
+      "audienceMin": 6,
+      "audienceMax": 12,
+      "audienceLabel": "Dallas Public Library audience guidance"
+    }
   },
   {
     "id": "mckinney-clay-ornaments-2026-12-03",
@@ -671,6 +763,26 @@
     "featured": false
   },
   {
+    "id": "dallas-stomping-ground-thunderdome-2026-12-04",
+    "title": "Thunderdome",
+    "category": "Music & Jazz",
+    "start": "2026-12-04T21:00:00-06:00",
+    "end": "2026-12-04T22:00:00-06:00",
+    "venue": "Stomping Ground Comedy Theater",
+    "area": "Dallas",
+    "address": "1350 Manufacturing St. #109, Dallas, TX 75207",
+    "lat": null,
+    "lng": null,
+    "price": "$15 plus fees advance; $20 at the door",
+    "url": "https://stompinggroundcomedy.org/calendar/thunderdome-52/",
+    "sourceName": "Stomping Ground Comedy",
+    "sourceUrl": "https://stompinggroundcomedy.org/calendar/thunderdome-52/",
+    "description": "Audience-judged improv competition. The theater describes it as a late-night adult show and rates it Mature/18+.",
+    "featured": false,
+    "ticketUrl": "https://events.humanitix.com/thunderdome-hz8bfk25",
+    "ticketProvider": "Humanitix"
+  },
+  {
     "id": "dallas-dso-muppet-carol-2026-12-05",
     "title": "The Muppet Christmas Carol — Live to Film",
     "category": "Movies & Theatre",
@@ -818,6 +930,24 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
+    "featured": false
+  },
+  {
+    "id": "dallas-arboretum-day-2026-12-05",
+    "title": "Holiday at the Arboretum — Saturday Daytime",
+    "category": "Markets & Festivals",
+    "start": "2026-12-05T09:00:00-06:00",
+    "end": "2026-12-05T17:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": null,
+    "lng": null,
+    "price": "Online adult $21.95–$25.95; child 3–12 $17.95–$21.95; under 3 free",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceName": "Dallas Arboretum",
+    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "description": "Explore the holiday displays and Christmas Village, where families can look for scavenger-hunt clues and visit the seasonal shops.",
     "featured": false
   },
   {
@@ -997,6 +1127,24 @@
     "featured": false
   },
   {
+    "id": "dpl-oak-lawn-branchs-30th-birthday-550046",
+    "title": "Oak Lawn Library Turns 30: A Y2K Birthday Bash!",
+    "start": "2026-12-05T12:00:00-06:00",
+    "end": "2026-12-05T14:00:00-06:00",
+    "venue": "Oak Lawn Branch Library",
+    "area": "Dallas",
+    "address": "4100 Cedar Springs Road, Dallas, TX 75219",
+    "category": "Music & Jazz",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer",
+    "url": "https://dallaslibrary.librarymarket.com/event/oak-lawn-branchs-30th-birthday-550046",
+    "sourceName": "Dallas Public Library",
+    "sourceUrl": "https://dallaslibrary.librarymarket.com/event/oak-lawn-branchs-30th-birthday-550046",
+    "description": "Oak Lawn Branch celebrates 30 years with dancing and a DJ playing early-2000s hits.",
+    "featured": false
+  },
+  {
     "id": "dallas-tbt-nutcracker-2026-12-05-1400",
     "title": "Texas Ballet Theater — The Nutcracker",
     "category": "Movies & Theatre",
@@ -1171,6 +1319,27 @@
     "url": "https://www.artcentreofplano.org/events-exhibitions/artist-reception-an-artists-journey",
     "description": "Opening reception for plein air and abstract paintings.",
     "featured": false
+  },
+  {
+    "id": "dallas-arboretum-sugar-plum-lounge-2026-12-05",
+    "title": "Sugar Plum Lounge",
+    "category": "Music & Jazz",
+    "start": "2026-12-05T17:00:00-06:00",
+    "end": "2026-12-05T22:00:00-06:00",
+    "venue": "Dallas Arboretum • DeGolyer Courtyard",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": null,
+    "lng": null,
+    "price": "Holiday at Night admission and drinks separate; check organizer",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceName": "Dallas Arboretum",
+    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "description": "Seasonal music and cocktails in a separate 21+ only lounge. The age rule applies to the lounge, not the full garden.",
+    "featured": false,
+    "familyEvidence": {
+      "minimumRequired": 21
+    }
   },
   {
     "id": "dallas-reliant-lights-2026-12-05",

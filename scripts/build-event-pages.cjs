@@ -1,6 +1,7 @@
 /* Build-time static event pages and sitemap. No API credentials or network calls. */
 const fs = require('node:fs');
 const path = require('node:path');
+const family = require('../family-picks.js');
 const { source } = require('../saved-plans.js');
 const root = path.resolve(__dirname, '..');
 const base = 'https://dfwdaily.midnightmeta.dev';
@@ -11,7 +12,8 @@ const dayKey = date => {
  const get = k => p.find(x=>x.type===k).value;
  return get('year')+'-'+get('month')+'-'+get('day');
 };
-const today = dayKey(new Date());
+const clock = process.env.DFW_BUILD_NOW ? new Date(process.env.DFW_BUILD_NOW) : new Date();
+const today = dayKey(clock);
 const after = n => {const [y,m,d]=today.split('-').map(Number);return new Date(Date.UTC(y,m-1,d+n,18));};
 const last = dayKey(after(6));
 const events = JSON.parse(fs.readFileSync(path.join(root,'data/events.json'),'utf8'));
@@ -71,7 +73,7 @@ body.event-detail-page{margin:0;max-width:100%;overflow-x:clip;background:#142a3
 .event-detail-page .event-title{font-size:clamp(2rem,10vw,2.8rem);line-height:1.12;letter-spacing:-.025em;margin:.8rem 0 1.5rem}
 .event-detail-page .event-cta{width:100%}
 }
-</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · Hours: See organizer':''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script></body></html>`;
+</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · Hours: See organizer':''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script></body></html>`;
  fs.writeFileSync(path.join(eventDir,slug),html);
 }
 for(const filename of fs.readdirSync(eventDir)) {
@@ -80,7 +82,7 @@ for(const filename of fs.readdirSync(eventDir)) {
 const indexPath=path.join(root,'index.html');
 let index=fs.readFileSync(indexPath,'utf8');
 // Prefer future, confirmed-time featured events and avoid hard-coded daily IDs.
-const now = Date.now();
+const now = +clock;
 const upcoming=active.filter(e=>!e.timeTBD&&Date.parse(e.end)>=now);
 const featured=upcoming.filter(e=>e.featured);
 const ordered=[...featured,...upcoming].filter((e,i,a)=>a.findIndex(x=>x.id===e.id)===i);
@@ -93,12 +95,19 @@ for(const e of ordered) {
  if(shortlist.length===3)break;
  if(!shortlist.some(x=>x.id===e.id))shortlist.push(e);
 }
-const cards=shortlist.map(e=>'<article class="home-pick" data-dfw-event="'+esc(e.id)+'"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p>'+esc(e.price||'Price: See organizer')+'</p><p>'+esc(e.description||'')+'</p><a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a></article>').join('');
+const cards=shortlist.map(e=>'<article class="home-pick" data-dfw-event="'+esc(e.id)+'"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p>'+esc(e.price||'Price: See organizer')+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a></article>').join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
+const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,family.assess(e)])
+ .filter(([,r])=>r.status==='recommended' && r.score!==null)
+ .sort((a,b)=>b[1].score-a[1].score||Date.parse(a[0].start)-Date.parse(b[0].start))
+ .filter(([e],i,a)=>a.findIndex(([x])=>x.title===e.title&&x.venue===e.venue)===i)
+ .slice(0,3);
+const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+'</article>').join('');
+index=index.replace(/(<div id="family-cards"[^>]*>)[\s\S]*?(<\/div><!-- \/family-cards -->)/,(_,open,close)=>open+(familyCards||'<p>No scored family picks right now. Check the full calendar for other listings.</p>')+close);
 fs.writeFileSync(indexPath,index);
 const urls=[...staticPaths,...active.map(e=>'/event/'+encodeURIComponent(e.id)+'.html')];
 const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+base+u+'</loc></url>').join('\n')+'\n</urlset>\n';
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 fs.writeFileSync(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n');
-console.log(JSON.stringify({today,last,sourceCount:events.length,activeCount:active.length,shortlist:shortlist.map(e=>e.id),sitemapUrls:urls.length}));
+console.log(JSON.stringify({today,last,sourceCount:events.length,activeCount:active.length,familyScored:active.filter(e=>Date.parse(e.end)>=now&&family.assess(e).score!==null).length,shortlist:shortlist.map(e=>e.id),sitemapUrls:urls.length}));

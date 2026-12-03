@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:family-picks-2026-12-03-v1",
+    "type": "technology",
+    "date": "2026-12-03T22:00:15.888Z",
+    "title": "Family Picks: age guidance and Kids Scores",
+    "description": "Dallas Public Library, Dallas Park & Recreation, Perot Museum and Dallas Arboretum joined the daily discovery scan. Family Picks adds age guidance, a child-age filter and explainable Kids Scores. In the release snapshot, 135 active listings were assessed: 45 scored and 90 left unscored. Organizer admission rules are separate; missing evidence is never zero. How It Works documents the rubric.",
+    "url": "https://dfwdaily.midnightmeta.dev/how-it-works.html#family-picks"
+  },
+  {
     "id": "added:f7341dc1fdc978fcb9c3ed45a04140a50ca58542:mckinney-heard-dinosaurs-2026-12-03",
     "type": "added",
     "date": "2026-12-03T15:02:22+00:00",

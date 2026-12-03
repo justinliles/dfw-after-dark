@@ -21,7 +21,7 @@
   const state = {
     events: [], places: [],
     day: 'all', category: 'all', area: 'all', q: '', savedOnly: new URLSearchParams(location.search).get('saved') === '1',
-    page: 1, pageSize: 6
+    page: 1, pageSize: 6, family: new URLSearchParams(location.search).get('family') === '1', age: ''
   };
 
   const $ = (id) => document.getElementById(id);
@@ -96,7 +96,7 @@
     return raw.map((e) => {
       const start = new Date(e.start);
       const end = e.end ? new Date(e.end) : new Date(+start + DEFAULT_DURATION_MS);
-      return { ...e, _start: start, _end: end, _keys: eventKeys(e), _today: today };
+      return { ...e, _family: window.DFWFamily.assess(e), _start: start, _end: end, _keys: eventKeys(e), _today: today };
     }).filter((e) => !Number.isNaN(+e._start) && e._end >= t && e._keys.some((k) => keys.includes(k)))
       .map((e) => ({ ...e, _first: e._keys.find((k) => k >= today) || e._keys[0], _multi: e._keys.length > 1 }))
       .sort((a, b) => a._start - b._start);
@@ -109,6 +109,7 @@
     if (skip !== 'day' && state.day !== 'all' && !e._keys.includes(state.day)) return false;
     if (skip !== 'category' && state.category !== 'all' && e.category !== state.category) return false;
     if (state.area !== 'all' && e.area !== state.area) return false;
+    if (state.family && !window.DFWFamily.qualifies(e._family, state.age)) return false;
     if (state.savedOnly && !window.DFWSaved.has(e.id)) return false;
     if (state.q && ![e.title, e.venue, e.area, e.description, e.category].join(' ').toLowerCase().includes(state.q)) return false;
     return true;
@@ -218,6 +219,7 @@
           <p>${icon('ticket')}<span>${esc(e.price || 'Check with the venue')}</span></p>
         </div>
         <p class="desc">${esc(e.description)}</p>
+        ${window.DFWFamily.badge(e)}
         <div class="actions">${details}${directions}<button type="button" class="btn" data-ics="${esc(e.id)}">${icon('cal')}Add to calendar</button></div>
         ${window.DFWSaved.source(e)}
       </div>
@@ -240,7 +242,7 @@
     if (!items.length) {
       cards.innerHTML = '';
       empty.hidden = false;
-      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.q || state.savedOnly;
+      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.q || state.savedOnly || state.family;
       empty.innerHTML = filtering
         ? `<h3>Nothing matches yet</h3><p>${state.savedOnly ? 'You haven’t saved anything in this view.' : 'No verified listings fit these filters.'} Try another day or clear the filters.</p><button type="button" class="btn" data-clear>Clear filters</button>`
         : `<h3>No plans posted yet</h3><p>The next listings haven’t been verified yet. The spots below are open any day.</p>`;
@@ -366,6 +368,20 @@
   function refreshListOnly() { state.page = 1; renderHero(); renderDays(); renderChips(); renderSavedBadge(); renderList(); }
 
   function bind() {
+    const ageSelect = $('familyAge');
+    for (let age = 0; age <= 17; age++) ageSelect.add(new Option(age === 0 ? 'Under 1' : String(age),String(age)));
+    function filterFamily() {
+      $('familyToggle').setAttribute('aria-pressed', String(state.family));
+      ageSelect.value = state.age;
+    }
+    filterFamily();
+    $('familyToggle').addEventListener('click', () => {
+      state.family = !state.family; if (!state.family) state.age = '';
+      filterFamily(); refreshListOnly();
+    });
+    ageSelect.addEventListener('change', () => {
+      state.age=ageSelect.value; state.family=true; filterFamily(); refreshListOnly();
+    });
     document.addEventListener('dfw-saves-changed', () => { if(state.events.length) {renderHero();renderSavedBadge();renderList();} });
     $('pagination')?.addEventListener('click', ev => {
       const target = ev.target.closest('[data-page]');
@@ -404,8 +420,8 @@
       const cal = ev.target.closest('[data-ics]');
       if (cal) { const e = state.events.find((x) => x.id === cal.dataset.ics); if (e) ics(e); return; }
       if (ev.target.closest('[data-clear]')) {
-        Object.assign(state, { day: 'all', category: 'all', area: 'all', q: '', savedOnly: false });
-        $('search').value = ''; $('area').value = 'all'; refreshListOnly();
+        Object.assign(state, { day: 'all', category: 'all', area: 'all', q: '', savedOnly: false, family: false, age: '' });
+        $('search').value = ''; $('area').value = 'all'; filterFamily(); refreshListOnly();
       }
     });
 

@@ -669,3 +669,21 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 
 .search-hit>.dfw-event-extras{grid-column:1/-1;margin-top:0}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* Family Picks: age is the primary signal; the score is supporting detail. */
+.family-home{scroll-margin-top:5rem}
+.family-filter{margin-bottom:.7rem;gap:.7rem;align-items:center;flex-wrap:wrap}
+.family-filter label{display:inline-flex;align-items:center;gap:.45rem;font-weight:650}
+.family-filter select{min-height:44px;min-width:6rem}
+.family-filter a{font-size:.85rem;color:inherit;text-underline-offset:3px}
+.family-filter button[aria-pressed=true]{background:#e6f6e5;color:#164335;border-color:#164335}
+.family-signal{margin:.75rem 0;padding:.55rem .65rem;border:1px solid #1c6b5a33;border-radius:.65rem;background:#e6f6e5;color:#164335;overflow-wrap:anywhere}
+.family-badges{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.family-badges span{display:inline-block;font-size:.82rem;padding:.22rem .48rem;border-radius:.35rem}
+.family-age{background:#245e49;color:white;font-weight:750}
+.family-age[data-family-status=unknown]{background:#fff;color:#30463b}
+.family-age[data-family-status=adults-only],.family-age[data-family-status=not-recommended]{background:#7b3b2b;color:white}
+.family-rule{background:#f9e9d6;color:#56321e;font-weight:700}
+.family-score{border:1px solid #245e4960}
+.family-signal .family-why{color:#214b3c;margin:.38rem 0 0;font-size:.82rem;line-height:1.35}
+.family-why a{color:inherit;text-decoration:underline;text-underline-offset:2px}

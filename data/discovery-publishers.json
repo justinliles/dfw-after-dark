@@ -14,6 +14,38 @@
       "url": "https://www.dailydfw.com/events",
       "mode": "editorial-discovery",
       "requiresOrganizerVerification": true
+    },
+    {
+      "id": "dallas-public-library",
+      "name": "Dallas Public Library",
+      "url": "https://dallaslibrary.librarymarket.com/events/upcoming",
+      "adapter": "librarymarket",
+      "mode": "family-discovery",
+      "requiresOrganizerVerification": true
+    },
+    {
+      "id": "dallas-park-recreation",
+      "name": "Dallas Park & Recreation",
+      "url": "https://www.dallasparks.org/calendar.aspx",
+      "adapter": "civicplus",
+      "mode": "family-discovery",
+      "requiresOrganizerVerification": true
+    },
+    {
+      "id": "perot-museum",
+      "name": "Perot Museum of Nature and Science",
+      "url": "https://www.perotmuseum.org/events/",
+      "adapter": "perot",
+      "mode": "family-discovery",
+      "requiresOrganizerVerification": true
+    },
+    {
+      "id": "dallas-arboretum",
+      "name": "Dallas Arboretum and Botanical Garden",
+      "url": "https://www.dallasarboretum.org/events-activities/calendar/",
+      "adapter": "arboretum",
+      "mode": "family-discovery",
+      "requiresOrganizerVerification": true
     }
   ]
 }
