@@ -1,5 +1,93 @@
 [
   {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dallas-arboretum-day-2026-12-05",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Holiday at the Arboretum — Saturday Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dallas-arboretum-sugar-plum-lounge-2026-12-05",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Sugar Plum Lounge",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dallas-stomping-ground-thunderdome-2026-12-04",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Thunderdome",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://stompinggroundcomedy.org/calendar/thunderdome-52/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dpl-afterschool-steam-523398",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Afterschool STEAM",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallaslibrary.librarymarket.com/event/afterschool-steam-523398",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dpl-afterschool-stemmanualidades-extraescolares-523493",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Afterschool STEM/STEM Extraescolar - 3D Ornaments!",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallaslibrary.librarymarket.com/event/afterschool-stemmanualidades-extraescolares-523493",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dpl-oak-lawn-branchs-30th-birthday-550046",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Oak Lawn Library Turns 30: A Y2K Birthday Bash!",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallaslibrary.librarymarket.com/event/oak-lawn-branchs-30th-birthday-550046",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dpl-reindeer-rockets",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Reindeer Straw Rockets",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallaslibrary.librarymarket.com/event/reindeer-rockets",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "added:cec9bd899b2996b657fe873d0e22e7534a1f9809:dpl-stargazing-515821",
+    "type": "added",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Stargazing",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallaslibrary.librarymarket.com/event/stargazing-515821",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
+    "id": "tech:cec9bd899b2996b657fe873d0e22e7534a1f9809",
+    "type": "technology",
+    "date": "2026-12-03T22:01:43+00:00",
+    "title": "Ship Family Picks, age guidance, and Kids Scores",
+    "description": "Website files updated: app.js, how-it-works.html, index.html, mood.html, mood.js, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cec9bd899b2996b657fe873d0e22e7534a1f9809"
+  },
+  {
     "id": "tech:family-picks-2026-12-03-v1",
     "type": "technology",
     "date": "2026-12-03T22:00:15.888Z",
