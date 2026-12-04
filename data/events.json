@@ -12,7 +12,7 @@
     "lng": null,
     "price": "Varies by date",
     "url": "https://www.christmasatgaylordtexan.com/ice",
-    "description": "Seasonal ICE! Featuring Harry Potter opens November 13 and continues into January. Timed tickets and prices vary by date; confirm entry slots with organizer.",
+    "description": "Walk through ice sculptures of scenes from Harry Potter. Timed tickets and prices vary by date; check slots with the organizer.",
     "featured": false,
     "timeTBD": true,
     "familyEvidence": {
@@ -21,6 +21,10 @@
       "audienceMin": 0,
       "audienceLabel": "Gaylord Texan age guidance",
       "fitReason": "A walk-through ice sculpture exhibit designed for families",
+      "durationMinutes": [
+        20,
+        40
+      ],
       "admissionNote": "Ages 3 and under enter free. Guests under 18 need a paying adult with them.",
       "visitorNote": "It’s 9°F inside. Parkas are provided; dress warmly."
     },

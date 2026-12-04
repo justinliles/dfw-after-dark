@@ -19,7 +19,8 @@ test('mature descriptor is not an admission rule',()=>{
 });
 test('all ages and unavailable evidence are not a recommendation or zero',()=>{
  assert.equal(assess({...d,title:'Exhibition',description:'All ages welcome.'}).status,'unknown');
- assert.equal(assess({...d,endTBD:true,timeTBD:true,price:'See organizer'}).score,null);
+ assert.equal(assess({...d,title:'Exhibition',description:'All ages welcome.'}).score,null);
+ assert.equal(assess({...d,endTBD:true,timeTBD:true,price:'See organizer'}).score,65);
 });
 test('missing sources and malicious text cannot create an unsafe link',()=>{
  const row={...d,url:'javascript:alert(1)',familyEvidence:{audienceMin:8,audienceLabel:'<img onerror=alert(1)>'}};
@@ -44,9 +45,15 @@ test('ICE admission does not turn free child tickets or supervision into a minim
  for(const age of [0,3,8,17]) assert.equal(qualifies(r,age),true);
  assert.match(out,/All ages welcome/);assert.match(out,/Ages 3 and under enter free/);
  assert.match(out,/Guests under 18 need a paying adult/);assert.match(out,/9°F/);
- assert.doesNotMatch(out,/Age fit not verified/);assert.equal(r.score,null);
+ assert.doesNotMatch(out,/Age fit not verified/);assert.equal(r.score,69);
+ assert.match(out,/20–40 minutes/); assert.match(out,/start time not scored/);
 });
 test('organizer age source cannot become an unsafe link',()=>{
  const row={...d,familyEvidence:{allAges:true,ageSource:'javascript:alert(1)',admissionNote:'untrusted note'}};
  assert.doesNotMatch(badge(row,true),/All ages welcome|untrusted note|javascript:/);
+});
+
+test('maximum score is 100 when every category is confirmed',()=>{
+ const row={...d,description:d.description+' Wheelchair accessible; advance registration required.'};
+ assert.equal(assess(row).score,100);
 });

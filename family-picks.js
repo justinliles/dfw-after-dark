@@ -48,7 +48,7 @@
       [/\b(?:lego|stem|steam|straw rockets|robotics|coding)\b/i, [6,12],40,'a hands-on building or science activity'],
       [/\b(?:gingerbread house|adaptive decorating|kids craft|make[- ]and[- ]take)\b/i, [5,null],40,'a hands-on craft'],
       [/\b(?:santa.s wonderland|photos? with santa|holiday caravan|toy story night)\b/i,[3,10],35,'a child-centered holiday activity'],
-      [/\b(?:model train|working model railways|dinosaurs live|aquarium holiday puzzle|sea star search)\b/i,[5,null],34,'a kid-friendly exhibit or activity'],
+      [/\b(?:model train|working model railways|ice sculptures?|dinosaurs live|aquarium holiday puzzle|sea star search)\b/i,[5,null],34,'a kid-friendly exhibit or activity'],
       [/\b(?:muppet christmas carol|101 dalmatians kids|youth improv house team|family film)\b/i,[5,null],30,'a family-oriented performance or film'],
       [/\b(?:chess meetup|all-ages.{0,24}dance class|a y2k birthday bash)\b/i,[8,null],38,'an activity kids can participate in'],
       [/\b(?:holiday lights|parade of lights|drone show|dickens in downtown|christmas village)\b/i,[4,null],28,'a visual outing families can enjoy together']
@@ -65,22 +65,29 @@
     const start = new Date(e.start), end = new Date(e.end);
     const h = +start && !e.timeTBD ? Number(hour.format(start)) : null;
     const minutes = +start && +end && !e.timeTBD && !e.endTBD && !/end(?: time)? (?:not published|not listed|unconfirmed|unknown)|end time unpublished/i.test(desc) && day.format(start) === day.format(end) && end > start ? (end-start)/60000 : null;
+    const range = ageSource && Array.isArray(evidence.durationMinutes) && evidence.durationMinutes.length === 2 &&
+      evidence.durationMinutes.every(n=>Number.isInteger(n) && n>=1 && n<=1440) &&
+      evidence.durationMinutes[0]<=evidence.durationMinutes[1] ? evidence.durationMinutes : null;
     const practical = [];
     if (/\b(?:accessible seating|wheelchair accessible|sensory-friendly|adaptive decorating|stroller[- ]friendly|strollers? (?:allowed|welcome)|designated seating)\b/i.test(desc)) practical.push(['published access details',8]);
     if (/\b(?:free (?:admission|parking)|no registration (?:required|needed))\b/i.test(desc) || /^(?:free\b|no charge)/i.test(e.price || '')) practical.push(['free admission, parking or walk-in access',7]);
     if (/\b(?:advance registration required|registration is required|registration required)\b/i.test(desc)) practical.push(['registration details are published',3]);
     const activity = f ? f[2] : hands ? 36 : 26;
     const ageFit = targetAge ? 25 : family ? 23 : 20;
-    const timing = h == null ? 0 : (h >= 8 && h < 18 ? 15 : h < 21 && h >= 18 ? 8 : 2) + (minutes == null ? 0 : minutes >= 20 && minutes <= 100 ? 10 : minutes <= 180 ? 6 : 3);
-    const logistics = Math.min(15,practical.reduce((a,b)=>a+b[1],0));
+    const length = range ? range[1] : minutes;
+    const durationPoints = length == null ? 0 : (range ? range[0] : length)>=20 && length<=100 ? 10 : length<=180 ? 6 : 3;
+    const startPoints = h == null ? 0 : h>=8 && h<18 ? 15 : h>=18 && h<21 ? 8 : 2;
+    const logistics = Math.min(10,practical.reduce((a,b)=>a+b[1],0));
     const reasons = [ageSource && evidence.fitReason ? evidence.fitReason : f ? f[3] : hands ? 'a participatory activity' : 'a published audience age band'];
-    if (minutes != null) reasons.push(Math.round(minutes)+' minutes');
+    if (range) reasons.push(range.join('–')+' minutes (organizer estimate)');
+    else if (minutes != null) reasons.push(Math.round(minutes)+' minutes');
     if (h != null) reasons.push(h < 18 && h >= 8 ? 'daytime start' : 'evening start');
+    if (h == null) reasons.push('start time not scored');
     if (practical.length) reasons.push(practical[0][0]);
     if (teenRating) reasons.push('parental discretion advised');
-    const score = h == null && !practical.length ? null : activity+ageFit+timing+logistics;
+    const score = activity+ageFit+startPoints+durationPoints+logistics;
     const ageNote = evidence.audienceLabel || (targetAge ? 'Organizer audience guidance' : 'Editorial age estimate');
-    return {...ageInfo,status:'recommended',score,min,max,rule,ageNote,reason:reasons.join(' · ')+(score == null ? '. Not enough info to score.' : '.'),source};
+    return {...ageInfo,status:'recommended',score,min,max,rule,ageNote,reason:reasons.join(' · ')+'.',source};
   }
   function qualifies(r, age) {
     if (r.status !== 'recommended') return false;
