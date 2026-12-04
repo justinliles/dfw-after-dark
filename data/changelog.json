@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:25239533474fac843b5bbb5d51a6c3e17692dc31",
+    "type": "technology",
+    "date": "2026-12-04T00:27:19+00:00",
+    "title": "Condense desktop Home and Events to surface the shortlist and calendar",
+    "description": "Website files updated: how-it-works.html, index.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/25239533474fac843b5bbb5d51a6c3e17692dc31"
+  },
+  {
     "id": "tech:0c20cbc41fe5647ee6a202b9b874fd832e30f8a2",
     "type": "technology",
     "date": "2026-12-04T00:15:21+00:00",
