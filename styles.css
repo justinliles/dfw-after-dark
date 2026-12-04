@@ -695,3 +695,50 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .family-score{border:1px solid #245e4960}
 .family-signal .family-why{color:#214b3c;margin:.38rem 0 0;font-size:.82rem;line-height:1.35}
 .family-why a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+
+/* Wide screens should show useful content on the first screen, not a taller masthead. */
+@media (min-width:981px){
+  .compact-home,.events-page{--max:1460px}
+  .compact-home .home-hero{padding:clamp(28px,3.3vw,48px) 0 clamp(26px,3vw,42px)}
+  .home-hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(20px,3.5vw,54px);align-items:center}
+  .compact-home .home-hero h1{font-size:clamp(44px,4.65vw,76px);line-height:.93}
+  .compact-home .home-lede{font-size:clamp(16px,1.35vw,19px);line-height:1.42;margin:14px 0 0;max-width:49ch}
+  .home-hero-tools{padding:14px 16px;border:1px solid var(--line);border-radius:18px;background:rgba(16,43,54,.6)}
+  .home-hero-tools .hero-search{margin:0 0 10px;min-height:54px}
+  .home-hero-tools .hero-search input{padding:7px 10px;font-size:16px}
+  .home-hero-tools .hero-search button{padding:7px 14px;white-space:nowrap}
+  .home-hero-tools .home-button{min-height:40px;padding:8px 12px}
+  .home-hero-tools .home-quick-tags{margin-top:10px;gap:6px}
+  .home-hero-tools .home-quick-tags a{padding:6px 10px;font-size:13px}
+  .compact-home .home-section{padding-block:34px}
+  .compact-home .home-heading{margin-bottom:12px}
+  .compact-home .home-heading h2{font-size:clamp(38px,4.1vw,56px);line-height:1}
+  .compact-home .home-heading h2 br{display:none}
+  .compact-home .home-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .compact-home .home-pick{padding:17px 18px}
+  .compact-home .home-pick h3{font-size:clamp(25px,2.3vw,34px);margin-block:7px}
+  .events-page .hero{padding:16px 0 19px}
+  .events-page .hero-inner{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:clamp(25px,5vw,78px);align-items:center}
+  .events-page .hero h1{font-size:clamp(46px,5vw,76px);line-height:.9}
+  .events-page .hero .lede{font-size:17px;margin-top:14px}
+  .events-page .hero .pulse{margin-top:8px}
+  .events-page .hero-next .nexthead{margin-bottom:5px}
+  .events-page .hero-next .ticket{--stub:76px}
+  .events-page .hero-next .stub .dnum{font-size:51px}
+  .events-page .hero-next .tbody{padding:13px 16px;gap:5px}
+  .events-page .hero-next .ticket h3{font-size:clamp(27px,2.55vw,38px);overflow-wrap:anywhere}
+  .events-page .hero-next .meta{display:flex;flex-wrap:wrap;gap:3px 15px}
+  .events-page .hero-next .desc{-webkit-line-clamp:1}
+  .events-page .hero-next .dfw-source{margin-top:2px}
+  .events-page .hero-next .family-signal{margin:2px 0;padding:5px 7px}
+  .events-page .hero-next .actions{margin-top:3px}
+  .events-page .hero-next .btn{min-height:36px;padding-inline:10px}
+  .events-page .days{padding-block:8px}
+  .events-page .day{padding-block:5px}
+  .events-page .day .num{font-size:28px}
+  .events-page .day.all .num{font-size:25px}
+  .events-page .explore .heading{padding-top:14px;margin-bottom:8px}
+  .events-page .explore .heading h2{font-size:clamp(36px,3.7vw,52px)}
+  .events-page .filters{gap:6px;margin-bottom:12px}
+  .events-page .layout{gap:24px}
+}
