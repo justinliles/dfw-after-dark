@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:0c20cbc41fe5647ee6a202b9b874fd832e30f8a2",
+    "type": "technology",
+    "date": "2026-12-04T00:15:21+00:00",
+    "title": "Score verified family activities when showtimes are unknown",
+    "description": "Website files updated: how-it-works.html, index.html, mood.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/0c20cbc41fe5647ee6a202b9b874fd832e30f8a2"
+  },
+  {
     "id": "tech:9b85cb4540acc6cd3cedaea4c6252e5976b1a93d",
     "type": "technology",
     "date": "2026-12-04T00:13:21+00:00",
