@@ -15,7 +15,10 @@
     const title = String(e.title || ''), desc = String(e.description || '');
     const evidence = e.familyEvidence || {};
     const source = /^https:\/\//.test(e.sourceUrl || '') ? e.sourceUrl : /^https:\/\//.test(e.url || '') ? e.url : '';
-    const unknown = {status:'unknown',score:null,min:null,max:null,rule:'',ageNote:'',reason:'Not enough info to score.',source};
+    const ageSource = /^https:\/\//.test(evidence.ageSource || '') ? evidence.ageSource : '';
+    const ageInfo = {allAges:!!ageSource && evidence.allAges === true, admissionNote:ageSource ? evidence.admissionNote || '' : '',
+      visitorNote:ageSource ? evidence.visitorNote || '' : '', ageSource};
+    const unknown = {...ageInfo,status:'unknown',score:null,min:null,max:null,rule:'',ageNote:'',reason:'Not enough info to score.',source};
     if (!source) return unknown;
     // Admission and age suitability are distinct. Price bands and "under 18 with an adult" are never minimums.
     const hard = desc.match(/\b(?:must be\s+(?:at least\s+)?(\d{1,2})\s*(?:\+|or older|years old)|(?:ages?\s*)?(\d{1,2})\s*(?:\+|and over|and older|or older)\s*(?:only|required|to attend)|no\s+(?:one|guests?|admission)\s+under\s+(\d{1,2}))/i);
@@ -70,14 +73,14 @@
     const ageFit = targetAge ? 25 : family ? 23 : 20;
     const timing = h == null ? 0 : (h >= 8 && h < 18 ? 15 : h < 21 && h >= 18 ? 8 : 2) + (minutes == null ? 0 : minutes >= 20 && minutes <= 100 ? 10 : minutes <= 180 ? 6 : 3);
     const logistics = Math.min(15,practical.reduce((a,b)=>a+b[1],0));
-    const reasons = [f ? f[3] : hands ? 'a participatory activity' : 'a published audience age band'];
+    const reasons = [ageSource && evidence.fitReason ? evidence.fitReason : f ? f[3] : hands ? 'a participatory activity' : 'a published audience age band'];
     if (minutes != null) reasons.push(Math.round(minutes)+' minutes');
     if (h != null) reasons.push(h < 18 && h >= 8 ? 'daytime start' : 'evening start');
     if (practical.length) reasons.push(practical[0][0]);
     if (teenRating) reasons.push('parental discretion advised');
     const score = h == null && !practical.length ? null : activity+ageFit+timing+logistics;
     const ageNote = evidence.audienceLabel || (targetAge ? 'Organizer audience guidance' : 'Editorial age estimate');
-    return {status:'recommended',score,min,max,rule,ageNote,reason:reasons.join(' · ')+(score == null ? '. Not enough info to score.' : '.'),source};
+    return {...ageInfo,status:'recommended',score,min,max,rule,ageNote,reason:reasons.join(' · ')+(score == null ? '. Not enough info to score.' : '.'),source};
   }
   function qualifies(r, age) {
     if (r.status !== 'recommended') return false;
@@ -87,13 +90,15 @@
   }
   function badge(e, full=false) {
     const r=assess(e);
-    const label=r.status==='recommended' ? (r.min===0 && r.max===null ? 'Best for all ages' : 'Best for ages '+band(r.min,r.max))
-      : r.status==='adults-only' ? r.rule || 'Adults only' : r.status==='not-recommended' ? 'Kids not recommended' : 'Age fit not verified';
+    const openToAll=r.allAges && !r.rule && r.status!=='adults-only';
+    const label=r.status==='recommended' ? (r.min===0 && r.max===null ? (openToAll?'All ages welcome':'Best for all ages') : 'Best for ages '+band(r.min,r.max))
+      : r.status==='adults-only' ? r.rule || 'Adults only' : r.status==='not-recommended' ? 'Kids not recommended' : openToAll ? 'All ages welcome' : 'Age fit not verified';
     return '<div class="family-signal"><div class="family-badges"><span class="family-age" data-family-status="'+r.status+'">'+esc(label)+'</span>'
+      +(openToAll && label!=='All ages welcome'?'<span class="family-rule">All ages welcome</span>':'')
       +(r.rule && r.status!=='adults-only'?'<span class="family-rule">'+esc(r.rule)+'</span>':'')
       +(r.score!==null?'<span class="family-score">Kids Score <b>'+r.score+'/100</b></span>':'<span class="family-score">Kids Score: not rated</span>')+'</div>'
-      +'<p class="family-why">'+esc(r.reason)+'</p>'
-      +(full && (r.ageNote||r.rule)?'<p class="family-why">'+esc(r.ageNote)+(r.ageNote&&r.rule?' · ':'')+(r.rule?'Admission rule from the event listing':'')+' <a href="'+esc(r.source)+'" target="_blank" rel="noopener noreferrer">Check source ↗</a></p>':'')+'</div>';
+      +'<p class="family-why">'+esc([r.admissionNote,r.visitorNote,r.reason].filter(Boolean).join(' '))+'</p>'
+      +(full && (r.ageNote||r.rule||r.ageSource)?'<p class="family-why">'+esc(r.ageNote)+(r.ageNote&&r.rule?' · ':'')+(r.rule?'Admission rule from the event listing':'')+' <a href="'+esc(r.ageSource||r.source)+'" target="_blank" rel="noopener noreferrer">Check source ↗</a></p>':'')+'</div>';
   }
   return {assess,qualifies,badge};
 });

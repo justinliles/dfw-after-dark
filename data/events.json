@@ -11,10 +11,20 @@
     "lat": null,
     "lng": null,
     "price": "Varies by date",
-    "url": "https://www.christmasatgaylordtexan.com/offers",
+    "url": "https://www.christmasatgaylordtexan.com/ice",
     "description": "Seasonal ICE! Featuring Harry Potter opens November 13 and continues into January. Timed tickets and prices vary by date; confirm entry slots with organizer.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243",
+      "allAges": true,
+      "audienceMin": 0,
+      "audienceLabel": "Gaylord Texan age guidance",
+      "fitReason": "A walk-through ice sculpture exhibit designed for families",
+      "admissionNote": "Ages 3 and under enter free. Guests under 18 need a paying adult with them.",
+      "visitorNote": "It’s 9°F inside. Parkas are provided; dress warmly."
+    },
+    "ticketUrl": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243"
   },
   {
     "id": "mckinney-trinity-falls-tour-trees-2026",
@@ -65,7 +75,14 @@
     "url": "https://www.visitsealife.com/grapevine/whats-inside/events-page/",
     "description": "Aquarium puzzle trail through January 1 per Grapevine event calendar; check admission and daily holiday opening hours.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.visitsealife.com/grapevine/whats-inside/events-page/",
+      "allAges": true,
+      "audienceMin": 0,
+      "audienceLabel": "SEA LIFE Grapevine age guidance",
+      "fitReason": "A holiday sea-star hunt included with aquarium admission"
+    }
   },
   {
     "id": "dallas-dtc-carol-2026-12-03-1930",
@@ -82,7 +99,13 @@
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
     "description": "Stage adaptation of Dickens' holiday classic. Discovery: Daily DFW; dates and showtimes confirmed by venue. Scheduled start 19:30 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "audienceMin": 5,
+      "audienceLabel": "Dallas Theater Center recommends ages 5+",
+      "fitReason": "The production is not recommended for children under 5"
+    }
   },
   {
     "id": "grapevine-christmas-cartoons-2026-12-03",
@@ -453,7 +476,13 @@
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
     "description": "Stage adaptation of Dickens' holiday classic. Discovery: Daily DFW; dates and showtimes confirmed by venue. Scheduled start 19:30 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "audienceMin": 5,
+      "audienceLabel": "Dallas Theater Center recommends ages 5+",
+      "fitReason": "The production is not recommended for children under 5"
+    }
   },
   {
     "id": "grapevine-christmas-cartoons-2026-12-04",
@@ -536,7 +565,11 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
+      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
+    }
   },
   {
     "id": "plano-wood-cutout-ornaments-2026-12-04",
@@ -744,7 +777,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "dallas-tbt-nutcracker-2026-12-04-2000",
@@ -814,7 +852,13 @@
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
     "description": "Stage adaptation of Dickens' holiday classic. Discovery: Daily DFW; dates and showtimes confirmed by venue. Scheduled start 14:00 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "audienceMin": 5,
+      "audienceLabel": "Dallas Theater Center recommends ages 5+",
+      "fitReason": "The production is not recommended for children under 5"
+    }
   },
   {
     "id": "dallas-dtc-carol-2026-12-05-2000",
@@ -831,7 +875,13 @@
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
     "description": "Stage adaptation of Dickens' holiday classic. Discovery: Daily DFW; dates and showtimes confirmed by venue. Scheduled start 20:00 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "audienceMin": 5,
+      "audienceLabel": "Dallas Theater Center recommends ages 5+",
+      "fitReason": "The production is not recommended for children under 5"
+    }
   },
   {
     "id": "grapevine-mrs-claus-storytime-2026-12-05",
@@ -930,7 +980,11 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
+      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
+    }
   },
   {
     "id": "dallas-arboretum-day-2026-12-05",
@@ -948,7 +1002,11 @@
     "sourceName": "Dallas Arboretum",
     "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
     "description": "Explore the holiday displays and Christmas Village, where families can look for scavenger-hunt clues and visit the seasonal shops.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+      "admissionNote": "Children younger than 3 enter free; child ticket prices apply to ages 3–12."
+    }
   },
   {
     "id": "dallas-sammons-drum-dance-2026-12-05",
@@ -964,7 +1022,12 @@
     "price": "$15 adults / $5 children",
     "url": "https://sammonsartcenter.org/events/week/2026-11-30/",
     "description": "All-ages, all-levels dance class with live African drumming; first-time participants welcome.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://sammonsartcenter.org/events/week/2026-11-30/",
+      "allAges": true,
+      "admissionNote": "The venue lists tickets at $15 for adults and $5 for children."
+    }
   },
   {
     "id": "grapevine-train-show-2026-12-05",
@@ -1092,7 +1155,12 @@
     "price": "Check registration",
     "url": "https://mckinneytexas.libcal.com/calendar/jjgl/Saturday_Chess_Meetup",
     "description": "Friendly chess matches for all skill levels.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://mckinneytexas.libcal.com/calendar/jjgl/Saturday_Chess_Meetup",
+      "allAges": true,
+      "visitorNote": "All skill levels are welcome. This is a meetup, not a lesson."
+    }
   },
   {
     "id": "plano-gift-christmas-2026-12-05-1100",
@@ -1108,7 +1176,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "grapevine-ceramic-demo-2026-12-05",
@@ -1174,7 +1247,12 @@
     "price": "$15",
     "url": "https://ntpa.org/event/starcatchers-gingerbread-house-making-workshop/",
     "description": "All-ages adaptive decorating workshop designed for individuals with disabilities; make a house with graham crackers, icing and candy.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://ntpa.org/event/starcatchers-gingerbread-house-making-workshop/",
+      "allAges": true,
+      "visitorNote": "Designed for participants with disabilities."
+    }
   },
   {
     "id": "plano-gift-christmas-2026-12-05-1500",
@@ -1190,7 +1268,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "plano-watercolor-cards-2026-12-05",
@@ -1355,7 +1438,15 @@
     "price": "Free; RSVP encouraged",
     "url": "https://attpac.org/news/reliant-lights-your-holidays-2026",
     "description": "Outdoor holiday festival with live music from Empire 6, light projections, snow play, mini golf and a market.",
-    "featured": true
+    "featured": true,
+    "familyEvidence": {
+      "ageSource": "https://attpac.org/news/reliant-lights-your-holidays-2026",
+      "allAges": true,
+      "audienceMin": 0,
+      "audienceLabel": "AT&T Performing Arts Center family programming",
+      "fitReason": "A free family festival with Santa, snow and lights",
+      "visitorNote": "The event includes fireworks."
+    }
   },
   {
     "id": "mckinney-candlelight-2026-12-05",
@@ -1515,7 +1606,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "dallas-tbt-nutcracker-2026-12-05-2000",
@@ -1565,7 +1661,13 @@
     "url": "https://attpac.org/event/dallas-theater-center-a-christmas-carol",
     "description": "Stage adaptation of Dickens' holiday classic. Discovery: Daily DFW; dates and showtimes confirmed by venue. Scheduled start 14:00 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://dallastheatercenter.org/shows/a-christmas-carol-2026/",
+      "audienceMin": 5,
+      "audienceLabel": "Dallas Theater Center recommends ages 5+",
+      "fitReason": "The production is not recommended for children under 5"
+    }
   },
   {
     "id": "grapevine-holiday-caravan-2026-12-06",
@@ -1695,7 +1797,11 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
+      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
+    }
   },
   {
     "id": "dallas-tbt-nutcracker-2026-12-06-1400",
@@ -1759,7 +1865,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "grapevine-elvis-2026-12-06",
@@ -1871,7 +1982,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "grapevine-muppet-carol-2026-12-07",
@@ -1999,7 +2115,11 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
+      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
+    }
   },
   {
     "id": "plano-gilbreath-exhibition-2026-12-08",
@@ -2127,7 +2247,11 @@
     "price": "Included in general admission; free for members",
     "url": "https://www.heardmuseum.org/dinosaurs-live/",
     "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
+      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
+    }
   },
   {
     "id": "plano-assembly-lights-2026-12-09",
@@ -2207,7 +2331,12 @@
     "price": "$24.95–$66.95 standard; $76.95 premium listed",
     "url": "https://prestonwoodgoc.org/index.html",
     "description": "A large-scale Christmas pageant with live orchestra, choir and theatrical staging.",
-    "featured": false
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://prestonwoodgoc.org/faq.html",
+      "admissionNote": "Everyone attending, including children, needs a paid ticket.",
+      "visitorNote": "The show uses strobes, fog, lasers and loud sound effects."
+    }
   },
   {
     "id": "plano-james-joni-2026-12-09",

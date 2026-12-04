@@ -29,3 +29,24 @@ test('missing sources and malicious text cannot create an unsafe link',()=>{
 test('published duration contributes only when verified and matches Central date',()=>{
  assert.equal(assess(d).score-assess({...d,endTBD:true}).score,10);
 });
+test('verified all-ages admission is distinct from a narrower age-fit filter',()=>{
+ const row={...d,familyEvidence:{allAges:true,ageSource:'https://example.com/age-policy',audienceMin:8,visitorNote:'<script>alert(1)</script>'}};
+ const out=badge(row,true);
+ assert.match(out,/Best for ages 8\+/); assert.match(out,/All ages welcome/);
+ assert.match(out,/https:\/\/example.com\/age-policy/); assert.doesNotMatch(out,/<script>/);
+ assert.equal(qualifies(assess(row),6),false);
+ assert.doesNotMatch(badge({...row,familyEvidence:{...row.familyEvidence,minimumRequired:8}},true),/All ages welcome/);
+});
+test('ICE admission does not turn free child tickets or supervision into a minimum',()=>{
+ const row=require('../data/events.json').find(e=>e.id==='grapevine-ice-harry-potter-2026');
+ const r=assess(row), out=badge(row,true);
+ assert.equal(r.status,'recommended');assert.equal(r.rule,'');
+ for(const age of [0,3,8,17]) assert.equal(qualifies(r,age),true);
+ assert.match(out,/All ages welcome/);assert.match(out,/Ages 3 and under enter free/);
+ assert.match(out,/Guests under 18 need a paying adult/);assert.match(out,/9°F/);
+ assert.doesNotMatch(out,/Age fit not verified/);assert.equal(r.score,null);
+});
+test('organizer age source cannot become an unsafe link',()=>{
+ const row={...d,familyEvidence:{allAges:true,ageSource:'javascript:alert(1)',admissionNote:'untrusted note'}};
+ assert.doesNotMatch(badge(row,true),/All ages welcome|untrusted note|javascript:/);
+});
