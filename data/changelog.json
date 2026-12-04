@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:9b85cb4540acc6cd3cedaea4c6252e5976b1a93d",
+    "type": "technology",
+    "date": "2026-12-04T00:13:21+00:00",
+    "title": "Verify family age guidance for 23 active DFW listings",
+    "description": "Website files updated: how-it-works.html, index.html, mood.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/9b85cb4540acc6cd3cedaea4c6252e5976b1a93d"
+  },
+  {
     "id": "tech:1f8641b5965cdb89cea1bf493c23a14bc821e543",
     "type": "technology",
     "date": "2026-12-03T23:28:53+00:00",
