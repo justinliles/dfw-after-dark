@@ -1,5 +1,15 @@
 [
   {
+    "id": "removed:8fe8c2180eb9a28bac45dbf90fab5a0eb57766cb:plano-farmstead-lights-2026-12-05",
+    "type": "removed",
+    "date": "2026-12-05T17:25:29+00:00",
+    "title": "Lights on the Farmstead",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/lights-on-the-farm-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/8fe8c2180eb9a28bac45dbf90fab5a0eb57766cb"
+  },
+  {
     "id": "removed:ba8df2315d9cb9eb8d203f28fc96ff97a7fba370:plano-farmstead-lights-2026-12-05",
     "type": "removed",
     "date": "2026-12-05T17:25:00Z",
