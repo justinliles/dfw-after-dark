@@ -1,5 +1,25 @@
 [
   {
+    "id": "removed:456f752d6985294ba0083b5b817cb7faeb093e2e:addison-vitruvian-havana-2026-12-05",
+    "type": "removed",
+    "date": "2026-12-05T02:33:22Z",
+    "title": "Vitruvian Lights — HavanaNRG Latin Orchestra",
+    "description": "Concert date not confirmed; the separate lights walk is unchanged.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/event/vitruvian-lights/477/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/456f752d6985294ba0083b5b817cb7faeb093e2e"
+  },
+  {
+    "id": "removed:456f752d6985294ba0083b5b817cb7faeb093e2e:dallas-reliant-lights-2026-12-05",
+    "type": "removed",
+    "date": "2026-12-05T02:33:22Z",
+    "title": "Reliant Lights Your Holidays",
+    "description": "Weather reschedule to December 13, outside this edition. Existing RSVPs honored.",
+    "area": "Dallas",
+    "url": "https://attpac.org/event/reliant-lights-your-holidays-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/456f752d6985294ba0083b5b817cb7faeb093e2e"
+  },
+  {
     "id": "added:daeca75a9bcb2fe12b3e3a1592b3381b1ace75e1:dallas-arboretum-day-2026-12-04",
     "type": "added",
     "date": "2026-12-04T15:15:06+00:00",
