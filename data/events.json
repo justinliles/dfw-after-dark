@@ -1064,38 +1064,6 @@
     "featured": false
   },
   {
-    "id": "plano-dickens-2026-12-05",
-    "title": "Dickens in Downtown Plano",
-    "category": "Holiday",
-    "start": "2026-12-05T16:00:00-06:00",
-    "end": "2026-12-05T21:00:00-06:00",
-    "venue": "Haggard Park and Downtown Plano Arts District",
-    "area": "Plano",
-    "address": "1021 E 15th St, Plano, TX",
-    "lat": 33.019726,
-    "lng": -96.700465,
-    "price": "Free",
-    "url": "https://events.visitplano.com/event/dickens-in-downtown-plano-2026",
-    "description": "Historic downtown festival with makers, ice carving, cocoa and tree lighting.",
-    "featured": true
-  },
-  {
-    "id": "addison-aglow-2026-12-05",
-    "title": "Addison Aglow",
-    "category": "Markets & Festivals",
-    "start": "2026-12-05T17:00:00-06:00",
-    "end": "2026-12-05T21:00:00-06:00",
-    "venue": "Addison Circle Park",
-    "area": "Addison",
-    "address": "4970 Addison Circle, Addison, TX 75001",
-    "lat": 32.961391,
-    "lng": -96.826466,
-    "price": "Free",
-    "url": "https://www.addisontx.gov/Events-directory/2026-Events/Addison-Aglow",
-    "description": "Orchestral music, holiday projections, a large tree and a drone display.",
-    "featured": true
-  },
-  {
     "id": "addison-vitruvian-lights-2026-12-05",
     "title": "Vitruvian Lights — Evening Walk",
     "category": "Outdoors",
@@ -1150,30 +1118,6 @@
     "featured": false
   },
   {
-    "id": "dallas-reliant-lights-2026-12-05",
-    "title": "Reliant Lights Your Holidays",
-    "category": "Festivals",
-    "start": "2026-12-05T17:30:00-06:00",
-    "end": "2026-12-05T20:30:00-06:00",
-    "venue": "Sammons Park, AT&T Performing Arts Center",
-    "area": "Dallas",
-    "address": "2403 Flora St, Dallas, TX 75201",
-    "lat": 32.789885,
-    "lng": -96.797686,
-    "price": "Free; RSVP encouraged",
-    "url": "https://attpac.org/news/reliant-lights-your-holidays-2026",
-    "description": "Outdoor holiday festival with live music from Empire 6, light projections, snow play, mini golf and a market.",
-    "featured": true,
-    "familyEvidence": {
-      "ageSource": "https://attpac.org/news/reliant-lights-your-holidays-2026",
-      "allAges": true,
-      "audienceMin": 0,
-      "audienceLabel": "AT&T Performing Arts Center family programming",
-      "fitReason": "A free family festival with Santa, snow and lights",
-      "visitorNote": "The event includes fireworks."
-    }
-  },
-  {
     "id": "mckinney-candlelight-2026-12-05",
     "title": "Christmas by Candlelight",
     "category": "Live Music",
@@ -1187,22 +1131,6 @@
     "price": "$35",
     "url": "https://www.belladonnachapel.com/registration",
     "description": "Holiday classics performed by Dallas symphony musicians in a candlelit chapel.",
-    "featured": true
-  },
-  {
-    "id": "addison-vitruvian-havana-2026-12-05",
-    "title": "Vitruvian Lights — HavanaNRG Latin Orchestra",
-    "category": "Live Music",
-    "start": "2026-12-05T18:00:00-06:00",
-    "end": "2026-12-05T22:00:00-06:00",
-    "venue": "Vitruvian Park",
-    "area": "Addison",
-    "address": "3966 Vitruvian Way, Addison, TX 75001",
-    "lat": 32.937502,
-    "lng": -96.849273,
-    "price": "Free admission; $15 cash event parking",
-    "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Live Latin orchestra among illuminated trees. City tourism calendar confirms the date; leashed pets welcome under park rules.",
     "featured": true
   },
   {
@@ -1656,6 +1584,24 @@
     }
   },
   {
+    "id": "plano-dickens-2026-12-05",
+    "title": "Dickens in Downtown Plano",
+    "category": "Holiday",
+    "start": "2026-12-06T16:00:00-06:00",
+    "end": "2026-12-06T20:00:00-06:00",
+    "venue": "Haggard Park and Downtown Plano Arts District",
+    "area": "Plano",
+    "address": "1021 E 15th St, Plano, TX",
+    "lat": 33.019726,
+    "lng": -96.700465,
+    "price": "Free",
+    "url": "https://visitdowntownplano.com/event/dickens-in-downtown-plano-2026/",
+    "description": "Weather reschedule: Sunday, December 6, 4–8 p.m. Free family festival with makers, ice carving and a 7 p.m. tree lighting.",
+    "featured": true,
+    "sourceUrl": "https://visitdowntownplano.com/event/dickens-in-downtown-plano-2026/",
+    "sourceName": "Downtown Plano / Plano Arts & Events"
+  },
+  {
     "id": "grapevine-judy-pie-gingerbread-2026-12-06",
     "title": "Hanukkah Gingerbread House Decorating",
     "category": "Art & Culture",
@@ -1686,6 +1632,24 @@
     "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
     "description": "Walk through the illuminated playground and public space.",
     "featured": false
+  },
+  {
+    "id": "addison-aglow-2026-12-05",
+    "title": "Addison Aglow",
+    "category": "Markets & Festivals",
+    "start": "2026-12-06T17:00:00-06:00",
+    "end": "2026-12-06T21:00:00-06:00",
+    "venue": "Addison Circle Park",
+    "area": "Addison",
+    "address": "4970 Addison Circle, Addison, TX 75001",
+    "lat": 32.961391,
+    "lng": -96.826466,
+    "price": "Free",
+    "url": "https://visitaddison.com/holidays/",
+    "description": "Weather reschedule: Sunday, December 6, 5–9 p.m. Tree lighting at 6 p.m.; drone show at 8 p.m.",
+    "featured": true,
+    "sourceUrl": "https://visitaddison.com/holidays/",
+    "sourceName": "Visit Addison"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-06",
