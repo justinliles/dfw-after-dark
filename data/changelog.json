@@ -1,5 +1,15 @@
 [
   {
+    "id": "removed:ba8df2315d9cb9eb8d203f28fc96ff97a7fba370:plano-farmstead-lights-2026-12-05",
+    "type": "removed",
+    "date": "2026-12-05T17:25:00Z",
+    "title": "Lights on the Farmstead",
+    "description": "Saturday, Dec 5 was closed by the organizer due to weather. Ticket holders can contact Brushfire for exchanges. The separately listed Sunday occurrence is unchanged.",
+    "area": "Plano",
+    "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba8df2315d9cb9eb8d203f28fc96ff97a7fba370"
+  },
+  {
     "id": "added:f3de04904c23bb271044a333bf17a95022020e40:dallas-arboretum-day-2026-12-11",
     "type": "added",
     "date": "2026-12-05T15:25:27+00:00",
