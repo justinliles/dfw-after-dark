@@ -28,7 +28,8 @@
       "admissionNote": "Ages 3 and under enter free; guests under 18 require an accompanying paying adult.",
       "visitorNote": "9°F inside; parkas provided."
     },
-    "ticketUrl": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243"
+    "ticketUrl": "https://tickets.gaylordtexan.com/eventperformances.asp?evt=243",
+    "endTBD": true
   },
   {
     "id": "mckinney-trinity-falls-tour-trees-2026",
@@ -45,7 +46,8 @@
     "url": "https://www.trinityfalls.com/tour-trees",
     "description": "Ten themed trees in model homes through December 13. Monday–Saturday 10 AM–5 PM; Sunday noon–5 PM. Free; RSVP encouraged.",
     "featured": true,
-    "timeTBD": true
+    "timeTBD": true,
+    "endTBD": true
   },
   {
     "id": "grapevine-santa-wonderland-2026-11-23",
@@ -62,7 +64,8 @@
     "url": "https://www.grapevinetexasusa.com/event/santa%E2%80%99s-wonderland-at-grapevine-bass-pro-shops/42477/",
     "description": "Seasonal free Santa photo experience. Reserve an appointment and confirm current daily hours with the organizer.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "endTBD": true
   },
   {
     "id": "grapevine-sea-life-elf-search-2026-11-23",
@@ -88,7 +91,8 @@
       "fitReason": "A holiday sea-star hunt included with aquarium admission"
     },
     "sourceUrl": "https://www.visitsealife.com/grapevine/whats-inside/events-page/the-sea-star-search-with-the-elf-on-the-shelf/",
-    "sourceName": "SEA LIFE Grapevine"
+    "sourceName": "SEA LIFE Grapevine",
+    "endTBD": true
   },
   {
     "id": "dallas-dso-muppet-carol-2026-12-06",
@@ -105,7 +109,8 @@
     "url": "https://www.dallassymphony.org/productions/disneys-the-muppet-christmas-carol-in-concert-live-to-film/",
     "description": "Dallas Symphony Orchestra performs the film score live alongside the screening. Discovery: Daily DFW; organizer dates and prices supersede publisher cards. Scheduled start 14:00 Central; end time not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "endTBD": true
   },
   {
     "id": "dallas-dtc-carol-2026-12-06-1400",
@@ -128,7 +133,8 @@
       "audienceMin": 5,
       "audienceLabel": "Dallas Theater Center recommends ages 5+",
       "fitReason": "The production is not recommended for children under 5"
-    }
+    },
+    "endTBD": true
   },
   {
     "id": "grapevine-holiday-caravan-2026-12-06",
@@ -145,7 +151,8 @@
     "url": "https://www.grapevinetexasusa.com/event/coca%E2%80%91cola-holiday-caravan-at-gaylord-texan-resort/42487/",
     "description": "Holiday photo opportunities and festive activities; organizer lists Dec 6–9, hours not published.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "endTBD": true
   },
   {
     "id": "grapevine-mrs-claus-storytime-2026-12-06",
@@ -162,7 +169,8 @@
     "url": "https://www.grapevinetexasusa.com/event/mrs-claus-storytime-at-settlement-to-city-museums/42538/",
     "description": "Sessions start 1, 2:30, 4 and 5:30 PM; duration not listed. Stories, photos and holiday crafts.",
     "featured": false,
-    "timeTBD": true
+    "timeTBD": true,
+    "endTBD": true
   },
   {
     "id": "dallas-arboretum-day-2026-12-06",
@@ -472,7 +480,7 @@
     "lng": -96.849273,
     "price": "Free admission and regular parking",
     "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed. Special concert on December 5.",
+    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed.",
     "featured": false
   },
   {
@@ -635,7 +643,7 @@
     "lng": -96.849273,
     "price": "Free admission and regular parking",
     "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed. Special concert on December 5.",
+    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed.",
     "featured": false
   },
   {
@@ -861,7 +869,7 @@
     "lng": -96.849273,
     "price": "Free admission and regular parking",
     "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed. Special concert on December 5.",
+    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed.",
     "featured": false
   },
   {
@@ -1007,7 +1015,7 @@
     "lng": -96.849273,
     "price": "Free admission and regular parking",
     "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed. Special concert on December 5.",
+    "description": "Illuminated tree-lined park with waterside paths; pets must remain leashed.",
     "featured": false
   },
   {
@@ -1248,7 +1256,7 @@
   {
     "id": "mckinney-glass-fusing-2026-12-10",
     "title": "Glass Fusing Christmas Tree Workshop",
-    "category": "Art & Culture",
+    "category": "Creative Workshops",
     "start": "2026-12-10T18:30:00-06:00",
     "end": "2026-12-10T20:30:00-06:00",
     "venue": "Walls of Clay",
@@ -1523,7 +1531,7 @@
   {
     "id": "mckinney-farmers-market-2026-12-12",
     "title": "McKinney Farmers Market",
-    "category": "Markets",
+    "category": "Markets & Festivals",
     "start": "2026-12-12T08:00:00-06:00",
     "end": "2026-12-12T12:00:00-06:00",
     "venue": "Chestnut Square Historic Village",
@@ -1603,7 +1611,7 @@
   {
     "id": "mckinney-sandstone-workshop-2026-12-12",
     "title": "Stoneware Sandstone Collection Workshop",
-    "category": "Art & Culture",
+    "category": "Creative Workshops",
     "start": "2026-12-12T10:00:00-06:00",
     "end": "2026-12-12T12:00:00-06:00",
     "venue": "Walls of Clay",
@@ -1832,7 +1840,7 @@
   {
     "id": "mckinney-rotary-parade-2026-12-12",
     "title": "McKinney Rotary Christmas Parade of Lights",
-    "category": "Festivals",
+    "category": "Markets & Festivals",
     "start": "2026-12-12T18:00:00-06:00",
     "end": "2026-12-12T20:00:00-06:00",
     "venue": "Historic Downtown McKinney",
