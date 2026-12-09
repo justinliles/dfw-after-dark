@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:2b087991d7b5706a33c39bd404a75b57af048288",
+    "type": "technology",
+    "date": "2026-12-09T14:04:26+00:00",
+    "title": "Integrate The Detour editorial publication: netlify.toml",
+    "description": "Website files updated: netlify.toml",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2b087991d7b5706a33c39bd404a75b57af048288"
+  },
+  {
     "id": "tech:6d1862a4079be5fe889a1af603208fc9412424b9",
     "type": "technology",
     "date": "2026-12-09T14:04:17+00:00",
