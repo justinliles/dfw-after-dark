@@ -106,7 +106,16 @@ const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,famil
 const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+'</article>').join('');
 index=index.replace(/(<div id="family-cards"[^>]*>)[\s\S]*?(<\/div><!-- \/family-cards -->)/,(_,open,close)=>open+(familyCards||'<p>No scored family picks right now. Check the full calendar for other listings.</p>')+close);
 fs.writeFileSync(indexPath,index);
-const urls=[...staticPaths,...active.map(e=>'/event/'+encodeURIComponent(e.id)+'.html')];
+// Keep a directory in the HTML itself; filters, pagination and map still run separately.
+const eventPath=e=>'/event/'+encodeURIComponent(e.id)+'.html';
+const browsePath=path.join(root,'events.html');
+const browse=fs.readFileSync(browsePath,'utf8');
+const marker=/(<!-- event-directory:start -->)[\s\S]*?(<!-- event-directory:end -->)/g;
+if([...browse.matchAll(marker)].length!==1) throw Error('Expected one event directory marker pair');
+const eventLinks=active.map(e=>`<li><a href="${eventPath(e)}">${esc(e.title)}</a> <span>· ${esc(e.area)} · ${esc(dateLabel(e))}</span></li>`).join('\n');
+const eventDirectory=eventLinks?'<ul>\n'+eventLinks+'\n</ul>':'<p>No listings in this week’s calendar yet.</p>';
+fs.writeFileSync(browsePath,browse.replace(marker,(_,start,end)=>start+'\n'+eventDirectory+'\n'+end));
+const urls=[...staticPaths,...active.map(eventPath)];
 const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+base+u+'</loc></url>').join('\n')+'\n</urlset>\n';
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 fs.writeFileSync(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n');
