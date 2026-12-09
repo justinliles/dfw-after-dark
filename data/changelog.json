@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:e6ec152b3e114b7f311af64ebd48c6dfad5a8d3f",
+    "type": "technology",
+    "date": "2026-12-09T14:16:50+00:00",
+    "title": "Document author attribution, contextual links and subscription preferences",
+    "description": "Website files updated: how-it-works.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/e6ec152b3e114b7f311af64ebd48c6dfad5a8d3f"
+  },
+  {
     "id": "tech:5deeb90905ea459f026b857a7c84dc44bf64a5a3",
     "type": "technology",
     "date": "2026-12-09T14:16:37+00:00",
