@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:dfd7b85e7b34c3367fe56c37fd36091e10f5aec5",
+    "type": "technology",
+    "date": "2026-12-09T14:04:06+00:00",
+    "title": "Integrate The Detour editorial publication: index.html",
+    "description": "Website files updated: index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dfd7b85e7b34c3367fe56c37fd36091e10f5aec5"
+  },
+  {
     "id": "added:b4ccf29096302a58abd28ee765b01b23a1d48e29:dallas-arboretum-day-2026-12-14",
     "type": "added",
     "date": "2026-12-08T15:45:35+00:00",
