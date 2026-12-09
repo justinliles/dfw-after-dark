@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:5deeb90905ea459f026b857a7c84dc44bf64a5a3",
+    "type": "technology",
+    "date": "2026-12-09T14:16:37+00:00",
+    "title": "Enable About and subscription footer generation in production build",
+    "description": "Website files updated: netlify.toml",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/5deeb90905ea459f026b857a7c84dc44bf64a5a3"
+  },
+  {
     "id": "tech:86d5b2dfe19ca8ce6999d93630e36f1393565e83",
     "type": "technology",
     "date": "2026-12-09T14:10:27+00:00",
