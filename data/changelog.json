@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:86d5b2dfe19ca8ce6999d93630e36f1393565e83",
+    "type": "technology",
+    "date": "2026-12-09T14:10:27+00:00",
+    "title": "Make every DFW event reachable from the browse page without JavaScript",
+    "description": "Website files updated: changelog.html, how-it-works.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/86d5b2dfe19ca8ce6999d93630e36f1393565e83"
+  },
+  {
     "id": "tech:2b087991d7b5706a33c39bd404a75b57af048288",
     "type": "technology",
     "date": "2026-12-09T14:04:26+00:00",
