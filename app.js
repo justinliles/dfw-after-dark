@@ -205,7 +205,7 @@
 
   function ticket(e, big = false) {
     const saved = window.DFWSaved.has(e.id);
-    const details = isHttps(e.url) ? `<a class="btn primary" href="/event/${encodeURIComponent(e.id)}.html">Event details ${icon('out')}</a>` : '';
+    const details = isHttps(e.url) ? `<a class="btn primary" href="/event/${encodeURIComponent(e.id)}">Event details ${icon('out')}</a>` : '';
     const directions = e.address ? `<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.address)}" target="_blank" rel="noopener noreferrer">${icon('nav')}Directions</a>` : '';
     return `<article class="ticket${big ? ' big' : ''}" data-id="${esc(e.id)}" style="--cat:${catColor(e.category)}">
       <div class="stub">${stubFor(e)}</div>

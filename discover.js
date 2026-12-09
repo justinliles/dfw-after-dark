@@ -21,7 +21,7 @@ function valid(e){
 let events=[];
 function textFor(e){return [e.title,e.venue,e.area,e.category,e.description,e.price].join(' ').toLowerCase()}
 function details(e){
- return '<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a>';
+ return '<a href="/event/'+encodeURIComponent(e.id)+'">Event details ↗</a>';
 }
 function luckyCard(e){
  return '<div class="lucky-note" data-dfw-event="'+escape(e.id)+'"><span>✦ YOUR SURPRISE PICK</span><h3>'+escape(e.title)+'</h3><p>'+escape(pretty(e))+' · '+escape(time(e))+' · '+escape(e.venue)+' · '+escape(e.area)+'</p><p>'+escape(e.description)+'</p>'+window.DFWFamily.badge(e)+details(e)+'</div>';
@@ -58,7 +58,7 @@ function search(){
    const slice=arr.slice((page-1)*SIZE,page*SIZE);
    count.textContent=arr.length+' matching events';
    q('#result-heading').textContent=input.value.trim()?'Results for “'+input.value.trim()+'”':'Explore this week';
-   results.innerHTML=slice.length?slice.map(e=>'<article class="search-hit" data-dfw-event="'+escape(e.id)+'"><div class="search-hit-date">'+escape(pretty(e))+'<small>'+escape(time(e))+'</small></div><div><a class="search-title" href="/event/'+encodeURIComponent(e.id)+'.html">'+escape(e.title)+'</a><p>'+escape(e.venue)+' · '+escape(e.area)+' · '+escape(e.category)+'</p><p>'+escape(e.description||'')+'</p>'+window.DFWFamily.badge(e)+'</div><a class="search-arrow" href="/event/'+encodeURIComponent(e.id)+'.html" aria-label="View '+escape(e.title)+'">↗</a></article>').join(''):'<p class="search-empty">No verified events match. Try a different keyword or day.</p>';
+   results.innerHTML=slice.length?slice.map(e=>'<article class="search-hit" data-dfw-event="'+escape(e.id)+'"><div class="search-hit-date">'+escape(pretty(e))+'<small>'+escape(time(e))+'</small></div><div><a class="search-title" href="/event/'+encodeURIComponent(e.id)+'">'+escape(e.title)+'</a><p>'+escape(e.venue)+' · '+escape(e.area)+' · '+escape(e.category)+'</p><p>'+escape(e.description||'')+'</p>'+window.DFWFamily.badge(e)+'</div><a class="search-arrow" href="/event/'+encodeURIComponent(e.id)+'.html" aria-label="View '+escape(e.title)+'">↗</a></article>').join(''):'<p class="search-empty">No verified events match. Try a different keyword or day.</p>';
    pagination.innerHTML=arr.length>SIZE?'<button type="button" data-step="-1" '+(page===1?'disabled':'')+'>← Previous</button><span>Page '+page+' of '+pages+'</span><button type="button" data-step="1" '+(page===pages?'disabled':'')+'>Next →</button>':'';
  }
  pagination.addEventListener('click',ev=>{const el=ev.target.closest('[data-step]');if(!el)return;page+=Number(el.dataset.step);draw();q('#search-results').scrollIntoView()});

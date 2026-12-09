@@ -24,6 +24,8 @@ const active = [...unique.values()].sort((a,b)=>Date.parse(a.start)-Date.parse(b
 const eventDir = path.join(root,'event');
 fs.mkdirSync(eventDir,{recursive:true});
 const keep = new Set();
+// Keep physical .html files for legacy URLs; use clean public event URLs.
+const eventPath=e=>'/event/'+encodeURIComponent(e.id);
 const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/'];
 function dateLabel(e) {
  const d = new Date(e.start);
@@ -43,7 +45,7 @@ function schemaFor(e,url) {
 for(const e of active) {
  if(!/^[a-z0-9][a-z0-9_-]*$/i.test(e.id)) throw Error('Unsafe event id: '+e.id);
  const slug=e.id+'.html';keep.add(slug);
- const url=base+'/event/'+encodeURIComponent(slug);
+ const url=base+eventPath(e);
  const json=schemaFor(e,url);
  const head=json?'<script type="application/ld+json">'+JSON.stringify(json).replace(/</g,'\\u003c')+'</script>':'';
  const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102B36"><title>${esc(e.title)} | Out & About DFW</title><meta name="description" content="${esc(e.description||e.title)}"><link rel="canonical" href="${url}"><link rel="stylesheet" href="/styles.css">${head}
@@ -95,7 +97,7 @@ for(const e of ordered) {
  if(shortlist.length===3)break;
  if(!shortlist.some(x=>x.id===e.id))shortlist.push(e);
 }
-const cards=shortlist.map(e=>'<article class="home-pick" data-dfw-event="'+esc(e.id)+'"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p>'+esc(e.price||'Price: See organizer')+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a href="/event/'+encodeURIComponent(e.id)+'.html">Event details ↗</a></article>').join('');
+const cards=shortlist.map(e=>'<article class="home-pick" data-dfw-event="'+esc(e.id)+'"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p>'+esc(e.price||'Price: See organizer')+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a href="/event/'+encodeURIComponent(e.id)+'">Event details ↗</a></article>').join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
 const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,family.assess(e)])
@@ -103,11 +105,10 @@ const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,famil
  .sort((a,b)=>b[1].score-a[1].score||Date.parse(a[0].start)-Date.parse(b[0].start))
  .filter(([e],i,a)=>a.findIndex(([x])=>x.title===e.title&&x.venue===e.venue)===i)
  .slice(0,3);
-const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'.html">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+'</article>').join('');
+const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+'</article>').join('');
 index=index.replace(/(<div id="family-cards"[^>]*>)[\s\S]*?(<\/div><!-- \/family-cards -->)/,(_,open,close)=>open+(familyCards||'<p>No scored family picks right now. Check the full calendar for other listings.</p>')+close);
 fs.writeFileSync(indexPath,index);
 // Keep a directory in the HTML itself; filters, pagination and map still run separately.
-const eventPath=e=>'/event/'+encodeURIComponent(e.id)+'.html';
 const browsePath=path.join(root,'events.html');
 const browse=fs.readFileSync(browsePath,'utf8');
 const marker=/(<!-- event-directory:start -->)[\s\S]*?(<!-- event-directory:end -->)/g;
