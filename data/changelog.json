@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:63dfba9c60fcc18ea83ab6a4084e07c0f6cccae1",
+    "type": "technology",
+    "date": "2026-12-09T14:31:13+00:00",
+    "title": "Align DFW event links and sitemap on extensionless canonical URLs",
+    "description": "Website files updated: app.js, changelog.html, mood.js",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/63dfba9c60fcc18ea83ab6a4084e07c0f6cccae1"
+  },
+  {
     "id": "tech:e6ec152b3e114b7f311af64ebd48c6dfad5a8d3f",
     "type": "technology",
     "date": "2026-12-09T14:16:50+00:00",
