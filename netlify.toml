@@ -1,5 +1,5 @@
 [build]
-  command = "node scripts/build-event-pages.cjs && node scripts/build-blog.cjs"
+  command = "node scripts/build-event-pages.cjs && node scripts/build-blog.cjs && node scripts/build-site-extras.cjs"
   publish = "."
 
 [[headers]]
