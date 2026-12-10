@@ -488,5 +488,65 @@
         "url": "https://bibliobar.squarespace.com/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-10-three-winter-light-walks",
+    "date": "2026-12-10",
+    "series": "After Dark",
+    "title": "Three Winter Light Walks That Make the Evening the Main Event",
+    "description": "A guide to illuminated garden paths, waterside trees and a neighborhood display, with a few ways to plan an unhurried evening.",
+    "topics": [
+      "holiday lights",
+      "Vitruvian",
+      "Arboretum",
+      "Deerfield",
+      "walking"
+    ],
+    "sections": [
+      {
+        "heading": "Choose the kind of evening you want",
+        "paragraphs": [
+          "A winter outing does not have to revolve around a performance time. Pick a place where the walk is the attraction, leave room for a warm dessert afterward, and use the event directory to check which displays are running on your chosen date. The dates below apply to the 2026 holiday season, not every future winter."
+        ]
+      },
+      {
+        "heading": "A waterside walk in Addison",
+        "paragraphs": [
+          "Vitruvian Park is a good starting point when you want an outdoor evening without a ticketed attraction. The town lists illuminated trees from 5 to 11 p.m. daily through January 1, 2027. This is the regular light display, not a promise of live entertainment. Check the town's parking information and weather notices before leaving."
+        ]
+      },
+      {
+        "heading": "A garden that rewards slowing down",
+        "paragraphs": [
+          "Dallas Arboretum is a different experience: the garden's final season of the twelve Christmas gazebos runs through January 3. The evening session is separately ticketed, 5 to 10 p.m., with advance admission listed at $35–$40. Its Night Owl option from 8:30 to 10 p.m. is $15; parking and applicable fees are extra. Check the exact date before buying."
+        ]
+      },
+      {
+        "heading": "Neighborhood lights in Plano",
+        "paragraphs": [
+          "Deerfield Holiday Lights is a residential display rather than a ticketed park. Visit Plano lists free viewing from 7 to 10 p.m. on December 10 and 13–16, and until 11 p.m. on December 11–12. Respect residents, use public paths, and check posted parking restrictions. Do not assume every house participates."
+        ]
+      },
+      {
+        "heading": "Make it your own",
+        "paragraphs": [
+          "Use Mood Finder if you would rather pair the lights with a creative stop or music. For a daytime alternative, independent bookstore browsing makes an easy low-key start before the evening. Save an interesting event before heading out so you can return to the organizer link. These are suggested outings, not a report of a personal visit or a guarantee of admission."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Vitruvian Park",
+        "url": "https://visitaddison.com/events/vitruvian-park/"
+      },
+      {
+        "name": "Dallas Arboretum",
+        "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
+      },
+      {
+        "name": "Deerfield Holiday Lights",
+        "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026"
+      }
+    ]
   }
 ]
