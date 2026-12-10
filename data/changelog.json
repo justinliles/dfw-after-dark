@@ -480,12 +480,28 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/a0cd36c23ea1857d4e372145874ac60057f36160"
   },
   {
+    "id": "tech:29412491fc9d02e3c85e7d298c22e6c51fb9498a",
+    "type": "technology",
+    "date": "2026-12-09T15:07:08Z",
+    "title": "Generate reciprocal Detour and active event links with filtered search and accurate article modification dates",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29412491fc9d02e3c85e7d298c22e6c51fb9498a"
+  },
+  {
     "id": "tech:63dfba9c60fcc18ea83ab6a4084e07c0f6cccae1",
     "type": "technology",
     "date": "2026-12-09T14:31:13+00:00",
     "title": "Align DFW event links and sitemap on extensionless canonical URLs",
     "description": "Website files updated: app.js, changelog.html, mood.js",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/63dfba9c60fcc18ea83ab6a4084e07c0f6cccae1"
+  },
+  {
+    "id": "tech:c0bc744307f363daeefcf50c659babf89dc3e797",
+    "type": "technology",
+    "date": "2026-12-09T14:22:41Z",
+    "title": "Improve Detour link contrast, keyboard focus and numbered list readability on mobile",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c0bc744307f363daeefcf50c659babf89dc3e797"
   },
   {
     "id": "tech:e6ec152b3e114b7f311af64ebd48c6dfad5a8d3f",
@@ -504,6 +520,22 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/5deeb90905ea459f026b857a7c84dc44bf64a5a3"
   },
   {
+    "id": "tech:c84360209781618663a87fbcae791110e9ee657c",
+    "type": "technology",
+    "date": "2026-12-09T14:16:20Z",
+    "title": "Generate crawlable author About page and footer subscription preference form",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c84360209781618663a87fbcae791110e9ee657c"
+  },
+  {
+    "id": "tech:17ec0d2c516ebdaec0aba25ef13310f641364e80",
+    "type": "technology",
+    "date": "2026-12-09T14:15:41Z",
+    "title": "Add contextual editorial links, named author bylines and shared site navigation",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/17ec0d2c516ebdaec0aba25ef13310f641364e80"
+  },
+  {
     "id": "tech:86d5b2dfe19ca8ce6999d93630e36f1393565e83",
     "type": "technology",
     "date": "2026-12-09T14:10:27+00:00",
@@ -520,6 +552,14 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2b087991d7b5706a33c39bd404a75b57af048288"
   },
   {
+    "id": "tech:b78489597e71488fbe5907ec04187dbaa9aeb125",
+    "type": "technology",
+    "date": "2026-12-09T14:04:22Z",
+    "title": "Link The Detour from search navigation",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/b78489597e71488fbe5907ec04187dbaa9aeb125"
+  },
+  {
     "id": "tech:6d1862a4079be5fe889a1af603208fc9412424b9",
     "type": "technology",
     "date": "2026-12-09T14:04:17+00:00",
@@ -528,12 +568,44 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6d1862a4079be5fe889a1af603208fc9412424b9"
   },
   {
+    "id": "tech:9bd4e535e3cd2deb4b696694aa83ddcd97eaeacd",
+    "type": "technology",
+    "date": "2026-12-09T14:04:12Z",
+    "title": "Integrate The Detour editorial publication: saved.html",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/9bd4e535e3cd2deb4b696694aa83ddcd97eaeacd"
+  },
+  {
     "id": "tech:dfd7b85e7b34c3367fe56c37fd36091e10f5aec5",
     "type": "technology",
     "date": "2026-12-09T14:04:06+00:00",
     "title": "Integrate The Detour editorial publication: index.html",
     "description": "Website files updated: index.html",
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dfd7b85e7b34c3367fe56c37fd36091e10f5aec5"
+  },
+  {
+    "id": "tech:6262b303b4faa6d7e71a41d83cc8725c7bdba845",
+    "type": "technology",
+    "date": "2026-12-09T14:04:02Z",
+    "title": "Integrate The Detour editorial publication: events.html",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6262b303b4faa6d7e71a41d83cc8725c7bdba845"
+  },
+  {
+    "id": "tech:7b77924cc1019366a799c699fe3d730f150ab88e",
+    "type": "technology",
+    "date": "2026-12-09T14:04:00Z",
+    "title": "Integrate The Detour editorial publication: how-it-works.html",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/7b77924cc1019366a799c699fe3d730f150ab88e"
+  },
+  {
+    "id": "tech:b18a0def753e8a876249a585f712176eb576eeef",
+    "type": "technology",
+    "date": "2026-12-09T14:03:44Z",
+    "title": "Generate responsive Detour publication, article pages and SEO links",
+    "description": "Production-bound website change recorded from the repository commit.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/b18a0def753e8a876249a585f712176eb576eeef"
   },
   {
     "id": "added:b4ccf29096302a58abd28ee765b01b23a1d48e29:dallas-arboretum-day-2026-12-14",
@@ -3174,12 +3246,20 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/f7341dc1fdc978fcb9c3ed45a04140a50ca58542"
   },
   {
-    "id": "tech:63b3926e3c6cd44189901aad0c7a4f040a4eabfc",
+    "id": "tech:4522a5ad79e294b3125f57a7ba7a3400b042f9ec",
     "type": "technology",
-    "date": "2026-12-02T23:24:13Z",
-    "title": "Add shared browser-local saved plans and subtle verified source attribution",
-    "description": "Saved Plans feature implementation.",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/63b3926e3c6cd44189901aad0c7a4f040a4eabfc"
+    "date": "2026-12-02T23:38:19+00:00",
+    "title": "Connect Saved Plans, event attribution, and the DFW visitor guide",
+    "description": "Website files updated: app.js, changelog.html, how-it-works.html, index.html, mood.html, mood.js, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/4522a5ad79e294b3125f57a7ba7a3400b042f9ec"
+  },
+  {
+    "id": "technology:dfw-saved-plans-source-guide-2026-12-02",
+    "type": "technology",
+    "date": "2026-12-02T23:37:09.770Z",
+    "title": "Saved Plans, exact event sources, and a refreshed visitor guide",
+    "description": "Save events across the guide with no account, revisit upcoming or past plans in this browser, and open the exact credited event listing or a separately verified ticket link. The updated How It Works guide covers daily curation, publishers, search, Mood Finder, privacy and the changelog.",
+    "url": "https://dfwdaily.midnightmeta.dev/how-it-works.html"
   },
   {
     "id": "tech:cc9509b8f92f738797bcd6391dc36082ae6fd1f8",
@@ -3190,12 +3270,12 @@
     "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/cc9509b8f92f738797bcd6391dc36082ae6fd1f8"
   },
   {
-    "id": "tech:4522a5ad79e294b3125f57a7ba7a3400b042f9ec",
+    "id": "tech:63b3926e3c6cd44189901aad0c7a4f040a4eabfc",
     "type": "technology",
-    "date": "2026-12-02T23:38:19+00:00",
-    "title": "Connect Saved Plans, event attribution, and the DFW visitor guide",
-    "description": "Website files updated: app.js, changelog.html, how-it-works.html, index.html, mood.html, mood.js, styles.css",
-    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/4522a5ad79e294b3125f57a7ba7a3400b042f9ec"
+    "date": "2026-12-02T23:24:13Z",
+    "title": "Add shared browser-local saved plans and subtle verified source attribution",
+    "description": "Saved Plans feature implementation.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/63b3926e3c6cd44189901aad0c7a4f040a4eabfc"
   },
   {
     "id": "added:91d2561e005640277f60d480617a5007b581e33d:dallas-stomping-ground-drawing-room-2026-12-05",
@@ -14428,13 +14508,5 @@
     "date": "2026-11-08T19:14:55Z",
     "title": "The first homepage",
     "description": "Launched the website with its homepage published from the correct GitHub repository path."
-  },
-  {
-    "id": "technology:dfw-saved-plans-source-guide-2026-12-02",
-    "type": "technology",
-    "date": "2026-12-02T23:37:09.770Z",
-    "title": "Saved Plans, exact event sources, and a refreshed visitor guide",
-    "description": "Save events across the guide with no account, revisit upcoming or past plans in this browser, and open the exact credited event listing or a separately verified ticket link. The updated How It Works guide covers daily curation, publishers, search, Mood Finder, privacy and the changelog.",
-    "url": "https://dfwdaily.midnightmeta.dev/how-it-works.html"
   }
 ]
