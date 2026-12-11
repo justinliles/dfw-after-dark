@@ -548,5 +548,75 @@
         "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026"
       }
     ]
+  },
+  {
+    "slug": "2026-12-11-a-makers-weekend-in-mckinney-and-plano",
+    "date": "2026-12-11",
+    "series": "The Weekend Edit",
+    "title": "A Makers' Weekend: Two Markets, a Little Music and a Different Way to Shop",
+    "description": "A December 12–13 guide to choosing a handmade-gift outing in McKinney or Plano, without cramming the entire weekend into one day.",
+    "topics": [
+      "makers market",
+      "holiday market",
+      "McKinney",
+      "Plano",
+      "live music"
+    ],
+    "sections": [
+      {
+        "heading": "Saturday: Start at the Cotton Mill",
+        "paragraphs": [
+          "On December 12, the MillHouse Makers Market runs from 10 a.m. to 4 p.m. inside McKinney's historic Cotton Mill, 610 Elm Street. Look for ceramics, textiles, photographs, handmade cards and other locally made gifts. The market is an opportunity to learn how an object was made, not just buy it.",
+          "For a more traditional start, the McKinney Farmers Market at Chestnut Square is a Saturday morning option. Browse at your own pace, then choose one creative stop instead of turning the day into a shopping marathon."
+        ]
+      },
+      {
+        "heading": "Sunday: Historic downtown Plano",
+        "paragraphs": [
+          "The Downtown Plano Holiday Market is scheduled for December 13 from 11 a.m. to 5 p.m. and is free to browse. It makes a natural starting point for independent shops and a walk around the historic arts district. Food and purchases cost extra.",
+          "If you would rather make something yourself, Gingerbread Lane at Legacy Hall lists workshops on Sunday and Thursday, December 17. Its $35 ticket includes a house, decorating materials and guided assistance; confirm your individual session before leaving."
+        ]
+      },
+      {
+        "heading": "A small musical detour",
+        "paragraphs": [
+          "Opening Bell Coffee has a free all-ages open mic on Saturday, December 12, from 4 to 6 p.m. in Dallas. If you are staying north of Dallas, pick a single neighborhood and save the listening-room outing for a different day rather than squeezing it into the same itinerary.",
+          "For Thursday, December 17, the Fort Worth Symphony Orchestra's NorthPark concert is a free alternative with first-come seating. Use the event directory for the current dates and Mood Finder to find a plan that fits your interests."
+        ]
+      },
+      {
+        "heading": "Keep the idea for another weekend",
+        "paragraphs": [
+          "The particular markets above are dated picks, not weekly guarantees. The broader idea is evergreen: choose a maker or independent shop, leave room for a creative activity, and find a nearby performance. Explore independent bookstore browsing or a public-art hunt for a less shopping-focused weekend. Save an interesting event to revisit later.",
+          "This guide was prepared with AI-assisted research and editorial curation; schedules and admission details should be checked directly with the venues."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "MillHouse Makers Market",
+        "url": "https://millhousefoundation.org/makers-market"
+      },
+      {
+        "name": "McKinney Farmers Market",
+        "url": "https://www.chestnutsquare.org/farmers-market"
+      },
+      {
+        "name": "Downtown Plano Holiday Market",
+        "url": "https://visitdowntownplano.com/event/downtown-plano-holiday-market-2026/"
+      },
+      {
+        "name": "Gingerbread Lane at Legacy Hall",
+        "url": "https://legacyfoodhall.com/event/gingerbread-lane-at-legacy-hall/"
+      },
+      {
+        "name": "Opening Bell Coffee",
+        "url": "https://www.openingbellcoffee.com/calendar"
+      },
+      {
+        "name": "Fort Worth Symphony Orchestra",
+        "url": "https://fwsymphony.org/community-concerts/holiday-concert-at-northpark"
+      }
+    ]
   }
 ]
