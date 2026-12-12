@@ -618,5 +618,70 @@
         "url": "https://fwsymphony.org/community-concerts/holiday-concert-at-northpark"
       }
     ]
+  },
+  {
+    "slug": "2026-12-12-small-hands-big-history",
+    "date": "2026-12-12",
+    "series": "Small Humans. Big Adventures.",
+    "title": "Small Hands, Big History: A Family Craft Trail Through North Texas",
+    "description": "Turn a December outing into an exploration of how things are made, from a historic farmhouse to a downtown art plaza.",
+    "topics": [
+      "Nash Farm",
+      "ornament",
+      "craft",
+      "gingerbread",
+      "family"
+    ],
+    "sections": [
+      {
+        "heading": "Today: start with the makers",
+        "paragraphs": [
+          "MillHouse Makers Market takes place in McKinney’s Cotton Mill on December 12 from 10 a.m. to 4 p.m. Look for a maker who works with clay, paper or textiles and ask about the process when they have time. This is a browsing outing, not a guaranteed workshop.",
+          "Our guide A Makers' Weekend: Two Markets, a Little Music and a Different Way to Shop offers more context for exploring local markets. Check the event directory for dated activities before leaving."
+        ]
+      },
+      {
+        "heading": "Make a connection to the past",
+        "paragraphs": [
+          "Victorian Christmas at Nash Farm runs December 12 from 1 to 4 p.m. Advance admission is listed at $10, with limited $15 walk-up tickets. Music and traditional crafts introduce visitors to the history of the farm.",
+          "A Handmade Christmas at Nash Farm begins December 15, with 10:30 a.m. and 1:30 p.m. sessions on December 15–18. Admission is $5 for ages three and older. Tickets are limited. Check the organizer for session availability."
+        ]
+      },
+      {
+        "heading": "Friday: something to take home",
+        "paragraphs": [
+          "A Very Merry Ornament Paint Night at McCall Plaza is scheduled for December 18, 6–9 p.m. Admission is free and the organizer welcomes all ages. Painting supplies are available while they last.",
+          "Use Mood Finder to explore creative activities, or add a confirmed listing to Saved Plans. These dated picks are specific to this week; future programs can be found through the event directory."
+        ]
+      },
+      {
+        "heading": "A small adventure at your own pace",
+        "paragraphs": [
+          "Allow time for browsing, snacks and breaks. A single activity is enough for a satisfying outing. This guide is based on AI-assisted editorial research of public organizer information; it is not a report of a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "MillHouse Makers Market",
+        "url": "https://millhousefoundation.org/makers-market"
+      },
+      {
+        "name": "Victorian Christmas at Nash Farm",
+        "url": "https://www.grapevinetexasusa.com/event/victorian-christmas-at-nash-farm/41299/"
+      },
+      {
+        "name": "A Handmade Christmas at Nash Farm",
+        "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/"
+      },
+      {
+        "name": "A Very Merry Ornament Paint Night",
+        "url": "https://visitdowntownplano.com/event/a-very-merry-ornament-paint-night/"
+      },
+      {
+        "name": "A Makers' Weekend: Two Markets, a Little Music and a Different Way to Shop",
+        "url": "https://dfwdaily.midnightmeta.dev/blog/2026-12-11-a-makers-weekend-in-mckinney-and-plano/"
+      }
+    ]
   }
 ]
