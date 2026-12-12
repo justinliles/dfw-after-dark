@@ -1,5 +1,325 @@
 [
   {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-arboretum-day-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-arboretum-night-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-david-ramirez-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "David Ramirez — One Night Only",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/david-ramirez-one-night-only",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-degolyer-house-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-cartoons-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Classic Christmas Cartoons & Crafts",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/classic-christmas-cartoons-%26-crafts/42344/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-elf-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Elf (2003)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/elf-%282003%29/42082/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-15-1030",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-15-1330",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-16-1030",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-16-1330",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-17-1030",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-17-1330",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-18-1030",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-handmade-christmas-2026-12-18-1330",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-home-alone-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Home Alone (1990)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/home-alone-%281990%29/42074/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-victorian-christmas-2026-12-12",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Victorian Christmas at Nash Farm",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/victorian-christmas-at-nash-farm/41299/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:mckinney-heard-dinosaurs-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "added:c80921e780ea486f31eca8511cf8bba4b0d5a822:plano-ornament-paint-2026-12-18",
+    "type": "added",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "A Very Merry Ornament Paint Night",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://visitdowntownplano.com/event/a-very-merry-ornament-paint-night/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:addison-vitruvian-lights-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/event/vitruvian-lights/477/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-arboretum-day-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-arboretum-night-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-degolyer-house-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-opening-bell-emmeline-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Journey of a Song with Emmeline",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/journey-of-a-song-with-emmeline-14",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:dallas-pulitzer-exhibit-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Pulitzer on the Road — Traveling Exhibition",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallaslibrary.org/pulitzer",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-beach-boys-tribute-2026-12-11-1500",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Endless Summer — Beach Boys Christmas Tribute",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/endless-summer-%26%238211%3B-america%E2%80%99s-beach-boys-christmas-experience/41908/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-beach-boys-tribute-2026-12-11-1930",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Endless Summer — Beach Boys Christmas Tribute",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/endless-summer-%26%238211%3B-america%E2%80%99s-beach-boys-christmas-experience/41908/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:grapevine-christmas-cartoons-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Classic Christmas Cartoons & Crafts",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/classic-christmas-cartoons-%26-crafts/42340/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:mckinney-heard-dinosaurs-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:mckinney-holidays-at-heard-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Holidays at the Heard",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/event/holidays-at-the-heard-12-11-26/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:plano-deerfield-lights-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Deerfield Holiday Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:plano-ntpa-rudolph-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "Rudolph the Red-Nosed Reindeer JR",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://ntpa.org/event/rudolph-the-red-nosed-reindeer-jr-starcathcers/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
+    "id": "removed:c80921e780ea486f31eca8511cf8bba4b0d5a822:plano-wild-boys-2026-12-11",
+    "type": "removed",
+    "date": "2026-12-12T15:37:02+00:00",
+    "title": "The Wild Boys — Duran Duran Tribute",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/duran-duran-tribute-the-wild-boys-2/?date=12%2F11-8%3A00pm",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c80921e780ea486f31eca8511cf8bba4b0d5a822"
+  },
+  {
     "id": "added:ca8781e75ac56ab1a60f2e49011f03f5d1b4ffdf:dallas-pulitzer-exhibit-2026-12-11",
     "type": "added",
     "date": "2026-12-11T15:18:10Z",
