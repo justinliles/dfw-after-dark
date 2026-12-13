@@ -1,5 +1,45 @@
 [
   {
+    "id": "added:6bde0ed91abf0b4ff9168ba94ca72fec39e6f291:celina-downtown-carriage-rides-2026-12-17",
+    "type": "added",
+    "date": "2026-12-13T23:52:08+00:00",
+    "title": "Downtown Celina Holiday Carriage Rides",
+    "description": "Added to the upcoming events feed",
+    "area": "Celina",
+    "url": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6bde0ed91abf0b4ff9168ba94ca72fec39e6f291"
+  },
+  {
+    "id": "added:6bde0ed91abf0b4ff9168ba94ca72fec39e6f291:celina-santa-on-the-square-2026-12-19",
+    "type": "added",
+    "date": "2026-12-13T23:52:08+00:00",
+    "title": "Santa on the Square",
+    "description": "Added to the upcoming events feed",
+    "area": "Celina",
+    "url": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6bde0ed91abf0b4ff9168ba94ca72fec39e6f291"
+  },
+  {
+    "id": "added:6bde0ed91abf0b4ff9168ba94ca72fec39e6f291:prosper-making-life-a-little-easier-2026-12-18",
+    "type": "added",
+    "date": "2026-12-13T23:52:08+00:00",
+    "title": "Making Life a Little Easier: 5 Ways to Stay Organized",
+    "description": "Added to the upcoming events feed",
+    "area": "Prosper",
+    "url": "https://www.prospertx.gov/FormCenter/Parks-Recreation-7/Lecture-Series-Making-Life-a-Little-Easi-311",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6bde0ed91abf0b4ff9168ba94ca72fec39e6f291"
+  },
+  {
+    "id": "added:6bde0ed91abf0b4ff9168ba94ca72fec39e6f291:prosper-winter-wildlife-workshop-2026-12-17",
+    "type": "added",
+    "date": "2026-12-13T23:52:08+00:00",
+    "title": "Winter Wildlife Workshop: Pinecone Bird Feeders",
+    "description": "Added to the upcoming events feed",
+    "area": "Prosper",
+    "url": "https://www.prospertx.gov/779/Water-Conservation-Events",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/6bde0ed91abf0b4ff9168ba94ca72fec39e6f291"
+  },
+  {
     "id": "added:fea20fdec889c753effd6bfa4161b67a4345133b:frisco-sidecar-color-nativo-2026-12-17",
     "type": "added",
     "date": "2026-12-13T20:32:41+00:00",
