@@ -20,8 +20,14 @@
 .compact-home .week-side:last-child{background:#cee5da}
 .compact-home .week-side .weekend-art img{position:absolute;inset:0}
 .compact-home .week-side .weekend-copy>h3 a{margin-top:0}
-.compact-home .weekend-grid .dfw-save-widget{margin-top:.4rem}
-.compact-home .week-lead .dfw-save-btn{background:#f9f1dc;color:#102b36}
+.compact-home .weekend-grid .dfw-event-extras{margin:0;padding:0 clamp(12px,2vw,23px) 14px;min-width:0;overflow-wrap:anywhere}
+.compact-home .week-lead .weekend-copy:has(+.dfw-event-extras),.compact-home .week-side .weekend-copy:has(+.dfw-event-extras){padding-bottom:8px}
+.compact-home .week-lead{display:grid!important;grid-template-columns:minmax(0,1fr);align-content:end}
+.compact-home .week-lead .dfw-event-extras{padding:0 clamp(18px,3.2vw,40px) 16px}
+.compact-home .week-lead .dfw-source,.compact-home .week-lead .dfw-source a{color:#fff4df}
+.compact-home .week-side .weekend-art{grid-row:1/span 2}
+.compact-home .week-side .weekend-copy,.compact-home .week-side .dfw-event-extras{grid-column:2}
+.compact-home .week-lead .dfw-favorite{background:#f9f1dc;color:#102b36}
 .compact-home .weekend-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .compact-home .weekend-tile{min-height:175px;display:flex;align-items:flex-end;position:relative;isolation:isolate;overflow:hidden;border-radius:12px;text-decoration:none;color:#fff9ef;background:#193944;padding:14px;transition:transform .2s ease}
 .compact-home .weekend-tile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#061920f5,transparent 96%);z-index:-1}
