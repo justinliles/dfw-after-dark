@@ -683,5 +683,72 @@
         "url": "https://dfwdaily.midnightmeta.dev/blog/2026-12-11-a-makers-weekend-in-mckinney-and-plano/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-13-a-quiet-sunday-in-north-texas",
+    "date": "2026-12-13",
+    "series": "The Quiet Side of DFW",
+    "title": "A Quiet Sunday in North Texas: Books, Pond Loops and Winter Gardens",
+    "description": "Three unhurried ways to get outside or discover something new, with practical ideas for a low-pressure winter outing.",
+    "topics": [
+      "McKinney",
+      "book",
+      "library",
+      "nature",
+      "walk",
+      "garden",
+      "historic"
+    ],
+    "sections": [
+      {
+        "heading": "Begin with a book, not an itinerary",
+        "paragraphs": [
+          "Neighbor Books is an independent bookstore in downtown McKinney. Browse one shelf you would not usually visit, then pick a book for another day. Check shop hours rather than assuming every Sunday has the same schedule.",
+          "Independent bookstore browsing is a useful alternative to the rush of seasonal events. Use the event directory for dated readings or the Mood Finder for a different kind of outing."
+        ]
+      },
+      {
+        "heading": "Choose a short loop",
+        "paragraphs": [
+          "Bonnie Wenk Park has a 0.39-mile pond loop and a one-mile outer loop, according to McKinney Parks. The public park is open 5:30 a.m. to 11 p.m. and has a dog park, restrooms and inclusive playgrounds. Choose the shorter path if you just want fresh air; check park rules and conditions before visiting.",
+          "The quieter experience is not a promise of an empty park. Visit at a time that suits you and give yourself permission to skip the rest of the itinerary."
+        ]
+      },
+      {
+        "heading": "An indoor cultural detour",
+        "paragraphs": [
+          "Pulitzer on the Road at Dallas Central Library explores award-winning literature, music, journalism and drama. The library is closed today, December 13, because of marathon street closures, and normally closes Mondays. Consider Tuesday through Saturday instead; check the library's hours and exhibition details.",
+          "For an outdoor alternative this week, Holiday at the Arboretum has daytime garden admission from $21.95 for adults, with date-specific pricing. The historic DeGolyer House has daytime viewing from 10 a.m. to 2 p.m.; check posted schedule exceptions."
+        ]
+      },
+      {
+        "heading": "Make the day your own",
+        "paragraphs": [
+          "Pick one destination and leave space for dessert or an independent shop. Save an interesting event to revisit later. This guide is based on AI-assisted editorial research of public venue information, not a report of a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Neighbor Books",
+        "url": "https://neighborbookstx.com/"
+      },
+      {
+        "name": "Bonnie Wenk Park",
+        "url": "https://parks.mckinneytexas.org/park/bonnie-wenk-park/"
+      },
+      {
+        "name": "Pulitzer on the Road",
+        "url": "https://www.dallaslibrary.org/pulitzer"
+      },
+      {
+        "name": "Holiday at the Arboretum",
+        "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
+      },
+      {
+        "name": "DeGolyer House",
+        "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/"
+      }
+    ]
   }
 ]
