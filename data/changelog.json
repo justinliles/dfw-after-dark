@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:e88f2efe5ee4556bb0d2493b153e89a468126901",
+    "type": "technology",
+    "date": "2026-12-13T20:08:48+00:00",
+    "title": "Give the homepage a Weekend Edit and four photo-led mood tiles",
+    "description": "Website files updated: assets/weekend-edit/art.webp, assets/weekend-edit/cinema.webp, assets/weekend-edit/clay.webp, assets/weekend-edit/garden.webp, assets/weekend-edit/home.css, assets/weekend-edit/jazz.webp, assets/weekend-edit/market.webp, index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/e88f2efe5ee4556bb0d2493b153e89a468126901"
+  },
+  {
     "id": "added:a55e00fe323787b09d42a3246c39ca8ff0d31e76:addison-havananrg-2026-12-19",
     "type": "added",
     "date": "2026-12-13T15:36:23+00:00",
