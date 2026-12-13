@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:5945a12eeff948d56235134f3875eeb09dfb7f12",
+    "type": "technology",
+    "date": "2026-12-13T20:21:35+00:00",
+    "title": "Make the DFW homepage headline clear and literal",
+    "description": "Website files updated: index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/5945a12eeff948d56235134f3875eeb09dfb7f12"
+  },
+  {
     "id": "tech:3ac65a4455f7cfa1b7de834c378f0dc9146488b7",
     "type": "technology",
     "date": "2026-12-13T20:12:41+00:00",
