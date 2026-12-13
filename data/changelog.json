@@ -1,5 +1,45 @@
 [
   {
+    "id": "added:fea20fdec889c753effd6bfa4161b67a4345133b:frisco-sidecar-color-nativo-2026-12-17",
+    "type": "added",
+    "date": "2026-12-13T20:32:41+00:00",
+    "title": "Color Nativo at Sidecar Jazz Lounge",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.friscotexas.gov/2006/Sidecar-Jazz-Lounge",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/fea20fdec889c753effd6bfa4161b67a4345133b"
+  },
+  {
+    "id": "added:fea20fdec889c753effd6bfa4161b67a4345133b:mckinney-leather-ornaments-2026-12-19-1000",
+    "type": "added",
+    "date": "2026-12-13T20:32:41+00:00",
+    "title": "Leather Ornament Workshop for Kids",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/fea20fdec889c753effd6bfa4161b67a4345133b"
+  },
+  {
+    "id": "added:fea20fdec889c753effd6bfa4161b67a4345133b:melissa-steam-storytime-snowflakes-2026-12-19",
+    "type": "added",
+    "date": "2026-12-13T20:32:41+00:00",
+    "title": "Family STEAM Storytime: Snowflakes",
+    "description": "Added to the upcoming events feed",
+    "area": "Melissa",
+    "url": "https://www.cityofmelissa.com/calendar.aspx?CID=25&Keywords=story&enddate=&showPastEvents=false&startDate=",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/fea20fdec889c753effd6bfa4161b67a4345133b"
+  },
+  {
+    "id": "added:fea20fdec889c753effd6bfa4161b67a4345133b:sherman-its-a-wonderful-life-2026-12-19-1930",
+    "type": "added",
+    "date": "2026-12-13T20:32:41+00:00",
+    "title": "It’s a Wonderful Life at Finley Theater",
+    "description": "Added to the upcoming events feed",
+    "area": "Sherman",
+    "url": "https://www.goodshow.breaklegs.com/performances/8744c199ad8f11f18a59024fdd810da1/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/fea20fdec889c753effd6bfa4161b67a4345133b"
+  },
+  {
     "id": "tech:5945a12eeff948d56235134f3875eeb09dfb7f12",
     "type": "technology",
     "date": "2026-12-13T20:21:35+00:00",
