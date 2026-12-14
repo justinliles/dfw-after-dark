@@ -97,21 +97,31 @@ for(const e of ordered) {
  if(shortlist.length===3)break;
  if(!shortlist.some(x=>x.id===e.id))shortlist.push(e);
 }
-// Use approved illustrative artwork for the mood, not as a photo of a specific venue.
+// Pick illustrative art, never actual photos of the named event or performer.
 function weekendArtwork(e) {
- const category=String(e.category||'').toLowerCase();
- const details=(e.title+' '+category).toLowerCase();
- if(/market|makers|shopping|fair/.test(details)) return 'market';
- if(/jazz|music|symphony|concert|orchestra/.test(details)) return 'jazz';
- if(/film|cinema|theat(?:er|re)/.test(details)) return 'cinema';
- if(/workshop|pottery|craft|hands.on/.test(details)) return 'clay';
- if(/outdoor|garden|park|trail/.test(details)) return 'garden';
- return 'art';
+ const details=(e.title+' '+String(e.category||'')).toLowerCase();
+ if(/chocolate\s+tea|afternoon\s+tea|tea\s+service/.test(details)) return ['holiday-tea'];
+ if(/\b(brass|brassy|symphony|orchestra|classical)\b/.test(details)) return ['orchestral-brass','winter-stage','backstage-piano'];
+ if(/\b(tenors?|choir|vocal|carols?|musical)\b/.test(details)) return ['winter-stage','backstage-piano'];
+ if(/\b(jazz|music|concert|piano|recital|live band)\b/.test(details)) return ['backstage-piano','winter-stage'];
+ if(/market|makers|shopping|fair/.test(details)) return ['market'];
+ if(/film|cinema|theat(?:er|re)/.test(details)) return ['cinema'];
+ if(/workshop|pottery|craft|hands.on/.test(details)) return ['clay'];
+ if(/outdoor|garden|park|trail/.test(details)) return ['garden'];
+ return ['art'];
+}
+// The discovery tiles own their art. No shortlist card may reuse it or a previous card's photo.
+const usedArt = new Set([...index.matchAll(/class="weekend-tile"[^>]*>\s*<img src="\/assets\/weekend-edit\/([\w-]+)\.webp"/g)].map(m=>m[1]));
+function renderWeekendArt(e,i) {
+ const art=weekendArtwork(e).find(name=>!usedArt.has(name)&&fs.existsSync(path.join(root,'assets','weekend-edit',name+'.webp')));
+ if(!art) return '<div class="weekend-art weekend-art-empty" aria-hidden="true"><strong>'+esc(e.area)+'</strong></div>';
+ usedArt.add(art);
+ const fresh=['holiday-tea','orchestral-brass','winter-stage','backstage-piano'].includes(art);
+ return '<div class="weekend-art"><img src="/assets/weekend-edit/'+art+'.webp" width="508" height="'+(fresh?'381':'508')+'" alt="" '+(i===0?'fetchpriority="high"':'loading="lazy"')+'><span>Illustration</span></div>';
 }
 const cards=shortlist.map((e,i)=>{
  const event=eventPath(e),rank=i===0?' week-lead':' week-side',price=e.price||'Price: See organizer';
- const art=weekendArtwork(e);
- return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'"><div class="weekend-art"><img src="/assets/weekend-edit/'+art+'.webp" width="508" height="508" alt="" '+(i===0?'fetchpriority="high"':'loading="lazy"')+'><span>Illustration</span></div><div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a class="weekend-detail" href="'+event+'">Event details ↗</a></div></article>';
+ return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'">'+renderWeekendArt(e,i)+'<div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a class="weekend-detail" href="'+event+'">Event details ↗</a></div></article>';
 }).join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
