@@ -274,7 +274,7 @@
   {
     "id": "mckinney-sostenuto-homegrown-christmas-2026-12-14",
     "title": "Homegrown Christmas — Sostenuto",
-    "category": "Music",
+    "category": "Music & Jazz",
     "start": "2026-12-14T19:30:00-06:00",
     "end": "2026-12-14T23:59:00-06:00",
     "venue": "First McKinney",
@@ -593,7 +593,7 @@
   {
     "id": "dallas-kwp-storytime-2026-12-16",
     "title": "Story Time in the Park",
-    "category": "Family",
+    "category": "Art & Culture",
     "start": "2026-12-16T10:00:00-06:00",
     "end": "2026-12-16T10:30:00-06:00",
     "venue": "Klyde Warren Park — Children's Park",
@@ -694,7 +694,7 @@
   {
     "id": "celina-downtown-carriage-rides-2026-12-16",
     "title": "Downtown Celina Holiday Carriage Rides",
-    "category": "Holiday",
+    "category": "Markets & Festivals",
     "start": "2026-12-16T17:00:00-06:00",
     "end": "2026-12-16T21:00:00-06:00",
     "venue": "Celina Downtown Square",
@@ -1312,7 +1312,7 @@
   {
     "id": "dallas-kwp-shea-ferrara-2026-12-18",
     "title": "Dallas Sounds Amplified: Shea Ferrara",
-    "category": "Music",
+    "category": "Music & Jazz",
     "start": "2026-12-18T18:00:00-06:00",
     "end": "2026-12-18T20:00:00-06:00",
     "venue": "Klyde Warren Park — Muse Family Performance Pavilion",
@@ -1519,7 +1519,13 @@
     "featured": true,
     "lat": null,
     "lng": null,
-    "sourceUrl": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19"
+    "sourceUrl": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+    "familyEvidence": {
+      "audienceMin": 6,
+      "sourceUrl": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+      "admissionNote": "Suitable for ages 6 and older; younger children should have a helper.",
+      "visitorNote": "Materials included."
+    }
   },
   {
     "id": "mckinney-vintage-tree-cactus-2026-12-19",
@@ -1601,7 +1607,7 @@
   {
     "id": "dallas-kwp-flamenco-2026-12-19",
     "title": "Christmas Villancicos with Flamenco Fever",
-    "category": "Music",
+    "category": "Music & Jazz",
     "start": "2026-12-19T12:00:00-06:00",
     "end": "2026-12-19T14:00:00-06:00",
     "venue": "Klyde Warren Park — Muse Family Performance Pavilion",
@@ -1617,9 +1623,33 @@
     "sourceName": "Klyde Warren Park"
   },
   {
+    "id": "mckinney-leather-ornaments-2026-12-19-1230",
+    "title": "Leather Ornament Workshop for Kids",
+    "category": "Art & Culture",
+    "start": "2026-12-19T12:30:00-06:00",
+    "end": "2026-12-19T14:30:00-06:00",
+    "venue": "Jump Into Art Studios",
+    "area": "McKinney",
+    "address": "404 N Church Street, McKinney, TX 75069",
+    "price": "$35 listed; materials included",
+    "url": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+    "sourceName": "Jump Into Art Studios",
+    "description": "Stamp, color, and finish up to three leather ornaments with artist LuAnne Malnory. The studio says ages 6+ are a good fit and younger children should bring a helper. A separate 12:30 p.m. session is also listed; check availability.",
+    "featured": false,
+    "lat": null,
+    "lng": null,
+    "sourceUrl": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+    "familyEvidence": {
+      "audienceMin": 6,
+      "sourceUrl": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19",
+      "admissionNote": "Suitable for ages 6 and older; younger children should have a helper.",
+      "visitorNote": "Materials included."
+    }
+  },
+  {
     "id": "dallas-kwp-santa-2026-12-19",
     "title": "Santa Saturday in the Park",
-    "category": "Family",
+    "category": "Art & Culture",
     "start": "2026-12-19T13:00:00-06:00",
     "end": "2026-12-19T16:00:00-06:00",
     "venue": "Klyde Warren Park — Hart Boulevard",
@@ -1815,7 +1845,7 @@
   {
     "id": "mckinney-grinch-market-2026-12-20",
     "title": "McKinney Grinch Market",
-    "category": "Markets & Shopping",
+    "category": "Markets & Festivals",
     "start": "2026-12-20T12:00:00-06:00",
     "end": "2026-12-20T17:00:00-06:00",
     "venue": "TUPPS event grounds",
@@ -1895,7 +1925,7 @@
   {
     "id": "mckinney-polka-christmas-2026-12-20",
     "title": "A Very Polka Christmas with Brave Combo",
-    "category": "Music",
+    "category": "Music & Jazz",
     "start": "2026-12-20T18:30:00-06:00",
     "end": "2026-12-20T23:59:00-06:00",
     "venue": "McKinney North High School Auditorium",
