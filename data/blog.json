@@ -750,5 +750,79 @@
         "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-14-hidden-room-history-in-plain-sight",
+    "date": "2026-12-14",
+    "series": "The Hidden Room",
+    "title": "History in Plain Sight: Three Places to Look a Little Closer",
+    "description": "A historic village, a working heritage farm and an art-inspired mansion offer three different ways to encounter North Texas history.",
+    "topics": [
+      "McKinney",
+      "historic",
+      "history",
+      "Chestnut Square",
+      "Nash Farm",
+      "Grapevine",
+      "DeGolyer",
+      "Dallas Arboretum",
+      "craft",
+      "art"
+    ],
+    "sections": [
+      {
+        "heading": "A village tucked behind downtown",
+        "paragraphs": [
+          "Chestnut Square Historic Village is at 315 S. Chestnut Street in McKinney. Instead of treating downtown as only a shopping destination, make the historic buildings the focus of your visit. The village posts guided tours at 11 a.m. on Thursday, Friday and Saturday; confirm the tour schedule and admission directly before leaving.",
+          "The McKinney Farmers Market is scheduled for Saturdays from 8 a.m. to noon in December. Browsing local crafts and produce before a village tour is an easy way to connect present-day McKinney with its earlier history. Pair it with independent bookstore browsing or a public-art hunt downtown."
+        ]
+      },
+      {
+        "heading": "Make something the old-fashioned way",
+        "paragraphs": [
+          "Historic Nash Farm in Grapevine offers a different perspective: everyday objects, household work and traditional crafts. This week's A Handmade Christmas program runs December 15–18 with 10:30 a.m. and 1:30 p.m. sessions. The published admission is $5 for ages three and older, subject to ticket availability.",
+          "For an evergreen visit, consult the farm's own calendar instead of assuming the seasonal workshop repeats. The event directory is useful for finding other craft programs on the same day."
+        ]
+      },
+      {
+        "heading": "The mansion as a gallery",
+        "paragraphs": [
+          "At the Dallas Arboretum, the DeGolyer House combines architecture and seasonal design. This year's rooms draw on artists including Vincent van Gogh and Andy Warhol. Holiday at the Arboretum runs through January 3, with daytime admission listed at $21.95–$25.95 for adults. The mansion's posted daytime hours are 10 a.m.–2 p.m.; check exceptions before visiting.",
+          "Choose one room or detail to study instead of rushing through every display. Use the Mood Finder for a creative stop elsewhere, or Save an interesting event in advance."
+        ]
+      },
+      {
+        "heading": "Plan around one good discovery",
+        "paragraphs": [
+          "These are three separate destinations, not an itinerary that requires visiting all three in a day. Check current listings for dated performances and workshops; use the existing guides for more creative and historic outings. This article reflects AI-assisted editorial research of official sources, not a report of a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Chestnut Square Historic Village",
+        "url": "https://www.chestnutsquare.org/"
+      },
+      {
+        "name": "McKinney Farmers Market",
+        "url": "https://www.chestnutsquare.org/farmers-market"
+      },
+      {
+        "name": "Historic Nash Farm",
+        "url": "https://www.grapevinetexasusa.com/nash-farm/"
+      },
+      {
+        "name": "A Handmade Christmas",
+        "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/"
+      },
+      {
+        "name": "DeGolyer House",
+        "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/"
+      },
+      {
+        "name": "Holiday at the Arboretum",
+        "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
+      }
+    ]
   }
 ]
