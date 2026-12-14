@@ -30,3 +30,5 @@
 .compact-home .weekend-tile small{font:800 .69rem/1.4 system-ui;letter-spacing:.07em;color:#ffd579;margin-bottom:.2rem}
 @media(max-width:720px){.compact-home .weekend-grid{grid-template-columns:minmax(0,1fr)}.compact-home .weekend-art{max-height:310px}.compact-home .weekend-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.compact-home .weekend-tile{min-height:135px;padding:9px}.compact-home .weekend-tile small{font-size:.63rem}}
 @media(prefers-reduced-motion:reduce){.compact-home .weekend-tile{transition:none}}
+.compact-home .weekend-art-empty{display:grid;place-items:center;text-align:center;padding:1rem;background:radial-gradient(ellipse at 75% 5%,#326778,transparent 60%),#132f3a;color:#fff2d1}
+.compact-home .weekend-art-empty strong{font:800 clamp(1.2rem,3vw,2rem)/1.1 var(--display)}
