@@ -1,5 +1,295 @@
 [
   {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:addison-vitruvian-lights-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Added to the upcoming events feed",
+    "area": "Addison",
+    "url": "https://visitaddison.com/event/vitruvian-lights/477/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:celina-downtown-carriage-rides-2026-12-16",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Downtown Celina Holiday Carriage Rides",
+    "description": "Added to the upcoming events feed",
+    "area": "Celina",
+    "url": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-arboretum-day-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-arboretum-night-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-degolyer-house-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-kwp-create-connect-2026-12-18",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Create & Connect with the Creative Arts Center",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.klydewarrenpark.org/events-programming/creative-arts-12-18",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-kwp-flamenco-2026-12-19",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Christmas Villancicos with Flamenco Fever",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-kwp-santa-2026-12-19",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Santa Saturday in the Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.klydewarrenpark.org/events-programming/santa-saturday-12-19",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-kwp-shea-ferrara-2026-12-18",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Dallas Sounds Amplified: Shea Ferrara",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.klydewarrenpark.org/events-programming/dsa-10-16-jpfem-b5ns5-gys79",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-kwp-storytime-2026-12-16",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Story Time in the Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.klydewarrenpark.org/events-programming/story-time-in-the-park-12-16",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-grinch-market-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "McKinney Grinch Market",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.eventbrite.com/e/mckinney-grinch-market-tickets-1998940172867?aff=ebdssbcitybrowse",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-heard-dinosaurs-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-polka-christmas-2026-12-20",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "A Very Polka Christmas with Brave Combo",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.gntyo.org/2026-2027-season.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-sostenuto-homegrown-christmas-2026-12-14",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Homegrown Christmas — Sostenuto",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.sostenutontx.org/dbpage.php?dbase=uploads&id=143480&pg=view",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "added:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-vintage-tree-cactus-2026-12-19",
+    "type": "added",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Vintage Tree & Cactus Workshop",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://wallsofclaymckinney.com/event/12-19-2026-vintage-tree-cactus-workshop-downtown-mckinney-10-am-12-pm/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:addison-vitruvian-lights-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/event/vitruvian-lights/477/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-arboretum-day-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-arboretum-night-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-degolyer-house-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-opening-bell-bryan-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Bryan Bielanski — Acoustic Music",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/bryan-bielanski-1",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:dallas-reliant-lights-your-holidays-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Reliant Lights Your Holidays",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://attpac.org/event/reliant-lights-your-holidays-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-holidays-at-heard-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Holidays at the Heard",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/holidays-at-the-heard/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-krakatuk-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Krakatuk: A Nutcracker Prequel",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://events.ticketleap.com/tickets/texas-youth-ballet-events/krakatuk-a-nutcracker-prequel",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:mckinney-trinity-falls-tour-trees-2026",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Trinity Falls Tour of Trees",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.trinityfalls.com/tour-trees",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:plano-deerfield-lights-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Deerfield Holiday Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://events.visitplano.com/event/deerfield-holiday-lights-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:plano-downtown-holiday-market-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Downtown Plano Holiday Market",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://visitdowntownplano.com/event/downtown-plano-holiday-market-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:plano-gingerbread-lane-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Gingerbread Lane Workshops",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/gingerbread-lane-at-legacy-hall/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:plano-legacy-west-santa-paws-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Santa Paws — Holiday Pet Photos",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.legacywest.com/eventcalendar/legacy-west-north-pole-santa-paws",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
+    "id": "removed:08c1c5b0a88fa88cf1f7885a129a058eab89dc27:plano-ntpa-rudolph-2026-12-13",
+    "type": "removed",
+    "date": "2026-12-14T15:36:34+00:00",
+    "title": "Rudolph the Red-Nosed Reindeer JR",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://ntpa.org/event/rudolph-the-red-nosed-reindeer-jr-starcathcers/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/08c1c5b0a88fa88cf1f7885a129a058eab89dc27"
+  },
+  {
     "id": "added:6bde0ed91abf0b4ff9168ba94ca72fec39e6f291:celina-downtown-carriage-rides-2026-12-17",
     "type": "added",
     "date": "2026-12-13T23:52:08+00:00",
