@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:5ddf5b43c743c38381461218e6a00190d66cd39f",
+    "type": "technology",
+    "date": "2026-12-14T16:38:50+00:00",
+    "title": "Give DFW Daily’s Weekend Edit distinct photos",
+    "description": "Website files updated: assets/weekend-edit/backstage-piano.webp, assets/weekend-edit/holiday-tea.webp, assets/weekend-edit/home.css, assets/weekend-edit/orchestral-brass.webp, assets/weekend-edit/winter-stage.webp",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/5ddf5b43c743c38381461218e6a00190d66cd39f"
+  },
+  {
     "id": "added:450f827ade7dc89637c26af95b1e6498061b1038:mckinney-leather-ornaments-2026-12-19-1230",
     "type": "added",
     "date": "2026-12-14T15:37:54+00:00",
