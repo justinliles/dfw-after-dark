@@ -824,5 +824,63 @@
         "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-15-make-a-holiday-keepsake",
+    "date": "2026-12-15",
+    "series": "Make Something",
+    "title": "Make a Holiday Keepsake Instead of Buying One",
+    "description": "A practical North Texas guide to handmade cards, leather ornaments and a free community art night, with options for different budgets.",
+    "topics": [
+      "McKinney",
+      "Plano",
+      "art",
+      "workshop",
+      "craft",
+      "watercolor",
+      "ornament",
+      "leather",
+      "painting"
+    ],
+    "sections": [
+      {
+        "heading": "Start with paper",
+        "paragraphs": [
+          "Painting with a Twist in Plano lists a holiday watercolor workshop on Thursday, December 17, from 6:30 to 8:30 p.m. The base price is $25, and the studio's age policy is 10 and older. Three cards make a manageable project for a first-time painter. Check registration before leaving."
+        ]
+      },
+      {
+        "heading": "Try a material you haven't used",
+        "paragraphs": [
+          "Jump Into Art Studios in McKinney lists a leather ornament workshop for Saturday, December 19, from 10 a.m. to noon, at $35. The class is designed around stamping, coloring and finishing up to three ornaments. Its published guidance is ages six and up, with a helper for younger participants. Materials are included."
+        ]
+      },
+      {
+        "heading": "Make it a community outing",
+        "paragraphs": [
+          "A Very Merry Ornament Paint Night takes place Friday, December 18, from 6 to 9 p.m. at McCall Plaza in downtown Plano. The city advertises free ornament painting while materials last. Allow time to browse nearby storefronts before the event, and treat the activity as an opportunity to make something together rather than an obligation to produce a perfect gift."
+        ]
+      },
+      {
+        "heading": "Keep making after December",
+        "paragraphs": [
+          "These are dated workshops, not permanent schedules. Use the event directory for current listings, the Mood Finder to choose a creative stop, and the public-art hunt for another way to explore McKinney. Save an interesting event before leaving home and check the organizer for materials, age guidance and registration. This guide reflects AI-assisted editorial research, not a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Painting with a Twist",
+        "url": "https://www.paintingwithatwist.com/studio/plano/event/4437519/"
+      },
+      {
+        "name": "Jump Into Art Studios",
+        "url": "https://www.jumpintoartstudios.com/service-page/ornaments-for-kids-leather-crafting-december-19-10am-12noon"
+      },
+      {
+        "name": "A Very Merry Ornament Paint Night",
+        "url": "https://visitdowntownplano.com/event/a-very-merry-ornament-paint-night/"
+      }
+    ]
   }
 ]
