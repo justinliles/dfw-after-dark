@@ -37,7 +37,7 @@ function dateLabel(e) {
 function schemaFor(e,url) {
  // Do not use date-local midnight placeholders as confirmed event hours in structured data.
  if(e.timeTBD) return null;
- const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,endDate:e.end,eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
+ const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,...(e.endTBD?{}:{endDate:e.end}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
  // Price strings with ranges/fees are not safe numeric offers; never infer availability.
  if(/^free$/i.test(String(e.price||'').trim())) schema.isAccessibleForFree=true;
  return schema;
