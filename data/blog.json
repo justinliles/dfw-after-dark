@@ -882,5 +882,75 @@
         "url": "https://visitdowntownplano.com/event/a-very-merry-ornament-paint-night/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-16-three-free-outings-and-a-ten-dollar-film",
+    "date": "2026-12-16",
+    "series": "The $50 Adventure",
+    "title": "Three Free Outings and a Ten-Dollar Film: A North Texas Winter Adventure",
+    "description": "A low-cost itinerary of outdoor jazz, a downtown game hunt, holiday lights and a historic cinema, with room in a $50 budget for treats.",
+    "topics": [
+      "jazz",
+      "Grandscape",
+      "The Colony",
+      "Plano",
+      "game hunt",
+      "Frisco",
+      "holiday lights",
+      "Grapevine",
+      "Palace Theatre",
+      "free",
+      "film"
+    ],
+    "sections": [
+      {
+        "heading": "Start with a free concert",
+        "paragraphs": [
+          "On Wednesday, December 16, Grandscape's Smooth Sessions Jazz brings Vandell Andrew to the Grotto from 6:30 to 8:30 p.m. Admission is free, and the venue suggests bringing a lawn chair. The preceding community choir performs from 6 to 6:30 p.m. These are outdoor events, so check the venue for weather changes. Explore the live jazz search for future performances."
+        ]
+      },
+      {
+        "heading": "Turn shopping into a game",
+        "paragraphs": [
+          "Scrungo’s Christmas Game Hunt takes over the Historic Downtown Plano Arts District on Saturday, December 19, from 8 a.m. to 4 p.m. The organizer will release clues to twelve hidden games throughout the day; finding one is not guaranteed, but the search itself costs nothing. Make time for the independent shops, and explore our board games guide for another outing."
+        ]
+      },
+      {
+        "heading": "Take an illuminated evening walk",
+        "paragraphs": [
+          "Frisco Square advertises its synchronized lights and music display from 6 to 10 p.m. nightly during the holiday season, with free public viewing. Walking through the square is a different experience from watching from a vehicle. Check the organizer's schedule before traveling."
+        ]
+      },
+      {
+        "heading": "Finish with a historic cinema",
+        "paragraphs": [
+          "Palace Theatre screens A Charlie Brown Christmas and Frosty the Snowman at 11 a.m. on Tuesday, December 22, for $10 per person. Two tickets would cost $20 at the posted price before any applicable extras. The other three activities have free admission, leaving $30 of a hypothetical $50 budget for transportation or refreshments; this is not an all-inclusive price guarantee."
+        ]
+      },
+      {
+        "heading": "Build your own version",
+        "paragraphs": [
+          "These dates are seasonal examples, not permanent schedules. Use the event directory, Mood Finder and current listings to adapt the route; Save an interesting event to revisit later. This guide uses AI-assisted editorial research rather than a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Grandscape's Smooth Sessions Jazz",
+        "url": "https://www.grandscape.com/event/smooth-sessions-jazz-series-holiday-edition-3/2026-12-16/"
+      },
+      {
+        "name": "Scrungo’s Christmas Game Hunt",
+        "url": "https://visitdowntownplano.com/event/%F0%9F%8E%84-scrungos-12-drops-of-christmas-%F0%9F%8E%81/"
+      },
+      {
+        "name": "Frisco Square",
+        "url": "https://www.friscosquare.com/"
+      },
+      {
+        "name": "Palace Theatre",
+        "url": "https://www.grapevinetexasusa.com/event/animated-double-feature%3A-a-charlie-brown-christmas-%26-frosty-the-snowman/42095/"
+      }
+    ]
   }
 ]
