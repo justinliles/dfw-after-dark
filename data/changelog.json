@@ -1,8 +1,16 @@
 [
   {
+    "id": "technology:622bfc72b1492375404cd61e8b3c14278466bb33",
+    "type": "technology",
+    "date": "2026-12-16T15:47:45Z",
+    "title": "Keep unknown event end times out of search markup",
+    "description": "Event JSON-LD now omits endDate when the organizer has not published the ending time, preventing a filtering placeholder from being treated as a confirmed end.",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/622bfc72b1492375404cd61e8b3c14278466bb33"
+  },
+  {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:addison-vitruvian-lights-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Vitruvian Lights — Evening Walk",
     "description": "Added to the upcoming events feed",
     "area": "Addison",
@@ -12,7 +20,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-arboretum-day-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the Arboretum — Daytime",
     "description": "Added to the upcoming events feed",
     "area": "Dallas",
@@ -22,7 +30,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-arboretum-night-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the Arboretum — Evening",
     "description": "Added to the upcoming events feed",
     "area": "Dallas",
@@ -32,7 +40,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-degolyer-house-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the DeGolyer House — Daytime",
     "description": "Added to the upcoming events feed",
     "area": "Dallas",
@@ -42,7 +50,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-pulitzer-exhibit-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Pulitzer on the Road — Traveling Exhibition",
     "description": "Added to the upcoming events feed",
     "area": "Dallas",
@@ -52,7 +60,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-pga-holidays-2026-12-19",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Home on the Range for the Holidays",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -62,7 +70,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-16",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -72,7 +80,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-17",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -82,7 +90,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-18",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -92,7 +100,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-19",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -102,7 +110,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-20",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -112,7 +120,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-21",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -122,7 +130,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:frisco-square-lights-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Christmas in the Square — Lights & Music",
     "description": "Added to the upcoming events feed",
     "area": "Frisco",
@@ -132,7 +140,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:grapevine-palace-animated-double-feature-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "A Charlie Brown Christmas & Frosty the Snowman",
     "description": "Added to the upcoming events feed",
     "area": "Grapevine",
@@ -142,7 +150,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:grapevine-palace-santa-clause-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "The Santa Clause (1994)",
     "description": "Added to the upcoming events feed",
     "area": "Grapevine",
@@ -152,7 +160,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:mckinney-heard-dinosaurs-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Dinosaurs Live!",
     "description": "Added to the upcoming events feed",
     "area": "McKinney",
@@ -162,7 +170,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:plano-farmstead-lights-2026-12-22",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Lights on the Farmstead — Pajama Night",
     "description": "Added to the upcoming events feed",
     "area": "Plano",
@@ -172,7 +180,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:plano-legacy-elf-2026-12-21",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Elf-themed Hall-idays",
     "description": "Added to the upcoming events feed",
     "area": "Plano",
@@ -182,7 +190,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:plano-pso-home-holidays-2026-12-20-1600",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Home for the Holidays — Plano Symphony",
     "description": "Added to the upcoming events feed",
     "area": "Plano",
@@ -192,7 +200,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:plano-pso-home-holidays-2026-12-20-1930",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Home for the Holidays — Plano Symphony",
     "description": "Added to the upcoming events feed",
     "area": "Plano",
@@ -202,7 +210,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:the-colony-carols-cornerstone-2026-12-16",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Carols by Cornerstone",
     "description": "Added to the upcoming events feed",
     "area": "The Colony",
@@ -212,7 +220,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:the-colony-time-machine-2026-12-18",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Live on the Stage: Time Machine",
     "description": "Added to the upcoming events feed",
     "area": "The Colony",
@@ -222,7 +230,7 @@
   {
     "id": "added:8f4fe4cdfbfc1935cd3a817728314cb650683d18:the-colony-vandell-andrew-jazz-2026-12-16",
     "type": "added",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Smooth Sessions Jazz — Vandell Andrew",
     "description": "Added to the upcoming events feed",
     "area": "The Colony",
@@ -232,7 +240,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:addison-vitruvian-lights-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Vitruvian Lights — Evening Walk",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Addison",
@@ -242,7 +250,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-arboretum-day-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the Arboretum — Daytime",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
@@ -252,7 +260,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-arboretum-night-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the Arboretum — Evening",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
@@ -262,7 +270,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-degolyer-house-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Holiday at the DeGolyer House — Daytime",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
@@ -272,7 +280,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-dso-brassy-holidays-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Brassy Holidays",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
@@ -282,7 +290,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:dallas-pulitzer-exhibit-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Pulitzer on the Road — Traveling Exhibition",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Dallas",
@@ -292,7 +300,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:grapevine-handmade-christmas-2026-12-15-1030",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "A Handmade Christmas at Nash Farm",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Grapevine",
@@ -302,7 +310,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:grapevine-handmade-christmas-2026-12-15-1330",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "A Handmade Christmas at Nash Farm",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Grapevine",
@@ -312,7 +320,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:grapevine-texas-tenors-2026-12-15-1930",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "The Texas Tenors: Deep in the Heart of Christmas",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Grapevine",
@@ -322,7 +330,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:mckinney-heard-dinosaurs-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Dinosaurs Live!",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "McKinney",
@@ -332,7 +340,7 @@
   {
     "id": "removed:8f4fe4cdfbfc1935cd3a817728314cb650683d18:plano-deerfield-lights-2026-12-15",
     "type": "removed",
-    "date": "2026-12-16T15:46:54+00:00",
+    "date": "2026-12-16T15:46:45Z",
     "title": "Deerfield Holiday Lights",
     "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
     "area": "Plano",
