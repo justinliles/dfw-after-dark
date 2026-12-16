@@ -115,7 +115,7 @@
     "url": "https://www.dallaslibrary.org/pulitzer",
     "sourceUrl": "https://www.dallaslibrary.org/pulitzer",
     "sourceName": "Dallas Public Library",
-    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. No Sunday occurrence: Central Library is closed Dec 13.",
+    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. Check library operating hours.",
     "featured": false
   },
   {
@@ -238,7 +238,7 @@
     "sourceUrl": "https://www.grapevinetexasusa.com/event/the-texas-tenors%3A-deep-in-the-heart-of-christmas/41909/",
     "sourceName": "Palace Theatre",
     "description": "Holiday harmonies spanning classical, country and Broadway.",
-    "featured": true,
+    "featured": false,
     "endTBD": true
   },
   {
@@ -321,7 +321,7 @@
   {
     "id": "the-colony-carols-cornerstone-2026-12-16",
     "title": "Carols by Cornerstone",
-    "category": "Live Music",
+    "category": "Music & Jazz",
     "start": "2026-12-16T18:00:00-06:00",
     "end": "2026-12-16T18:30:00-06:00",
     "venue": "The Grotto, Grandscape",
@@ -339,7 +339,7 @@
   {
     "id": "the-colony-vandell-andrew-jazz-2026-12-16",
     "title": "Smooth Sessions Jazz — Vandell Andrew",
-    "category": "Live Music",
+    "category": "Music & Jazz",
     "start": "2026-12-16T18:30:00-06:00",
     "end": "2026-12-16T20:30:00-06:00",
     "venue": "The Grotto, Grandscape",
@@ -444,8 +444,8 @@
     "url": "https://www.dallaslibrary.org/pulitzer",
     "sourceUrl": "https://www.dallaslibrary.org/pulitzer",
     "sourceName": "Dallas Public Library",
-    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. No Sunday occurrence: Central Library is closed Dec 13.",
-    "featured": true
+    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. Check library operating hours.",
+    "featured": false
   },
   {
     "id": "mckinney-heard-dinosaurs-2026-12-17",
@@ -1092,7 +1092,7 @@
   {
     "id": "the-colony-time-machine-2026-12-18",
     "title": "Live on the Stage: Time Machine",
-    "category": "Live Music",
+    "category": "Music & Jazz",
     "start": "2026-12-18T19:00:00-06:00",
     "end": "2026-12-18T21:00:00-06:00",
     "venue": "Corona Stage & Lawn, Grandscape",
@@ -1198,7 +1198,7 @@
     "url": "https://www.dallaslibrary.org/pulitzer",
     "sourceUrl": "https://www.dallaslibrary.org/pulitzer",
     "sourceName": "Dallas Public Library",
-    "description": "Explore Pulitzer-winning literature, journalism, drama and music through an interactive exhibition on the first floor.",
+    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. Check library operating hours.",
     "featured": true
   },
   {
@@ -1686,7 +1686,7 @@
   {
     "id": "plano-pso-home-holidays-2026-12-20-1600",
     "title": "Home for the Holidays — Plano Symphony",
-    "category": "Live Music",
+    "category": "Music & Jazz",
     "start": "2026-12-20T16:00:00-06:00",
     "end": "2026-12-20T23:59:00-06:00",
     "venue": "Robinson Fine Arts Center",
@@ -1809,7 +1809,7 @@
   {
     "id": "plano-pso-home-holidays-2026-12-20-1930",
     "title": "Home for the Holidays — Plano Symphony",
-    "category": "Live Music",
+    "category": "Music & Jazz",
     "start": "2026-12-20T19:30:00-06:00",
     "end": "2026-12-20T23:59:00-06:00",
     "venue": "Robinson Fine Arts Center",
@@ -1856,7 +1856,7 @@
     "title": "Perot Winter Discovery Camp — Week 1",
     "category": "Art & Culture",
     "start": "2026-12-21T09:00:00-06:00",
-    "end": "2026-12-21T15:00:00-06:00",
+    "end": "2026-12-23T15:00:00-06:00",
     "venue": "Perot Museum",
     "area": "Dallas",
     "address": "2201 N Field St, Dallas, TX 75201",
@@ -1895,7 +1895,7 @@
   {
     "id": "plano-legacy-elf-2026-12-21",
     "title": "Elf-themed Hall-idays",
-    "category": "Art & Culture",
+    "category": "Movies & Theatre",
     "start": "2026-12-21T11:00:00-06:00",
     "end": "2026-12-21T14:00:00-06:00",
     "venue": "Legacy Hall Lexus Box Garden",
@@ -2107,7 +2107,7 @@
     "url": "https://www.dallaslibrary.org/pulitzer",
     "sourceUrl": "https://www.dallaslibrary.org/pulitzer",
     "sourceName": "Dallas Public Library",
-    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. No Sunday occurrence: Central Library is closed Dec 13.",
+    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. Check library operating hours.",
     "featured": false
   },
   {
@@ -2153,7 +2153,7 @@
   {
     "id": "grapevine-palace-animated-double-feature-2026-12-22",
     "title": "A Charlie Brown Christmas & Frosty the Snowman",
-    "category": "Art & Culture",
+    "category": "Movies & Theatre",
     "start": "2026-12-22T11:00:00-06:00",
     "end": "2026-12-22T23:59:00-06:00",
     "venue": "Palace Theatre",
@@ -2172,7 +2172,7 @@
   {
     "id": "grapevine-palace-santa-clause-2026-12-22",
     "title": "The Santa Clause (1994)",
-    "category": "Art & Culture",
+    "category": "Movies & Theatre",
     "start": "2026-12-22T15:00:00-06:00",
     "end": "2026-12-22T23:59:00-06:00",
     "venue": "Palace Theatre",
