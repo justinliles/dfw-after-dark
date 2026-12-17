@@ -1197,8 +1197,8 @@
     "id": "dallas-kwp-flamenco-2026-12-19",
     "title": "Christmas Villancicos with Flamenco Fever",
     "category": "Music & Jazz",
-    "start": "2026-12-19T12:00:00-06:00",
-    "end": "2026-12-19T14:00:00-06:00",
+    "start": "2026-12-19T00:00:00-06:00",
+    "end": "2026-12-19T23:59:00-06:00",
     "venue": "Klyde Warren Park — Muse Family Performance Pavilion",
     "area": "Dallas",
     "address": "2012 Woodall Rodgers Freeway, Dallas, TX 75201",
@@ -1209,6 +1209,9 @@
     "sourceUrl": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
     "description": "Flamenco performance celebrating Hispanic holiday music and dance.",
     "featured": false,
+    "timeTBD": true,
+    "endTBD": true,
+    "timeNote": "Time varies by source; check with organizer.",
     "sourceName": "Klyde Warren Park"
   },
   {

@@ -67,7 +67,7 @@
   }
 
   function timeLabel(e) {
-    if (e.timeTBD) return 'Hours: See organizer';
+    if (e.timeTBD) return e.timeNote || 'Hours: See organizer';
     const s = new Date(e.start);
     if (Number.isNaN(+s)) return 'Check organizer';
     const hasEnd = e.end && !Number.isNaN(+new Date(e.end));
@@ -137,7 +137,7 @@
     const today = keyOf(now());
     const live = !selected && next._start <= now() && next._end >= now();
     let when;
-    if (next.timeTBD) when = 'Hours: See organizer';
+    if (next.timeTBD) when = next.timeNote || 'Hours: See organizer';
     else if (selected) when = `${selected.title} · ${F.time.format(next._start)}`;
     else if (live) when = 'Happening now';
     else if (next._first === today) when = `Today at ${F.time.format(next._start)}`;
@@ -220,7 +220,7 @@
         </div>
         <p class="desc">${esc(e.description)}</p>
         ${window.DFWFamily.badge(e)}
-        <div class="actions">${details}${directions}<button type="button" class="btn" data-ics="${esc(e.id)}">${icon('cal')}Add to calendar</button></div>
+        <div class="actions">${details}${directions}${e.timeTBD ? '' : `<button type="button" class="btn" data-ics="${esc(e.id)}">${icon('cal')}Add to calendar</button>`}${window.DFWShare.button(e)}</div>
         ${window.DFWSaved.source(e)}
       </div>
     </article>`;
@@ -370,6 +370,7 @@
 
   /* ---------- calendar export ---------- */
   function ics(e) {
+    if (e.timeTBD) return;
     const z = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
     const t = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
     const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DFW After Dark//EN', 'BEGIN:VEVENT',

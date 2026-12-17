@@ -3,8 +3,9 @@ const fs = require('node:fs');
 const path = require('node:path');
 const family = require('../family-picks.js');
 const { source } = require('../saved-plans.js');
+const share = require('../event-share.js');
 const root = path.resolve(__dirname, '..');
-const base = 'https://dfwdaily.midnightmeta.dev';
+const base = share.base;
 const zone = 'America/Chicago';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const dayKey = date => {
@@ -25,7 +26,19 @@ const eventDir = path.join(root,'event');
 fs.mkdirSync(eventDir,{recursive:true});
 const keep = new Set();
 // Keep physical .html files for legacy URLs; use clean public event URLs.
-const eventPath=e=>'/event/'+encodeURIComponent(e.id);
+const eventPath=e=>share.eventPath(e.id);
+const socialArt = {music:'A warmly lit room with a piano',market:'A sunlit outdoor market aisle',stage:'A cinema marquee lit at blue hour',weekend:'A stylized North Texas art scene'};
+function socialFor(e, url) {
+ const label = String(e.category || '') + ' ' + String(e.title || '');
+ const kind = /music|jazz|concert|flamenco|orchestra|piano|choir/i.test(label) ? 'music' : /market|shopping|makers/i.test(label) ? 'market' : /theat(?:er|re)|cinema|film|comedy/i.test(label) ? 'stage' : 'weekend';
+ const image = base + '/assets/event-share/dfw-' + kind + '-v1.jpg';
+ const title = e.title + ' | Out & About DFW';
+ const description = (e.description || e.title) + ' • ' + dateLabel(e) + ' • ' + e.area;
+ const alt = 'Out & About DFW event guide. ' + socialArt[kind] + ' (illustration).';
+ const property = (key, value) => '<meta property="og:'+key+'" content="'+esc(value)+'">';
+ const twitter = (key,value) => '<meta name="twitter:'+key+'" content="'+esc(value)+'">';
+ return Object.entries({type:'website',site_name:'Out & About DFW',url,title,description,image,'image:secure_url':image,'image:type':'image/jpeg','image:width':'1200','image:height':'630','image:alt':alt}).map(([key,value])=>property(key,value)).join('') + Object.entries({card:'summary_large_image',title,description,image,'image:alt':alt}).map(([key,value])=>twitter(key,value)).join('');
+}
 const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/'];
 function dateLabel(e) {
  const d = new Date(e.start);
@@ -48,7 +61,7 @@ for(const e of active) {
  const url=base+eventPath(e);
  const json=schemaFor(e,url);
  const head=json?'<script type="application/ld+json">'+JSON.stringify(json).replace(/</g,'\\u003c')+'</script>':'';
- const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102B36"><title>${esc(e.title)} | Out & About DFW</title><meta name="description" content="${esc(e.description||e.title)}"><link rel="canonical" href="${url}"><link rel="stylesheet" href="/styles.css">${head}
+ const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102B36"><title>${esc(e.title)} | Out & About DFW</title><meta name="description" content="${esc(e.description||e.title)}"><link rel="canonical" href="${url}"><link rel="stylesheet" href="/styles.css?v=20261217-share">${socialFor(e,url)}${head}
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{max-width:100%;overflow-x:clip}
@@ -75,7 +88,7 @@ body.event-detail-page{margin:0;max-width:100%;overflow-x:clip;background:#142a3
 .event-detail-page .event-title{font-size:clamp(2rem,10vw,2.8rem);line-height:1.12;letter-spacing:-.025em;margin:.8rem 0 1.5rem}
 .event-detail-page .event-cta{width:100%}
 }
-</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · Hours: See organizer':''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script></body></html>`;
+</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · '+esc(e.timeNote || 'Hours: See organizer'):''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<div class="dfw-event-actions"><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${share.button(e)}</div>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script><script src="${share.scriptUrl}" defer></script></body></html>`;
  fs.writeFileSync(path.join(eventDir,slug),html);
 }
 for(const filename of fs.readdirSync(eventDir)) {
@@ -121,7 +134,7 @@ function renderWeekendArt(e,i) {
 }
 const cards=shortlist.map((e,i)=>{
  const event=eventPath(e),rank=i===0?' week-lead':' week-side',price=e.price||'Price: See organizer';
- return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'">'+renderWeekendArt(e,i)+'<div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a class="weekend-detail" href="'+event+'">Event details ↗</a></div></article>';
+ return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'">'+renderWeekendArt(e,i)+'<div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a class="weekend-detail" href="'+event+'">Event details ↗</a>'+share.button(e)+'</div></article>';
 }).join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
@@ -130,7 +143,7 @@ const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,famil
  .sort((a,b)=>b[1].score-a[1].score||Date.parse(a[0].start)-Date.parse(b[0].start))
  .filter(([e],i,a)=>a.findIndex(([x])=>x.title===e.title&&x.venue===e.venue)===i)
  .slice(0,3);
-const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+'</article>').join('');
+const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+share.button(e)+'</article>').join('');
 index=index.replace(/(<div id="family-cards"[^>]*>)[\s\S]*?(<\/div><!-- \/family-cards -->)/,(_,open,close)=>open+(familyCards||'<p>No scored family picks right now. Check the full calendar for other listings.</p>')+close);
 fs.writeFileSync(indexPath,index);
 // Keep a directory in the HTML itself; filters, pagination and map still run separately.
@@ -138,7 +151,7 @@ const browsePath=path.join(root,'events.html');
 const browse=fs.readFileSync(browsePath,'utf8');
 const marker=/(<!-- event-directory:start -->)[\s\S]*?(<!-- event-directory:end -->)/g;
 if([...browse.matchAll(marker)].length!==1) throw Error('Expected one event directory marker pair');
-const eventLinks=active.map(e=>`<li><a href="${eventPath(e)}">${esc(e.title)}</a> <span>· ${esc(e.area)} · ${esc(dateLabel(e))}</span></li>`).join('\n');
+const eventLinks=active.map(e=>`<li><a href="${eventPath(e)}">${esc(e.title)}</a> <span>· ${esc(e.area)} · ${esc(dateLabel(e))}</span> ${share.button(e)}</li>`).join('\n');
 const eventDirectory=eventLinks?'<ul>\n'+eventLinks+'\n</ul>':'<p>No listings in this week’s calendar yet.</p>';
 fs.writeFileSync(browsePath,browse.replace(marker,(_,start,end)=>start+'\n'+eventDirectory+'\n'+end));
 const urls=[...staticPaths,...active.map(eventPath)];
