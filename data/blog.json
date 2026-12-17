@@ -952,5 +952,73 @@
         "url": "https://www.grapevinetexasusa.com/event/animated-double-feature%3A-a-charlie-brown-christmas-%26-frosty-the-snowman/42095/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-17-after-dark-the-small-stage",
+    "date": "2026-12-17",
+    "series": "After Dark",
+    "title": "The Small Stage: A Different Kind of December Evening",
+    "description": "A guide to Colombian jazz, improvised holiday comedy and community theatre in North Texas, with ideas for choosing an intimate live performance.",
+    "topics": [
+      "Frisco",
+      "McKinney",
+      "jazz",
+      "Sidecar Jazz Lounge",
+      "Color Nativo",
+      "improv",
+      "comedy",
+      "community theatre",
+      "Christmas Carol",
+      "live music"
+    ],
+    "sections": [
+      {
+        "heading": "Listen closely in Frisco",
+        "paragraphs": [
+          "Sidecar Jazz Lounge presents Color Nativo on Thursday, December 17, from 7:30 to 9 p.m. in the Frisco Discovery Center Black Box Theater. The group combines Colombian musical traditions with jazz. The city describes the program as a live performance paired with a signature mocktail. Confirm ticket price and admission with the venue before leaving.",
+          "For another date, our Unofficial Guide to Intimate Live Jazz in Dallas–Fort Worth and the event directory are starting points for finding small-room performances."
+        ]
+      },
+      {
+        "heading": "Try a story that has not been written yet",
+        "paragraphs": [
+          "The Comedy Arena lists Improvised Holiday Movie at 7:30 p.m. on Friday, December 18, in downtown McKinney. Performers build a holiday story from audience suggestions. The local event listing advertises $23.15, plus the venue's two-item food or beverage minimum. Check show-specific age guidance, price and inventory directly; nonalcoholic drinks and food count toward the minimum."
+        ]
+      },
+      {
+        "heading": "Choose community theatre",
+        "paragraphs": [
+          "McKinney Repertory Theatre's A Christmas Carol returns December 18 and 19 at Covenant Church's North Campus, 975 S Central Expressway. Local listings advertise $14 adults, $11 seniors and $9 children or students. The theatre also advertises an ASL-interpreted Saturday performance at 4:30 p.m. Check the theatre for tickets and designated seats."
+        ]
+      },
+      {
+        "heading": "Build an evening around the performance",
+        "paragraphs": [
+          "These are dated picks, not standing schedules. Start with the event directory, choose a music or theatre search, or use Mood Finder for a different kind of plan. The McKinney: The City You Think You Know guide offers more ideas for a walk before a show. Use Saved Plans to keep track of possible outings and confirm details with each organizer. This article uses AI-assisted editorial research rather than a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Sidecar Jazz Lounge",
+        "url": "https://www.friscotexas.gov/2006/Sidecar-Jazz-Lounge"
+      },
+      {
+        "name": "The Comedy Arena",
+        "url": "https://www.thecomedyarena.com/movie/improvised-holiday-movie/"
+      },
+      {
+        "name": "Visit McKinney — Improvised Holiday Movie",
+        "url": "https://www.visitmckinney.com/events/improvised-holiday-movie-4mw717b8"
+      },
+      {
+        "name": "McKinney Repertory Theatre",
+        "url": "https://mckinneyrep.org/"
+      },
+      {
+        "name": "Visit McKinney — A Christmas Carol",
+        "url": "https://www.visitmckinney.com/events/a-christmas-carol-2eckhhiw"
+      }
+    ]
   }
 ]
