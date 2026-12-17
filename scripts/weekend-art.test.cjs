@@ -9,7 +9,7 @@ const root=path.resolve(__dirname,'..');
 function build(t, transform) {
  const fixture=fs.mkdtempSync(path.join(os.tmpdir(),'dfw-weekend-'));
  t.after(()=>fs.rmSync(fixture,{recursive:true,force:true}));
- for(const name of ['scripts','assets','data','family-picks.js','saved-plans.js','index.html','events.html']) fs.cpSync(path.join(root,name),path.join(fixture,name),{recursive:true});
+ for(const name of ['scripts','assets','data','family-picks.js','saved-plans.js','event-share.js','index.html','events.html']) fs.cpSync(path.join(root,name),path.join(fixture,name),{recursive:true});
  const file=path.join(fixture,'data','events.json');
  if(transform) fs.writeFileSync(file,JSON.stringify(transform(JSON.parse(fs.readFileSync(file)))));
  execFileSync(process.execPath,['scripts/build-event-pages.cjs'],{cwd:fixture,env:{...process.env,DFW_BUILD_NOW:'2026-12-14T16:39:00Z'}});

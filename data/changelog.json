@@ -1,5 +1,12 @@
 [
   {
+    "id": "technology:2026-12-17:event-share-preview",
+    "date": "2026-12-17T16:20:00Z",
+    "type": "technology",
+    "title": "Share an individual event with a preview image",
+    "description": "The Share arrow on event cards and event detail pages sends the direct event link. It opens the device’s share menu where available, with a copy-link fallback. Links now have a branded preview image and event-specific title."
+  },
+  {
     "id": "added:f0fcf56b08c4f182262b1af9e9af55186a408e68:addison-vitruvian-lights-2026-12-18",
     "type": "added",
     "date": "2026-12-17T15:50:45+00:00",

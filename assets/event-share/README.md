@@ -1,0 +1,2 @@
+# Social link art
+Four versioned 1200×630 sRGB JPEGs, made from the existing Weekend Edit illustrations with Out & About DFW typography. They represent the listing category, not a photograph of a particular event. The generic card covers unmatched categories. Event title, description, date, and canonical link are supplied separately in the initial HTML; Android, iOS and desktop share clients may render or cache them differently. Keep the image URL absolute and public. Bump the filename version when replacing artwork.
