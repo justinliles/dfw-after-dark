@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:ea961af9e8614ff012361586b9a45c526a4a69f2",
+    "type": "technology",
+    "date": "2026-12-17T16:36:29+00:00",
+    "title": "Release DFW Daily event sharing and social cards",
+    "description": "Website files updated: app.js, assets/event-share/README.md, assets/event-share/dfw-market-v1.jpg, assets/event-share/dfw-music-v1.jpg, assets/event-share/dfw-stage-v1.jpg, assets/event-share/dfw-weekend-v1.jpg, how-it-works.html, index.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ea961af9e8614ff012361586b9a45c526a4a69f2"
+  },
+  {
     "id": "technology:2026-12-17:event-share-preview",
     "date": "2026-12-17T16:20:00Z",
     "type": "technology",
