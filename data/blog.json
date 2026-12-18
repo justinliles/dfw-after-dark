@@ -1020,5 +1020,80 @@
         "url": "https://www.visitmckinney.com/events/a-christmas-carol-2eckhhiw"
       }
     ]
+  },
+  {
+    "slug": "2026-12-18-weekend-edit-from-game-hunt-to-porcelain",
+    "date": "2026-12-18",
+    "series": "The Weekend Edit",
+    "title": "A Weekend of Small Discoveries: Games, Porcelain and an Acoustic Stage",
+    "description": "A pre-Christmas weekend guide to a downtown game hunt, handmade ornaments and a small-room music performance in North Texas.",
+    "topics": [
+      "Plano",
+      "McKinney",
+      "Grapevine",
+      "Dallas",
+      "board games",
+      "Scrungo",
+      "porcelain",
+      "IPAT",
+      "ornaments",
+      "acoustic music",
+      "Opening Bell Coffee",
+      "farmers market"
+    ],
+    "sections": [
+      {
+        "heading": "Saturday morning: shop small in McKinney",
+        "paragraphs": [
+          "Chestnut Square's farmers market runs from 8 a.m. to noon on December 19. Browse the local vendors, then explore the historic downtown square. The market is closed December 26, so this is the last scheduled Saturday before Christmas. Our McKinney: The City You Think You Know guide offers additional public-art hunt and local shopping ideas."
+        ]
+      },
+      {
+        "heading": "Turn downtown Plano into a game",
+        "paragraphs": [
+          "Scrungo’s 12 Drops of Christmas runs December 19 from 8 a.m. to 4 p.m. Downtown Plano will post clues to twelve hidden games throughout the day. Participation is free; finding a game is not guaranteed. The Beyond the Arcade guide is another starting point for board games and shared play on other dates."
+        ]
+      },
+      {
+        "heading": "Make a souvenir in Grapevine",
+        "paragraphs": [
+          "The IPAT Museum of Porcelain Art at 204 E Franklin Street offers $10 make-and-take ornaments or $15 pieces that require kiln firing and a later pickup. Its posted Christmas hours are Tuesday–Friday 10 a.m.–3 p.m. and Saturday–Sunday noon–5 p.m.; it is closed Christmas Eve and Christmas Day. Materials are subject to availability. This is a flexible creative stop rather than a scheduled class."
+        ]
+      },
+      {
+        "heading": "Finish with a small stage",
+        "paragraphs": [
+          "Opening Bell Coffee hosts a free all-ages acoustic open mic on Saturday December 19 from 4 to 6 p.m. RSVP through the venue; seating is first come, first served. On Sunday, folk-pop songwriter Alana performs noon to 1:30 p.m.; her page requests RSVP but does not publish a price. Check admission and age guidance for individual performances."
+        ]
+      },
+      {
+        "heading": "Make your own version",
+        "paragraphs": [
+          "These weekend dates are specific to December 18–20, 2026; the museums and shopping districts are useful beyond this weekend. Start in the event directory for current listings, use Mood Finder to choose a different kind of outing, and use Saved Plans to organize your possibilities. Confirm holiday hours and ticket status before traveling. AI-assisted editorial research; no firsthand visit is claimed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Chestnut Square Farmers Market",
+        "url": "https://www.chestnutsquare.org/farmers-market"
+      },
+      {
+        "name": "Downtown Plano game hunt",
+        "url": "https://visitdowntownplano.com/event/%F0%9F%8E%84-scrungos-12-drops-of-christmas-%F0%9F%8E%81/"
+      },
+      {
+        "name": "IPAT Christmas at the Museum",
+        "url": "https://www.ipatinc.org/christmas"
+      },
+      {
+        "name": "Opening Bell Coffee open mic",
+        "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-17"
+      },
+      {
+        "name": "Opening Bell Coffee Alana",
+        "url": "https://www.openingbellcoffee.com/events/alana"
+      }
+    ]
   }
 ]
