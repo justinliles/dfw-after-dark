@@ -99,385 +99,6 @@
     "timeTBD": true
   },
   {
-    "id": "dallas-arboretum-day-2026-12-17",
-    "title": "Holiday at the Arboretum — Daytime",
-    "category": "Markets & Festivals",
-    "start": "2026-12-17T09:00:00-06:00",
-    "end": "2026-12-17T17:00:00-06:00",
-    "venue": "Dallas Arboretum and Botanical Garden",
-    "area": "Dallas",
-    "address": "8525 Garland Road, Dallas, TX 75218",
-    "lat": 32.821691,
-    "lng": -96.71624,
-    "price": "Adult $21.95–$25.95; ages 3–12 $17.95–$21.95; under 3 free",
-    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceName": "Dallas Arboretum",
-    "description": "Explore the seasonal displays, Christmas Village and gardens.",
-    "featured": false,
-    "familyEvidence": {
-      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-      "admissionNote": "Under 3 free; ages 3–12 child pricing."
-    }
-  },
-  {
-    "id": "dallas-pulitzer-exhibit-2026-12-17",
-    "title": "Pulitzer on the Road — Traveling Exhibition",
-    "category": "Art & Culture",
-    "start": "2026-12-17T09:00:00-06:00",
-    "end": "2026-12-17T20:00:00-06:00",
-    "venue": "J. Erik Jonsson Central Library",
-    "area": "Dallas",
-    "address": "1515 Young Street, Dallas, TX 75201",
-    "lat": null,
-    "lng": null,
-    "price": "See library; no ticket price advertised",
-    "url": "https://www.dallaslibrary.org/pulitzer",
-    "sourceUrl": "https://www.dallaslibrary.org/pulitzer",
-    "sourceName": "Dallas Public Library",
-    "description": "Explore Pulitzer-winning literature, journalism, drama and music through interactive exhibits on the first floor. Check library operating hours.",
-    "featured": false
-  },
-  {
-    "id": "mckinney-heard-dinosaurs-2026-12-17",
-    "title": "Dinosaurs Live!",
-    "category": "Art & Culture",
-    "start": "2026-12-17T09:00:00-06:00",
-    "end": "2026-12-17T17:00:00-06:00",
-    "venue": "Heard Natural Science Museum & Wildlife Sanctuary",
-    "area": "McKinney",
-    "address": "1 Nature Place, McKinney, TX 75069",
-    "lat": 33.161431,
-    "lng": -96.617035,
-    "price": "Included in general admission; free for members",
-    "url": "https://www.heardmuseum.org/dinosaurs-live/",
-    "description": "Seasonal animatronic dinosaur exhibit along nature trails. Last entry 4 PM; no pets except service animals.",
-    "featured": false,
-    "familyEvidence": {
-      "ageSource": "https://www.heardmuseum.org/dinosaurs-live/",
-      "visitorNote": "The animatronic dinosaurs move and roar. Large-wheel jogging strollers can use the trail; small-wheel strollers and wheelchairs are not suited to it."
-    },
-    "sourceName": "Heard Museum",
-    "sourceUrl": "https://www.heardmuseum.org/dinosaurs-live/"
-  },
-  {
-    "id": "dallas-degolyer-house-2026-12-17",
-    "title": "Holiday at the DeGolyer House — Daytime",
-    "category": "Art & Culture",
-    "start": "2026-12-17T10:00:00-06:00",
-    "end": "2026-12-17T14:00:00-06:00",
-    "venue": "Dallas Arboretum and Botanical Garden",
-    "area": "Dallas",
-    "address": "8525 Garland Road, Dallas, TX 75218",
-    "lat": 32.821691,
-    "lng": -96.71624,
-    "price": "Garden daytime admission; see organizer",
-    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
-    "sourceUrl": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
-    "sourceName": "Dallas Arboretum",
-    "description": "Historic mansion rooms decorated with themes inspired by artists.",
-    "featured": false
-  },
-  {
-    "id": "grapevine-handmade-christmas-2026-12-17-1030",
-    "title": "A Handmade Christmas at Nash Farm",
-    "category": "Art & Culture",
-    "start": "2026-12-17T10:30:00-06:00",
-    "end": "2026-12-17T23:59:00-06:00",
-    "venue": "Nash Farm",
-    "area": "Grapevine",
-    "address": "626 Ball St, Grapevine, TX 76051",
-    "lat": 32.935163,
-    "lng": -97.084402,
-    "price": "$5 ages 3+; limited tickets",
-    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-    "description": "Farmhouse cookies and traditional holiday crafts with farm staff; end time not published.",
-    "featured": false,
-    "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-    "sourceName": "Nash Farm",
-    "endTBD": true,
-    "familyEvidence": {
-      "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
-    }
-  },
-  {
-    "id": "plano-gingerbread-lane-2026-12-17",
-    "title": "Gingerbread Lane Workshops",
-    "category": "Art & Culture",
-    "start": "2026-12-17T11:00:00-06:00",
-    "end": "2026-12-17T20:30:00-06:00",
-    "venue": "Legacy Hall",
-    "area": "Plano",
-    "address": "7800 Windrose Ave, Plano, TX 75024",
-    "lat": 33.08803,
-    "lng": -96.825842,
-    "price": "$35 per workshop ticket",
-    "url": "https://legacyfoodhall.com/event/gingerbread-lane-at-legacy-hall/",
-    "sourceUrl": "https://legacyfoodhall.com/event/gingerbread-lane-at-legacy-hall/",
-    "sourceName": "Legacy Hall",
-    "description": "Decorate a gingerbread house; sessions across this advertised program window. Reserve an individual session.",
-    "featured": true
-  },
-  {
-    "id": "grapevine-handmade-christmas-2026-12-17-1330",
-    "title": "A Handmade Christmas at Nash Farm",
-    "category": "Art & Culture",
-    "start": "2026-12-17T13:30:00-06:00",
-    "end": "2026-12-17T23:59:00-06:00",
-    "venue": "Nash Farm",
-    "area": "Grapevine",
-    "address": "626 Ball St, Grapevine, TX 76051",
-    "lat": 32.935163,
-    "lng": -97.084402,
-    "price": "$5 ages 3+; limited tickets",
-    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-    "description": "Farmhouse cookies and traditional holiday crafts with farm staff; end time not published.",
-    "featured": false,
-    "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-    "sourceName": "Nash Farm",
-    "endTBD": true,
-    "familyEvidence": {
-      "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
-    }
-  },
-  {
-    "id": "addison-vitruvian-lights-2026-12-17",
-    "title": "Vitruvian Lights — Evening Walk",
-    "category": "Outdoors",
-    "start": "2026-12-17T17:00:00-06:00",
-    "end": "2026-12-17T23:00:00-06:00",
-    "venue": "Vitruvian Park",
-    "area": "Addison",
-    "address": "3966 Vitruvian Way, Addison, TX 75001",
-    "lat": 32.937502,
-    "lng": -96.849273,
-    "price": "Free admission; check parking",
-    "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Walk among illuminated trees in the park. No special concert scheduled within this occurrence; weather may affect lights.",
-    "featured": false,
-    "sourceUrl": "https://visitaddison.com/events/vitruvian-park/",
-    "sourceName": "Visit Addison"
-  },
-  {
-    "id": "celina-downtown-carriage-rides-2026-12-17",
-    "title": "Downtown Celina Holiday Carriage Rides",
-    "category": "Markets & Festivals",
-    "start": "2026-12-17T17:00:00-06:00",
-    "end": "2026-12-17T21:00:00-06:00",
-    "venue": "Celina Downtown Square",
-    "area": "Celina",
-    "address": "Celina Downtown Square, Celina, TX 75009",
-    "price": "Ticket required; check price and times",
-    "url": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
-    "sourceName": "City of Celina",
-    "description": "Book a timed horse-drawn carriage ride through downtown holiday lights. The city lists a 5–9 p.m. operating window, not a four-hour ride.",
-    "featured": false,
-    "lat": null,
-    "lng": null,
-    "sourceUrl": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
-    "ticketUrl": "https://whitehavenevents.com/celina-christmas"
-  },
-  {
-    "id": "dallas-arboretum-night-2026-12-17",
-    "title": "Holiday at the Arboretum — Evening",
-    "category": "Markets & Festivals",
-    "start": "2026-12-17T17:00:00-06:00",
-    "end": "2026-12-17T22:00:00-06:00",
-    "venue": "Dallas Arboretum and Botanical Garden",
-    "area": "Dallas",
-    "address": "8525 Garland Road, Dallas, TX 75218",
-    "lat": 32.821691,
-    "lng": -96.71624,
-    "price": "Advance online $35–$40 ages 3+; under 3 free",
-    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceName": "Dallas Arboretum",
-    "description": "See the illuminated gazebos in their final season; separate evening admission.",
-    "featured": false,
-    "familyEvidence": {
-      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-      "admissionNote": "Children under 3 free; ages 3+ general admission."
-    }
-  },
-  {
-    "id": "frisco-square-lights-2026-12-17",
-    "title": "Christmas in the Square — Lights & Music",
-    "category": "Markets & Festivals",
-    "start": "2026-12-17T18:00:00-06:00",
-    "end": "2026-12-17T22:00:00-06:00",
-    "venue": "Frisco Square",
-    "area": "Frisco",
-    "address": "Frisco Square, Main Street and Coleman Boulevard, Frisco, TX",
-    "lat": null,
-    "lng": null,
-    "price": "Free",
-    "url": "https://www.friscosquare.com/",
-    "description": "Walk through the nightly synchronized holiday light and music display; separately ticketed activities may cost extra.",
-    "featured": false,
-    "sourceUrl": "https://www.friscosquare.com/",
-    "sourceName": "Frisco Square"
-  },
-  {
-    "id": "plano-farmstead-lights-2026-12-17",
-    "title": "Lights on the Farmstead",
-    "category": "Markets & Festivals",
-    "start": "2026-12-17T18:00:00-06:00",
-    "end": "2026-12-17T21:30:00-06:00",
-    "venue": "Heritage Farmstead Museum",
-    "area": "Plano",
-    "address": "1900 West 15th Street, Plano, TX 75075",
-    "lat": 33.019348,
-    "lng": -96.730479,
-    "price": "Advance $15 adult / $12 youth 3–12, senior or military + fee",
-    "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
-    "description": "Walk the historic farm's illuminated path. Last entry 9 PM; grounds close 9:30 PM. Advance tickets recommended; availability not confirmed.",
-    "featured": false,
-    "sourceUrl": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
-    "sourceName": "Heritage Farmstead Museum",
-    "familyEvidence": {
-      "audienceLabel": "Family outing",
-      "sourceUrl": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/"
-    }
-  },
-  {
-    "id": "prosper-winter-wildlife-workshop-2026-12-17",
-    "title": "Winter Wildlife Workshop: Pinecone Bird Feeders",
-    "category": "Art & Culture",
-    "start": "2026-12-17T18:00:00-06:00",
-    "end": "2026-12-17T23:59:00-06:00",
-    "venue": "Prosper Community Library",
-    "area": "Prosper",
-    "address": "200 S Main Street, Prosper, TX 75078",
-    "price": "Registration requested; price not posted",
-    "url": "https://www.prospertx.gov/779/Water-Conservation-Events",
-    "sourceName": "Town of Prosper",
-    "description": "Make a pinecone bird feeder and learn how neighborhood wildlife adapts to winter. The workshop is designed for kids and caregivers.",
-    "featured": false,
-    "lat": null,
-    "lng": null,
-    "sourceUrl": "https://www.prospertx.gov/779/Water-Conservation-Events",
-    "ticketUrl": "https://www.prospertx.gov/FormCenter/Water-Conservation-12/Winter-Wildlife-Workshop-329",
-    "endTBD": true
-  },
-  {
-    "id": "plano-watercolor-cards-2026-12-17",
-    "title": "Holiday Watercolor Workshop — Three Greeting Cards",
-    "category": "Art & Culture",
-    "start": "2026-12-17T18:30:00-06:00",
-    "end": "2026-12-17T20:30:00-06:00",
-    "venue": "Painting with a Twist",
-    "area": "Plano",
-    "address": "1713 Preston Rd, #B, Plano, TX 75093",
-    "lat": null,
-    "lng": null,
-    "price": "$25 base price",
-    "url": "https://www.paintingwithatwist.com/studio/plano/event/4437519/",
-    "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4437519/",
-    "sourceName": "Painting with a Twist",
-    "description": "Create three hand-painted cards in a guided beginner-friendly class. Ages 10 and older.",
-    "featured": true,
-    "familyEvidence": {
-      "minimumRequired": 10,
-      "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4437519/",
-      "ageSource": "https://www.paintingwithatwist.com/studio/plano/event/4437519/"
-    }
-  },
-  {
-    "id": "dallas-northpark-fwsymphony-2026-12-17",
-    "title": "Fort Worth Symphony Holiday Concert at NorthPark",
-    "category": "Live Music",
-    "start": "2026-12-17T19:00:00-06:00",
-    "end": "2026-12-17T20:00:00-06:00",
-    "venue": "NorthPark Center, Level One North Court",
-    "area": "Dallas",
-    "address": "8687 N Central Expy, Dallas, TX 75225",
-    "lat": null,
-    "lng": null,
-    "price": "Free; first come, first served",
-    "url": "https://fwsymphony.org/community-concerts/holiday-concert-at-northpark",
-    "sourceUrl": "https://fwsymphony.org/community-concerts/holiday-concert-at-northpark",
-    "sourceName": "Fort Worth Symphony Orchestra",
-    "description": "An hour of holiday music performed by symphony musicians in NorthPark's North Court.",
-    "featured": true
-  },
-  {
-    "id": "dallas-opening-bell-aka-bobby-2026-12-17",
-    "title": "aka Bobby with special guests",
-    "category": "Live Music",
-    "start": "2026-12-17T19:00:00-06:00",
-    "end": "2026-12-17T20:30:00-06:00",
-    "venue": "Opening Bell Coffee",
-    "area": "Dallas",
-    "address": "1409 Botham Jean Blvd, Dallas, TX 75215",
-    "lat": null,
-    "lng": null,
-    "price": "$11.09 including listed fees",
-    "url": "https://www.openingbellcoffee.com/events/aka-bobby-with-very-special-guests",
-    "sourceUrl": "https://www.openingbellcoffee.com/events/aka-bobby-with-very-special-guests",
-    "sourceName": "Opening Bell Coffee",
-    "description": "A small-room indie and folk songwriter bill featuring aka Bobby, Ryan White and Kat.",
-    "featured": true
-  },
-  {
-    "id": "plano-ntpa-13-musical-2026-12-17",
-    "title": "13 the Musical",
-    "category": "Art & Culture",
-    "start": "2026-12-17T19:00:00-06:00",
-    "end": "2026-12-17T23:59:00-06:00",
-    "venue": "Brodie Copeland Theatre, Willow Bend Center of the Arts",
-    "area": "Plano",
-    "address": "6121 W Park Blvd, Ste. B216, Plano, TX 75093",
-    "lat": 33.027768,
-    "lng": -96.833508,
-    "price": "$13 advance; $15 from Dec 14; $25 front row; check ticket status",
-    "url": "https://ntpa.org/event/13-the-musical-academy/",
-    "sourceUrl": "https://ntpa.org/event/13-the-musical-academy/",
-    "sourceName": "North Texas Performing Arts",
-    "description": "A musical about a young student navigating a new school. End time and ticket inventory unconfirmed.",
-    "featured": true,
-    "endTBD": true
-  },
-  {
-    "id": "dallas-dso-holidays-2026-12-17-1930",
-    "title": "Holidays with the DSO",
-    "category": "Music & Jazz",
-    "start": "2026-12-17T19:30:00-06:00",
-    "end": "2026-12-17T23:59:00-06:00",
-    "venue": "Meyerson Symphony Center",
-    "area": "Dallas",
-    "address": "2301 Flora St, Dallas, TX 75201",
-    "lat": 32.789543,
-    "lng": -96.798102,
-    "price": "From $58",
-    "url": "https://www.dallassymphony.org/productions/holidays-with-the-dso-2026/",
-    "description": "Dallas Symphony, chorus and guest performers present holiday music.",
-    "featured": false,
-    "sourceUrl": "https://www.dallassymphony.org/productions/holidays-with-the-dso-2026/",
-    "sourceName": "Dallas Symphony Orchestra",
-    "endTBD": true
-  },
-  {
-    "id": "frisco-sidecar-color-nativo-2026-12-17",
-    "title": "Color Nativo at Sidecar Jazz Lounge",
-    "category": "Music & Jazz",
-    "start": "2026-12-17T19:30:00-06:00",
-    "end": "2026-12-17T21:00:00-06:00",
-    "venue": "Frisco Discovery Center Black Box Theater",
-    "area": "Frisco",
-    "address": "8004 N Dallas Parkway, Frisco, TX 75034",
-    "price": "Check ticket price and availability",
-    "url": "https://www.friscotexas.gov/2006/Sidecar-Jazz-Lounge",
-    "sourceName": "City of Frisco",
-    "ticketUrl": "https://www.squadup.com/events/sidecar-jazz-lounge-holiday26-color-nativo",
-    "description": "Colombian rhythms meet jazz in a small black-box theater. The city lists a signature mocktail and live performance.",
-    "featured": true,
-    "lat": null,
-    "lng": null,
-    "sourceUrl": "https://www.friscotexas.gov/2006/Sidecar-Jazz-Lounge"
-  },
-  {
     "id": "grapevine-cartoons-2026-12-18",
     "title": "Classic Christmas Cartoons & Crafts",
     "category": "Art & Culture",
@@ -560,6 +181,24 @@
     "featured": false
   },
   {
+    "id": "grapevine-ipat-ornaments-2026-12-18",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "category": "Art & Culture",
+    "start": "2026-12-18T10:00:00-06:00",
+    "end": "2026-12-18T15:00:00-06:00",
+    "venue": "IPAT Museum of Porcelain Art",
+    "area": "Grapevine",
+    "address": "204 E. Franklin Street, Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10 make-and-take or $15 kiln-fired",
+    "url": "https://www.ipatinc.org/christmas",
+    "description": "Drop-in ornament decorating during museum holiday hours, while supplies last. Fired pieces require a later pickup.",
+    "featured": true,
+    "sourceUrl": "https://www.ipatinc.org/christmas",
+    "sourceName": "IPAT"
+  },
+  {
     "id": "prosper-making-life-a-little-easier-2026-12-18",
     "title": "Making Life a Little Easier: 5 Ways to Stay Organized",
     "category": "Books & Shops",
@@ -597,7 +236,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -657,7 +298,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -936,6 +579,29 @@
     }
   },
   {
+    "id": "plano-rct-white-christmas-2026-12-18-1930",
+    "title": "Irving Berlin’s White Christmas",
+    "category": "Movies & Theatre",
+    "start": "2026-12-18T19:30:00-06:00",
+    "end": "2026-12-18T23:59:00-06:00",
+    "venue": "Courtyard Theatre",
+    "area": "Plano",
+    "address": "1509 H Avenue, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "$40 adult / $20 youth ages 8–18",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "description": "Stage musical presented by Repertory Company Theatre. Youth pricing is not a confirmed minimum admission age. End time not published.",
+    "featured": true,
+    "sourceUrl": "https://www.rcttheatre.com/more-show-details.html",
+    "sourceName": "Repertory Company Theatre",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.rcttheatre.com/more-show-details.html",
+      "admissionNote": "Youth tickets ages 8–18; minimum admission age not stated."
+    }
+  },
+  {
     "id": "dallas-david-ramirez-2026-12-18",
     "title": "David Ramirez — One Night Only",
     "category": "Live Music",
@@ -952,6 +618,27 @@
     "featured": true,
     "sourceUrl": "https://www.openingbellcoffee.com/events/david-ramirez-one-night-only",
     "sourceName": "Opening Bell Coffee"
+  },
+  {
+    "id": "dallas-kwp-flamenco-2026-12-19",
+    "title": "Christmas Villancicos with Flamenco Fever",
+    "category": "Music & Jazz",
+    "start": "2026-12-19T00:00:00-06:00",
+    "end": "2026-12-19T23:59:00-06:00",
+    "venue": "Klyde Warren Park — Muse Family Performance Pavilion",
+    "area": "Dallas",
+    "address": "2012 Woodall Rodgers Freeway, Dallas, TX 75201",
+    "lat": 32.788973,
+    "lng": -96.801395,
+    "price": "See organizer",
+    "url": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
+    "sourceUrl": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
+    "description": "Flamenco performance celebrating Hispanic holiday music and dance.",
+    "featured": false,
+    "timeTBD": true,
+    "endTBD": true,
+    "timeNote": "Time varies by source; check with organizer.",
+    "sourceName": "Klyde Warren Park"
   },
   {
     "id": "mckinney-farmers-market-2026-12-19",
@@ -1131,7 +818,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -1194,25 +883,22 @@
     }
   },
   {
-    "id": "dallas-kwp-flamenco-2026-12-19",
-    "title": "Christmas Villancicos with Flamenco Fever",
-    "category": "Music & Jazz",
-    "start": "2026-12-19T00:00:00-06:00",
-    "end": "2026-12-19T23:59:00-06:00",
-    "venue": "Klyde Warren Park — Muse Family Performance Pavilion",
-    "area": "Dallas",
-    "address": "2012 Woodall Rodgers Freeway, Dallas, TX 75201",
-    "lat": 32.788973,
-    "lng": -96.801395,
-    "price": "See organizer",
-    "url": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
-    "sourceUrl": "https://www.klydewarrenpark.org/events-programming/christmas-villancicos-with-flamenco-fever",
-    "description": "Flamenco performance celebrating Hispanic holiday music and dance.",
+    "id": "grapevine-ipat-ornaments-2026-12-19",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "category": "Art & Culture",
+    "start": "2026-12-19T12:00:00-06:00",
+    "end": "2026-12-19T17:00:00-06:00",
+    "venue": "IPAT Museum of Porcelain Art",
+    "area": "Grapevine",
+    "address": "204 E. Franklin Street, Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10 make-and-take or $15 kiln-fired",
+    "url": "https://www.ipatinc.org/christmas",
+    "description": "Drop-in ornament decorating during museum holiday hours, while supplies last. Fired pieces require a later pickup.",
     "featured": false,
-    "timeTBD": true,
-    "endTBD": true,
-    "timeNote": "Time varies by source; check with organizer.",
-    "sourceName": "Klyde Warren Park"
+    "sourceUrl": "https://www.ipatinc.org/christmas",
+    "sourceName": "IPAT"
   },
   {
     "id": "mckinney-leather-ornaments-2026-12-19-1230",
@@ -1276,7 +962,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -1318,6 +1006,29 @@
     "endTBD": true
   },
   {
+    "id": "plano-rct-white-christmas-2026-12-19-1400",
+    "title": "Irving Berlin’s White Christmas",
+    "category": "Movies & Theatre",
+    "start": "2026-12-19T14:00:00-06:00",
+    "end": "2026-12-19T23:59:00-06:00",
+    "venue": "Courtyard Theatre",
+    "area": "Plano",
+    "address": "1509 H Avenue, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "$40 adult / $20 youth ages 8–18",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "description": "Stage musical presented by Repertory Company Theatre. Youth pricing is not a confirmed minimum admission age. End time not published.",
+    "featured": false,
+    "sourceUrl": "https://www.rcttheatre.com/more-show-details.html",
+    "sourceName": "Repertory Company Theatre",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.rcttheatre.com/more-show-details.html",
+      "admissionNote": "Youth tickets ages 8–18; minimum admission age not stated."
+    }
+  },
+  {
     "id": "richardson-tuzer-nutcracker-2026-12-19-1400",
     "title": "The Nutcracker — Tuzer Ballet",
     "category": "Art & Culture",
@@ -1338,6 +1049,28 @@
     "familyEvidence": {
       "ageSource": "https://www.eisemanncenter.com/plan-your-visit",
       "admissionNote": "Every patron regardless of age must have a ticket."
+    }
+  },
+  {
+    "id": "dallas-opening-bell-open-mic-2026-12-19",
+    "title": "All-Ages Acoustic Open Mic",
+    "category": "Live Music",
+    "start": "2026-12-19T16:00:00-06:00",
+    "end": "2026-12-19T18:00:00-06:00",
+    "venue": "Opening Bell Coffee",
+    "area": "Dallas",
+    "address": "1409 Botham Jean Blvd, Dallas, TX 75215",
+    "lat": null,
+    "lng": null,
+    "price": "Free",
+    "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-17",
+    "description": "Acoustic performers and keyboard players share short sets at the coffeehouse. RSVP; seating is first come, first served.",
+    "featured": true,
+    "sourceUrl": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-17",
+    "sourceName": "Opening Bell Coffee",
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-17"
     }
   },
   {
@@ -1564,6 +1297,29 @@
     }
   },
   {
+    "id": "plano-rct-white-christmas-2026-12-19-1930",
+    "title": "Irving Berlin’s White Christmas",
+    "category": "Movies & Theatre",
+    "start": "2026-12-19T19:30:00-06:00",
+    "end": "2026-12-19T23:59:00-06:00",
+    "venue": "Courtyard Theatre",
+    "area": "Plano",
+    "address": "1509 H Avenue, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "$40 adult / $20 youth ages 8–18",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "description": "Stage musical presented by Repertory Company Theatre. Youth pricing is not a confirmed minimum admission age. End time not published.",
+    "featured": false,
+    "sourceUrl": "https://www.rcttheatre.com/more-show-details.html",
+    "sourceName": "Repertory Company Theatre",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.rcttheatre.com/more-show-details.html",
+      "admissionNote": "Youth tickets ages 8–18; minimum admission age not stated."
+    }
+  },
+  {
     "id": "sherman-its-a-wonderful-life-2026-12-19-1930",
     "title": "It’s a Wonderful Life at Finley Theater",
     "category": "Movies & Theatre",
@@ -1642,8 +1398,46 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
+  },
+  {
+    "id": "dallas-opening-bell-alana-2026-12-20",
+    "title": "Alana — Folk and Pop Songwriter",
+    "category": "Live Music",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T13:30:00-06:00",
+    "venue": "Opening Bell Coffee",
+    "area": "Dallas",
+    "address": "1409 Botham Jean Blvd, Dallas, TX 75215",
+    "lat": null,
+    "lng": null,
+    "price": "Price not posted; RSVP",
+    "url": "https://www.openingbellcoffee.com/events/alana",
+    "description": "Oklahoma City singer-songwriter performs original music and covers.",
+    "featured": true,
+    "sourceUrl": "https://www.openingbellcoffee.com/events/alana",
+    "sourceName": "Opening Bell Coffee"
+  },
+  {
+    "id": "grapevine-ipat-ornaments-2026-12-20",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "category": "Art & Culture",
+    "start": "2026-12-20T12:00:00-06:00",
+    "end": "2026-12-20T17:00:00-06:00",
+    "venue": "IPAT Museum of Porcelain Art",
+    "area": "Grapevine",
+    "address": "204 E. Franklin Street, Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10 make-and-take or $15 kiln-fired",
+    "url": "https://www.ipatinc.org/christmas",
+    "description": "Drop-in ornament decorating during museum holiday hours, while supplies last. Fired pieces require a later pickup.",
+    "featured": false,
+    "sourceUrl": "https://www.ipatinc.org/christmas",
+    "sourceName": "IPAT"
   },
   {
     "id": "mckinney-grinch-market-2026-12-20",
@@ -1705,7 +1499,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -1726,6 +1522,29 @@
     "sourceUrl": "https://www.dallassymphony.org/productions/holidays-with-the-dso-2026/",
     "sourceName": "Dallas Symphony Orchestra",
     "endTBD": true
+  },
+  {
+    "id": "plano-rct-white-christmas-2026-12-20-1400",
+    "title": "Irving Berlin’s White Christmas",
+    "category": "Movies & Theatre",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T23:59:00-06:00",
+    "venue": "Courtyard Theatre",
+    "area": "Plano",
+    "address": "1509 H Avenue, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "$40 adult / $20 youth ages 8–18",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "description": "Stage musical presented by Repertory Company Theatre. Youth pricing is not a confirmed minimum admission age. End time not published.",
+    "featured": false,
+    "sourceUrl": "https://www.rcttheatre.com/more-show-details.html",
+    "sourceName": "Repertory Company Theatre",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.rcttheatre.com/more-show-details.html",
+      "admissionNote": "Youth tickets ages 8–18; minimum admission age not stated."
+    }
   },
   {
     "id": "richardson-tuzer-nutcracker-2026-12-20-1400",
@@ -1749,6 +1568,24 @@
       "ageSource": "https://www.eisemanncenter.com/plan-your-visit",
       "admissionNote": "Every patron regardless of age must have a ticket."
     }
+  },
+  {
+    "id": "dallas-opening-bell-country-jam-2026-12-20",
+    "title": "Mike Tuck’s All Star Country Jam",
+    "category": "Live Music",
+    "start": "2026-12-20T16:00:00-06:00",
+    "end": "2026-12-20T18:00:00-06:00",
+    "venue": "Opening Bell Coffee",
+    "area": "Dallas",
+    "address": "1409 Botham Jean Blvd, Dallas, TX 75215",
+    "lat": null,
+    "lng": null,
+    "price": "$19.98 including listed tax and fee",
+    "url": "https://www.openingbellcoffee.com/events/mike-tucks-all-star-country-jam-2",
+    "description": "Country musicians perform an interactive jam at the coffeehouse.",
+    "featured": false,
+    "sourceUrl": "https://www.openingbellcoffee.com/events/mike-tucks-all-star-country-jam-2",
+    "sourceName": "Opening Bell Coffee"
   },
   {
     "id": "plano-pso-home-holidays-2026-12-20-1600",
@@ -2054,6 +1891,24 @@
     }
   },
   {
+    "id": "grapevine-palace-wonderful-life-2026-12-21",
+    "title": "It’s a Wonderful Life (1946)",
+    "category": "Movies & Theatre",
+    "start": "2026-12-21T15:00:00-06:00",
+    "end": "2026-12-21T17:10:00-06:00",
+    "venue": "Palace Theatre",
+    "area": "Grapevine",
+    "address": "300 S. Main St. Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
+    "description": "Classic holiday screening at the historic Palace Theatre. Listed film runtime determines the end.",
+    "featured": false,
+    "sourceUrl": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
+    "sourceName": "Palace Arts Center"
+  },
+  {
     "id": "plano-pso-sleigh-2026-12-21-1530",
     "title": "Let's Go by Sleigh, Train, and Star",
     "category": "Music & Jazz",
@@ -2240,6 +2095,24 @@
     "featured": false
   },
   {
+    "id": "grapevine-ipat-ornaments-2026-12-22",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "category": "Art & Culture",
+    "start": "2026-12-22T10:00:00-06:00",
+    "end": "2026-12-22T15:00:00-06:00",
+    "venue": "IPAT Museum of Porcelain Art",
+    "area": "Grapevine",
+    "address": "204 E. Franklin Street, Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10 make-and-take or $15 kiln-fired",
+    "url": "https://www.ipatinc.org/christmas",
+    "description": "Drop-in ornament decorating during museum holiday hours, while supplies last. Fired pieces require a later pickup.",
+    "featured": false,
+    "sourceUrl": "https://www.ipatinc.org/christmas",
+    "sourceName": "IPAT"
+  },
+  {
     "id": "grapevine-handmade-christmas-2026-12-22-1030",
     "title": "A Handmade Christmas at Nash Farm",
     "category": "Art & Culture",
@@ -2259,7 +2132,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -2301,7 +2176,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -2404,6 +2281,24 @@
     }
   },
   {
+    "id": "grapevine-palace-wonderful-life-2026-12-22",
+    "title": "It’s a Wonderful Life (1946)",
+    "category": "Movies & Theatre",
+    "start": "2026-12-22T19:00:00-06:00",
+    "end": "2026-12-22T21:10:00-06:00",
+    "venue": "Palace Theatre",
+    "area": "Grapevine",
+    "address": "300 S. Main St. Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42087/",
+    "description": "Classic holiday screening at the historic Palace Theatre. Listed film runtime determines the end.",
+    "featured": false,
+    "sourceUrl": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42087/",
+    "sourceName": "Palace Arts Center"
+  },
+  {
     "id": "richardson-ccbt-nutcracker-2026-12-22-1930",
     "title": "The Nutcracker — Collin County Ballet Theatre",
     "category": "Art & Culture",
@@ -2489,6 +2384,24 @@
     "featured": false
   },
   {
+    "id": "grapevine-ipat-ornaments-2026-12-23",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "category": "Art & Culture",
+    "start": "2026-12-23T10:00:00-06:00",
+    "end": "2026-12-23T15:00:00-06:00",
+    "venue": "IPAT Museum of Porcelain Art",
+    "area": "Grapevine",
+    "address": "204 E. Franklin Street, Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10 make-and-take or $15 kiln-fired",
+    "url": "https://www.ipatinc.org/christmas",
+    "description": "Drop-in ornament decorating during museum holiday hours, while supplies last. Fired pieces require a later pickup.",
+    "featured": false,
+    "sourceUrl": "https://www.ipatinc.org/christmas",
+    "sourceName": "IPAT"
+  },
+  {
     "id": "grapevine-handmade-christmas-2026-12-23-1030",
     "title": "A Handmade Christmas at Nash Farm",
     "category": "Art & Culture",
@@ -2508,7 +2421,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -2595,7 +2510,9 @@
     "endTBD": true,
     "familyEvidence": {
       "sourceUrl": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
-      "admissionNote": "Tickets required for ages 3 and older; limited walk-ups."
+      "admissionNote": "Admission ticket required for ages three and older.",
+      "allAges": true,
+      "ageSource": "https://tickets.grapevineticketline.com/tickets/a-handmade-christmas-2026"
     }
   },
   {
@@ -2620,6 +2537,24 @@
       "ageSource": "https://www.eisemanncenter.com/plan-your-visit",
       "admissionNote": "Every patron regardless of age must have a ticket."
     }
+  },
+  {
+    "id": "grapevine-palace-elf-2026-12-23",
+    "title": "Elf (2003)",
+    "category": "Movies & Theatre",
+    "start": "2026-12-23T15:00:00-06:00",
+    "end": "2026-12-23T16:37:00-06:00",
+    "venue": "Palace Theatre",
+    "area": "Grapevine",
+    "address": "300 S. Main St. Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10",
+    "url": "https://www.grapevinetexasusa.com/event/elf-%282003%29/42083/",
+    "description": "Classic holiday screening at the historic Palace Theatre. Listed film runtime determines the end.",
+    "featured": false,
+    "sourceUrl": "https://www.grapevinetexasusa.com/event/elf-%282003%29/42083/",
+    "sourceName": "Palace Arts Center"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-23",
@@ -2748,6 +2683,24 @@
     }
   },
   {
+    "id": "grapevine-palace-white-christmas-2026-12-23",
+    "title": "White Christmas (1954)",
+    "category": "Movies & Theatre",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": "2026-12-23T21:00:00-06:00",
+    "venue": "Palace Theatre",
+    "area": "Grapevine",
+    "address": "300 S. Main St. Grapevine, TX 76051",
+    "lat": null,
+    "lng": null,
+    "price": "$10",
+    "url": "https://www.grapevinetexasusa.com/event/white-christmas-%281954%29/42090/",
+    "description": "Classic holiday screening at the historic Palace Theatre. Listed film runtime determines the end.",
+    "featured": false,
+    "sourceUrl": "https://www.grapevinetexasusa.com/event/white-christmas-%281954%29/42090/",
+    "sourceName": "Palace Arts Center"
+  },
+  {
     "id": "richardson-ccbt-nutcracker-2026-12-23-1930",
     "title": "The Nutcracker — Collin County Ballet Theatre",
     "category": "Art & Culture",
@@ -2769,5 +2722,121 @@
       "ageSource": "https://www.eisemanncenter.com/plan-your-visit",
       "admissionNote": "Every patron regardless of age must have a ticket."
     }
+  },
+  {
+    "id": "dallas-arboretum-day-2026-12-24",
+    "title": "Holiday at the Arboretum — Daytime",
+    "category": "Markets & Festivals",
+    "start": "2026-12-24T09:00:00-06:00",
+    "end": "2026-12-24T17:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": 32.821691,
+    "lng": -96.71624,
+    "price": "Adult $21.95–$25.95; ages 3–12 $17.95–$21.95; under 3 free",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceName": "Dallas Arboretum",
+    "description": "Explore the seasonal displays, Christmas Village and gardens.",
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+      "admissionNote": "Under 3 free; ages 3–12 child pricing."
+    }
+  },
+  {
+    "id": "dallas-degolyer-house-2026-12-24",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "category": "Art & Culture",
+    "start": "2026-12-24T10:00:00-06:00",
+    "end": "2026-12-24T14:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": 32.821691,
+    "lng": -96.71624,
+    "price": "Garden daytime admission; see organizer",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "sourceUrl": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "sourceName": "Dallas Arboretum",
+    "description": "Historic mansion rooms decorated with themes inspired by artists.",
+    "featured": false
+  },
+  {
+    "id": "dallas-arboretum-santa-2026-12-24",
+    "title": "Christmas Eve Visits with Santa",
+    "category": "Family & Kids",
+    "start": "2026-12-24T12:00:00-06:00",
+    "end": "2026-12-24T15:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": 32.821691,
+    "lng": -96.71624,
+    "price": "Garden admission; check organizer for extras",
+    "url": "https://www.dallasarboretum.org/events-activities/calendar/",
+    "description": "Visit Santa in Christmas Village during the special daytime session.",
+    "featured": true,
+    "sourceUrl": "https://www.dallasarboretum.org/events-activities/calendar/",
+    "sourceName": "Dallas Arboretum"
+  },
+  {
+    "id": "addison-vitruvian-lights-2026-12-24",
+    "title": "Vitruvian Lights — Evening Walk",
+    "category": "Outdoors",
+    "start": "2026-12-24T17:00:00-06:00",
+    "end": "2026-12-24T23:00:00-06:00",
+    "venue": "Vitruvian Park",
+    "area": "Addison",
+    "address": "3966 Vitruvian Way, Addison, TX 75001",
+    "lat": 32.937502,
+    "lng": -96.849273,
+    "price": "Free admission; check parking",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "description": "Walk illuminated waterside paths; check posted park information.",
+    "featured": false,
+    "sourceUrl": "https://visitaddison.com/events/vitruvian-park/",
+    "sourceName": "Visit Addison"
+  },
+  {
+    "id": "dallas-arboretum-night-2026-12-24",
+    "title": "Holiday at the Arboretum — Evening",
+    "category": "Markets & Festivals",
+    "start": "2026-12-24T17:00:00-06:00",
+    "end": "2026-12-24T22:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": 32.821691,
+    "lng": -96.71624,
+    "price": "Advance online $35–$40 ages 3+; under 3 free",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "sourceName": "Dallas Arboretum",
+    "description": "See the illuminated gazebos in their final season; separate evening admission.",
+    "featured": false,
+    "familyEvidence": {
+      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+      "admissionNote": "Children under 3 free; ages 3+ general admission."
+    }
+  },
+  {
+    "id": "frisco-square-lights-2026-12-24",
+    "title": "Christmas in the Square — Lights & Music",
+    "category": "Markets & Festivals",
+    "start": "2026-12-24T18:00:00-06:00",
+    "end": "2026-12-24T22:00:00-06:00",
+    "venue": "Frisco Square",
+    "area": "Frisco",
+    "address": "Frisco Square, Main Street and Coleman Boulevard, Frisco, TX",
+    "lat": null,
+    "lng": null,
+    "price": "Free",
+    "url": "https://www.friscosquare.com/",
+    "description": "Walk through the nightly synchronized holiday light and music display; separately ticketed activities may cost extra.",
+    "featured": false,
+    "sourceUrl": "https://www.friscosquare.com/",
+    "sourceName": "Frisco Square"
   }
 ]
