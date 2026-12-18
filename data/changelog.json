@@ -1,5 +1,415 @@
 [
   {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:addison-vitruvian-lights-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Added to the upcoming events feed",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-arboretum-day-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-arboretum-night-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-arboretum-santa-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Christmas Eve Visits with Santa",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/calendar/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-degolyer-house-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-opening-bell-alana-2026-12-20",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Alana — Folk and Pop Songwriter",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/alana",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-opening-bell-country-jam-2026-12-20",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Mike Tuck’s All Star Country Jam",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/mike-tucks-all-star-country-jam-2",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-opening-bell-open-mic-2026-12-19",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "All-Ages Acoustic Open Mic",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-17",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:frisco-square-lights-2026-12-24",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Christmas in the Square — Lights & Music",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.friscosquare.com/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-ipat-ornaments-2026-12-18",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.ipatinc.org/christmas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-ipat-ornaments-2026-12-19",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.ipatinc.org/christmas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-ipat-ornaments-2026-12-20",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.ipatinc.org/christmas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-ipat-ornaments-2026-12-22",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.ipatinc.org/christmas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-ipat-ornaments-2026-12-23",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Make a Christmas Ornament at the Porcelain Museum",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.ipatinc.org/christmas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-palace-elf-2026-12-23",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Elf (2003)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/elf-%282003%29/42083/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-palace-white-christmas-2026-12-23",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "White Christmas (1954)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/white-christmas-%281954%29/42090/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-palace-wonderful-life-2026-12-21",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "It’s a Wonderful Life (1946)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-palace-wonderful-life-2026-12-22",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "It’s a Wonderful Life (1946)",
+    "description": "Added to the upcoming events feed",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42087/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-rct-white-christmas-2026-12-18-1930",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Irving Berlin’s White Christmas",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-rct-white-christmas-2026-12-19-1400",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Irving Berlin’s White Christmas",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-rct-white-christmas-2026-12-19-1930",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Irving Berlin’s White Christmas",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "added:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-rct-white-christmas-2026-12-20-1400",
+    "type": "added",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Irving Berlin’s White Christmas",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.rcttheatre.com/more-show-details.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:addison-vitruvian-lights-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:celina-downtown-carriage-rides-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Downtown Celina Holiday Carriage Rides",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Celina",
+    "url": "https://www.lifeincelinatx.com/countdown-to-christmas-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-arboretum-day-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-arboretum-night-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-degolyer-house-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-dso-holidays-2026-12-17-1930",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holidays with the DSO",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallassymphony.org/productions/holidays-with-the-dso-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-northpark-fwsymphony-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Fort Worth Symphony Holiday Concert at NorthPark",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://fwsymphony.org/community-concerts/holiday-concert-at-northpark",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-opening-bell-aka-bobby-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "aka Bobby with special guests",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.openingbellcoffee.com/events/aka-bobby-with-very-special-guests",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:dallas-pulitzer-exhibit-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Pulitzer on the Road — Traveling Exhibition",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallaslibrary.org/pulitzer",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:frisco-sidecar-color-nativo-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Color Nativo at Sidecar Jazz Lounge",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Frisco",
+    "url": "https://www.friscotexas.gov/2006/Sidecar-Jazz-Lounge",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:frisco-square-lights-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Christmas in the Square — Lights & Music",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Frisco",
+    "url": "https://www.friscosquare.com/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-handmade-christmas-2026-12-17-1030",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:grapevine-handmade-christmas-2026-12-17-1330",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "A Handmade Christmas at Nash Farm",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/a-handmade-christmas-at-nash-farm/42209/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:mckinney-heard-dinosaurs-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-farmstead-lights-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Lights on the Farmstead",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-gingerbread-lane-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Gingerbread Lane Workshops",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/gingerbread-lane-at-legacy-hall/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-ntpa-13-musical-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "13 the Musical",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://ntpa.org/event/13-the-musical-academy/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:plano-watercolor-cards-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Holiday Watercolor Workshop — Three Greeting Cards",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4437519/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
+    "id": "removed:ba29288f9f19d5ea5d172d59ac4860370e8d4886:prosper-winter-wildlife-workshop-2026-12-17",
+    "type": "removed",
+    "date": "2026-12-18T15:23:17+00:00",
+    "title": "Winter Wildlife Workshop: Pinecone Bird Feeders",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Prosper",
+    "url": "https://www.prospertx.gov/779/Water-Conservation-Events",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ba29288f9f19d5ea5d172d59ac4860370e8d4886"
+  },
+  {
     "id": "tech:ea961af9e8614ff012361586b9a45c526a4a69f2",
     "type": "technology",
     "date": "2026-12-17T16:36:29+00:00",
