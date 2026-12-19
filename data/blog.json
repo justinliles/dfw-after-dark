@@ -1095,5 +1095,86 @@
         "url": "https://www.openingbellcoffee.com/events/alana"
       }
     ]
+  },
+  {
+    "slug": "2026-12-19-christmas-week-family-light-adventures",
+    "date": "2026-12-19",
+    "series": "Small Humans. Big Adventures.",
+    "title": "Christmas Week With Kids: Choose Your Own Light Adventure",
+    "description": "Compare a free town-square stroll, an in-car light show and Christmas Day garden admission, with practical holiday closure information.",
+    "topics": [
+      "Frisco",
+      "Addison",
+      "Dallas",
+      "Grand Prairie",
+      "Christmas lights",
+      "Christmas Day",
+      "family activities",
+      "holiday lights",
+      "The Light Park",
+      "Prairie Lights",
+      "Dallas Zoo Lights",
+      "Dallas Arboretum"
+    ],
+    "sections": [
+      {
+        "heading": "Start close to home",
+        "paragraphs": [
+          "Frisco's official city calendar confirms the free synchronized light display at Frisco Square runs nightly from 6 to 10 p.m. through January 2. Addison's Vitruvian Lights runs from 5 to 11 p.m. through January 1. Both work as flexible outings; check weather and parking before setting out. Our Three Winter Light Walks That Make the Evening the Main Event guide offers additional walking ideas."
+        ]
+      },
+      {
+        "heading": "Choose a drive-through adventure",
+        "paragraphs": [
+          "The Light Park at Riders Field, 7300 Rough Riders Trail in Frisco, advertises extended 5:30 to 11 p.m. hours December 18–26. One ticket covers a vehicle; check its ticket page for price. The organizer permits dogs to remain inside the vehicle with their family. Prairie Lights in Grand Prairie's Lynn Creek Park is open nightly 6 to 10 p.m. through December 31, including Christmas. The city lists a $50 admission cost; check the official ticket options."
+        ]
+      },
+      {
+        "heading": "Make Christmas Day a garden evening",
+        "paragraphs": [
+          "Dallas Arboretum's regular daytime garden closes on December 25, but the separately ticketed Holiday at Night opens 5 to 10 p.m. on Christmas Eve and Christmas Day. Its official holiday page advertises a $12 online-only Holiday Cheer Night offer for those dates; children under three enter free. The Christmas Village market chalets also list evening hours on Christmas Day. Check the date-specific ticket page for the actual offer and inventory."
+        ]
+      },
+      {
+        "heading": "Know what closes",
+        "paragraphs": [
+          "Dallas Zoo Lights offers evening admission from $19 and public parking at $15, with the attraction closed December 24 and 25. Its event page lists holiday programming and shuttle dates through December 23. Plan that visit earlier in the week. See the event directory for the dated radar, and use Mood Finder or Saved Plans to organize alternatives. For nonseasonal options, our A Saturday Without a Screen and Beyond the Arcade guides suggest other ways to spend time together. Confirm individual holiday hours. AI-assisted editorial research; no firsthand visit is claimed."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "City of Frisco special events",
+        "url": "https://www.friscotexas.gov/221/Special-Events"
+      },
+      {
+        "name": "Visit Addison Vitruvian Lights",
+        "url": "https://visitaddison.com/events/vitruvian-park/"
+      },
+      {
+        "name": "The Light Park Frisco",
+        "url": "https://www.thelightpark.com/locations/frisco-texas"
+      },
+      {
+        "name": "Grand Prairie Prairie Lights",
+        "url": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026"
+      },
+      {
+        "name": "Dallas Arboretum Holiday at Night",
+        "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
+      },
+      {
+        "name": "Arboretum hours and admission",
+        "url": "https://www.dallasarboretum.org/visitor-information/hours-and-admission/"
+      },
+      {
+        "name": "Christmas Village Market Chalets",
+        "url": "https://www.dallasarboretum.org/event/christmas-village-market-chalets/"
+      },
+      {
+        "name": "Dallas Zoo Lights",
+        "url": "https://www.dallaszoo.com/event/lights/"
+      }
+    ]
   }
 ]
