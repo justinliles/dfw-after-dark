@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:ec41f7cc177b5658ce65371e8026fc4338452c3e",
+    "type": "technology",
+    "date": "2026-12-19T23:35:38+00:00",
+    "title": "Add orange event paging, mobile back-to-top and county and city browsing",
+    "description": "Website files updated: app.js, how-it-works.html, index.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ec41f7cc177b5658ce65371e8026fc4338452c3e"
+  },
+  {
     "id": "tech:0d569afdb94522533f1c5839db99dfe7128b4822",
     "type": "technology",
     "date": "2026-12-17T16:30:49Z",
