@@ -1,6 +1,7 @@
 /* Out & About DFW: short home + independent search experience. No APIs, no keys. */
 (() => {
 'use strict';
+const loc=window.DFWLocations;
 const q=s=>document.querySelector(s);
 const escape=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=(date,opts)=>new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',...opts}).format(new Date(date));
@@ -12,14 +13,14 @@ const https=u=>typeof u==='string'&&u.startsWith('https://');
 const today=key(new Date());
 const startOfDay=day=>new Date(day+'T00:00:00-06:00');
 function valid(e){
-  const s=new Date(e.start),end=new Date(e.end||e.start);
+  const s=new Date(e.start),end=e.end?new Date(e.end):new Date(+s+10800000);
   if(Number.isNaN(+s)||Number.isNaN(+end)||end<new Date()||!https(e.url))return false;
-  const first=key(s),last=key(end);
+  const first=key(s),last=key(e.end?end:s);
   const seven=new Date(today+'T12:00:00-06:00');seven.setUTCDate(seven.getUTCDate()+6);
   return last>=today&&first<=key(seven);
 }
 let events=[];
-function textFor(e){return [e.title,e.venue,e.area,e.category,e.description,e.price].join(' ').toLowerCase()}
+function textFor(e){return [e.title,e.venue,e.area,e._county,e.category,e.description,e.price].join(' ').toLowerCase()}
 function details(e){
  return '<a href="/event/'+encodeURIComponent(e.id)+'">Event details ↗</a>';
 }
@@ -30,6 +31,7 @@ function pick(pool){if(!pool.length)return null;const candidates=pool.filter(e=>
 function home(){
  const list=q('#home-cards'),status=q('#home-status'),lucky=q('#lucky'),box=q('#lucky-result');
  if(!list)return;
+ loc.showCities(q('#city-event-links'),events);
  const featured=events.filter(e=>e.featured),chosen=[...featured];
  for(const e of events)if(chosen.length<3&&!chosen.some(x=>x.id===e.id))chosen.push(e);
  const sample=chosen.slice(0,3);
@@ -41,8 +43,11 @@ function home(){
 }
 function search(){
  const input=q('#query');if(!input)return;
- const date=q('#search-date'),category=q('#search-category'),results=q('#search-list'),pagination=q('#search-pagination'),count=q('#result-count');
+ const date=q('#search-date'),category=q('#search-category'),county=q('#search-county'),results=q('#search-list'),pagination=q('#search-pagination'),count=q('#result-count');
  const params=new URLSearchParams(location.search);input.value=params.get('q')||'';
+ loc.fillCounties(county,events);
+ county.value=loc.slug(loc.countyName(params.get('county')))||'all';
+ const sync=()=>{const url=new URL(location.href);for(const [k,v] of [['q',input.value.trim()],['county',county.value==='all'?'':county.value]]){if(v)url.searchParams.set(k,v);else url.searchParams.delete(k)}history.replaceState(null,'',url)};
  const days=[];
  const todayLocal=new Date(today+'T12:00:00-06:00');
  for(let i=0;i<7;i++){const d=new Date(todayLocal);d.setUTCDate(d.getUTCDate()+i);days.push([key(d),fmt(d,{weekday:'short',month:'short',day:'numeric'})])}
@@ -51,7 +56,7 @@ function search(){
  let page=1;const SIZE=12;
  const matches=()=>{const terms=input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);return events.filter(e=>
    (date.value==='all'||(dateKey(e.start)<=date.value&&dateKey(e.end||e.start)>=date.value))&&
-   (category.value==='all'||e.category===category.value)&&terms.every(t=>textFor(e).includes(t))
+   (category.value==='all'||e.category===category.value)&&(county.value==='all'||loc.slug(e._county)===county.value)&&terms.every(t=>textFor(e).includes(t))
  )};
  function draw(){
    const arr=matches(),pages=Math.max(1,Math.ceil(arr.length/SIZE));page=Math.min(page,pages);
@@ -62,12 +67,12 @@ function search(){
    pagination.innerHTML=arr.length>SIZE?'<button type="button" data-step="-1" '+(page===1?'disabled':'')+'>← Previous</button><span>Page '+page+' of '+pages+'</span><button type="button" data-step="1" '+(page===pages?'disabled':'')+'>Next →</button>':'';
  }
  pagination.addEventListener('click',ev=>{const el=ev.target.closest('[data-step]');if(!el)return;page+=Number(el.dataset.step);draw();q('#search-results').scrollIntoView()});
- q('#search-form').addEventListener('submit',ev=>{ev.preventDefault();page=1;history.replaceState(null,'',location.pathname+(input.value.trim()?'?q='+encodeURIComponent(input.value.trim()):''));draw();q('#search-results').scrollIntoView({behavior:'smooth'})});
+ q('#search-form').addEventListener('submit',ev=>{ev.preventDefault();page=1;sync();draw();q('#search-results').scrollIntoView({behavior:'smooth'})});
  input.addEventListener('input',()=>{page=1;draw()});
- for(const el of [date,category])el.addEventListener('change',()=>{page=1;draw()});
- q('#search-reset').addEventListener('click',()=>{input.value='';date.value='all';category.value='all';page=1;history.replaceState(null,'',location.pathname);draw()});
- q('#search-lucky').addEventListener('click',()=>{const e=pick(matches().length?matches():events);if(!e){results.innerHTML='<p class="search-empty">No events found yet.</p>';return;}input.value=e.title;date.value='all';category.value='all';page=1;draw();q('#search-results').scrollIntoView({behavior:'smooth'})});
+ for(const el of [date,category,county])el.addEventListener('change',()=>{page=1;sync();draw()});
+ q('#search-reset').addEventListener('click',()=>{input.value='';date.value='all';category.value='all';county.value='all';page=1;sync();draw()});
+ q('#search-lucky').addEventListener('click',()=>{const e=pick(matches().length?matches():county.value==='all'?events:[]);if(!e){results.innerHTML='<p class="search-empty">No events found yet.</p>';return;}input.value=e.title;date.value='all';category.value='all';page=1;draw();q('#search-results').scrollIntoView({behavior:'smooth'})});
  draw();
 }
-fetch('data/events.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Event data unavailable');return r.json()}).then(data=>{events=data.filter(valid).sort((a,b)=>new Date(a.start)-new Date(b.start));home();search()}).catch(()=>{const s=q('#home-status');if(s)s.textContent='The radar is temporarily unavailable.';const h=q('#search-list');if(h)h.innerHTML='<p class="search-empty">Could not load event data. Try refreshing.</p>';});
+fetch('data/events.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Event data unavailable');return r.json()}).then(async data=>{const geography=await loc.loadLocations();events=data.map(geography.enrich).filter(valid).sort((a,b)=>new Date(a.start)-new Date(b.start));home();search()}).catch(()=>{const s=q('#home-status');if(s)s.textContent='The radar is temporarily unavailable.';const h=q('#search-list');if(h)h.innerHTML='<p class="search-empty">Could not load event data. Try refreshing.</p>';});
 })();

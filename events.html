@@ -15,7 +15,7 @@
   <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261217-share">
+  <link rel="stylesheet" href="styles.css?v=20261219-places">
 </head>
 <body class="events-page" data-view="list">
 
@@ -65,7 +65,7 @@
     <div class="wrap">
       <div class="heading">
         <h2 id="radar-title" tabindex="-1">The next seven days</h2><a class="events-mood-link" href="/mood.html">✦ Not sure? Find your vibe →</a>
-        <p class="range" id="period"></p>
+        <p class="range" id="period"></p><a class="city-count-jump" href="#city-events-title">Browse event counts by city ↓</a>
       </div>
 
       <div class="filters" id="event-filters">
@@ -82,10 +82,10 @@
             <input id="search" type="search" placeholder="Search events, venues, neighborhoods" autocomplete="off">
           </label>
           <label class="field">
-            <span class="sr">Area</span>
-            <select id="area"><option value="all">All of DFW</option></select>
+            <span class="sr">City</span>
+            <select id="area"><option value="all">All cities</option></select>
           </label>
-          <button id="savedToggle" class="toggle" type="button" aria-pressed="false">
+          <label class="field"><span class="sr">County</span><select id="county"><option value="all">All counties</option></select></label><button id="savedToggle" class="toggle" type="button" aria-pressed="false">
             <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
             Saved <span id="savedCount" class="badge" hidden></span>
           </button>
@@ -119,6 +119,11 @@
     </div>
   </section>
 
+<section class="wrap city-events" aria-labelledby="city-events-title">
+  <div class="home-heading"><div><p class="change-eyebrow">FIND YOUR NEIGHBORHOOD</p><h2 id="city-events-title">Events by city</h2></div></div>
+  <p class="home-muted">Upcoming events in the next seven days, including ongoing events. Pick a city to see every listing there.</p>
+  <ul class="city-event-links" id="city-event-links"></ul><p id="city-events-empty" hidden>No upcoming city listings right now.</p>
+</section>
   <section class="wrap" id="event-directory" aria-labelledby="event-directory-title">
     <h2 id="event-directory-title">This week’s event pages</h2>
     <details>
@@ -138,6 +143,7 @@
     </div>
   </section>
 </main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Top</span></button>
 
 <footer class="foot">
   <div class="wrap credit-footer">
@@ -151,6 +157,6 @@
 
 <noscript><p class="noscript">Filters and the map need JavaScript. You can still <a href="#event-directory">browse all event links</a> above.</p></noscript>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20261217-share" defer></script>
+<script src="/locations.js?v=20261219-places" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20261219-places" defer></script>
 </body>
 </html>

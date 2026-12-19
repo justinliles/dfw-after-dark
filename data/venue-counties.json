@@ -1,0 +1,100 @@
+{
+  "addresses": {
+    "100 pw 4153, valley view, tx 76272": {
+      "county": "Cooke",
+      "match": "100 PW 4153, VALLEY VIEW, TX, 76272"
+    },
+    "1021 e 15th st, plano, tx 75074": {
+      "county": "Collin",
+      "match": "1021 E 15TH ST, PLANO, TX, 75074"
+    },
+    "1509 h avenue, plano, tx 75074": {
+      "county": "Collin",
+      "match": "1509 H AVE, PLANO, TX, 75074"
+    },
+    "1515 young street, dallas, tx 75201": {
+      "county": "Dallas",
+      "match": "1515 YOUNG ST, DALLAS, TX, 75201"
+    },
+    "1570 west fm 1382, cedar hill, tx 75104": {
+      "county": "Dallas",
+      "match": "1570 W FM 1382, CEDAR HILL, TX, 75104"
+    },
+    "1713 preston rd, #b, plano, tx 75093": {
+      "county": "Collin",
+      "match": "1713 PRESTON RD, PLANO, TX, 75093"
+    },
+    "1800 alma drive, plano, tx 75075": {
+      "county": "Collin",
+      "match": "1800 ALMA DR, PLANO, TX, 75075"
+    },
+    "1925 elm st, dallas, tx 75201": {
+      "county": "Dallas",
+      "match": "1925 ELM ST, DALLAS, TX, 75201"
+    },
+    "204 e. franklin street, grapevine, tx 76051": {
+      "county": "Tarrant",
+      "match": "204 E FRANKLIN ST, GRAPEVINE, TX, 76051"
+    },
+    "211 n kentucky st, mckinney, tx 75069": {
+      "county": "Collin",
+      "match": "211 N KENTUCKY ST, MCKINNEY, TX, 75069"
+    },
+    "2201 n field st, dallas, tx 75201": {
+      "county": "Dallas",
+      "match": "2201 N FIELD ST, DALLAS, TX, 75201"
+    },
+    "2351 performance dr, richardson, tx 75082": {
+      "county": "Dallas",
+      "match": "2351 PERFORMANCE DR, RICHARDSON, TX, 75082"
+    },
+    "2550 wilmeth rd, mckinney, tx 75071": {
+      "county": "Collin",
+      "match": "2550 WILMETH RD, MCKINNEY, TX, 75071"
+    },
+    "3411 barker avenue, melissa, tx 75454": {
+      "county": "Collin",
+      "match": "3411 BARKER AVE, MELISSA, TX, 75454"
+    },
+    "3875 ponte avenue, addison, tx 75001": {
+      "county": "Dallas",
+      "match": "3875 PONTE AVE, ADDISON, TX, 75001"
+    },
+    "402 e louisiana st, mckinney, tx 75069": {
+      "county": "Collin",
+      "match": "402 E LOUISIANA ST, MCKINNEY, TX, 75069"
+    },
+    "404 n church street, mckinney, tx 75069": {
+      "county": "Collin",
+      "match": "404 N CHURCH ST, MCKINNEY, TX, 75069"
+    },
+    "500 n elm street, sherman, tx 75090": {
+      "county": "Grayson",
+      "match": "500 N ELM ST, SHERMAN, TX, 75090"
+    },
+    "610 elm street suite 1000, mckinney, tx": {
+      "county": "Collin",
+      "match": "610 ELM ST, MCKINNEY, TX, 75069"
+    },
+    "650 s. r. l. thornton freeway, dallas, tx 75203": {
+      "county": "Dallas",
+      "match": "650 S R L THORNTON FWY, DALLAS, TX, 75203"
+    },
+    "7300 rough riders trail, frisco, tx 75034": {
+      "county": "Collin",
+      "match": "7300 ROUGHRIDERS TRL, FRISCO, TX, 75034"
+    },
+    "975 s central expressway, mckinney, tx 75070": {
+      "county": "Collin",
+      "match": "975 CENTRAL EXPY, MCKINNEY, TX, 75070"
+    },
+    "frisco square, main street and coleman boulevard, frisco, tx": {
+      "county": "Collin",
+      "match": "MAIN ST & COLEMAN BLVD, FRISCO, TX, 75034"
+    }
+  },
+  "benchmark": "Public_AR_Current",
+  "checked": "2026-12-19",
+  "source": "https://geocoding.geo.census.gov/geocoder/",
+  "vintage": "Current_Current"
+}
