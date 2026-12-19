@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#102B36"><title>Search DFW Events | Out & About DFW</title><meta name="description" content="Search music, art, markets, games, bookstores and more across Dallas–Fort Worth. Find events by title, date, category and location.">
 <link rel="canonical" href="https://dfwdaily.midnightmeta.dev/search.html"><meta property="og:title" content="Search | Out & About DFW"><meta property="og:url" content="https://dfwdaily.midnightmeta.dev/search.html">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261217-share"></head>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261219-places"></head>
 <body class="search-page">
 <a class="skip" href="#search-results">Skip to results</a>
 <header class="top"><a class="brand" href="/" aria-label="Out & About DFW home"><span class="brandmark">✳</span><span class="neon">Out &amp; About DFW</span></a>
@@ -12,11 +12,12 @@
 <p>Search this week's curated events. Get straight to the titles, dates and places—no giant event cards.</p>
 <form id="search-form" class="hero-search" role="search"><label for="query" class="sr">Search events and venues</label><input id="query" type="search" placeholder="Try jazz, Grapevine, books, markets..." autocomplete="off" autofocus><button type="submit">Search →</button></form>
 <div class="search-actions"><a class="home-button" href="/mood.html">✦ Choose my vibe →</a><button id="search-lucky" type="button" class="home-button lucky">✦ I'm Feeling Lucky</button><a class="home-button" href="/events.html">Browse the seven days →</a></div>
-<div class="search-filters"><label>Date <select id="search-date"><option value="all">Any day this week</option></select></label><label>Category <select id="search-category"><option value="all">All categories</option></select></label><button id="search-reset" type="button">Clear filters</button></div>
+<div class="search-filters"><label>Date <select id="search-date"><option value="all">Any day this week</option></select></label><label>Category <select id="search-category"><option value="all">All categories</option></select></label><label>County <select id="search-county"><option value="all">All counties</option></select></label><button id="search-reset" type="button">Clear filters</button></div>
 </section>
 <section class="wrap search-results-section" id="search-results" aria-live="polite">
 <div class="home-heading"><div><p class="change-eyebrow">RESULTS</p><h2 id="result-heading">Good things, found.</h2></div><p id="result-count" class="home-muted">Loading events…</p></div>
 <div id="search-list" class="search-list"></div><nav id="search-pagination" class="pagination" aria-label="Search result pages"></nav></section>
 </main>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Top</span></button>
 <footer class="foot"><div class="wrap credit-footer"><div><a class="neon small" href="/">Out &amp; About DFW</a><p>Less scrolling. More living.</p></div><div class="credit-links"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav><a href="/events.html">Events</a> · <a href="/search.html">Search</a> · <a href="/how-it-works.html">How It Works</a> · <a href="/changelog.html">Changelog</a><p>Made by <a href="https://midnightmeta.dev/" target="_blank" rel="noopener noreferrer">Midnight Meta</a> with Vibe Coding Engineers <a href="https://justinliles.com/" target="_blank" rel="noopener noreferrer">Justin Liles</a> and <a href="https://nayrasalamanca.com/" target="_blank" rel="noopener noreferrer">Nayra Salamanca</a>.</p></div></div></footer>
-<script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="discover.js?v=20261217-share" defer></script></body></html>
+<script src="/locations.js?v=20261219-places" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="discover.js?v=20261219-places" defer></script></body></html>

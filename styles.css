@@ -762,3 +762,21 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .dfw-share-dialog input{width:100%;min-height:44px;margin:.35rem 0 1rem;font:inherit;padding:.4rem;border:1px solid #6b9aa2;border-radius:.4rem}
 .dfw-share-dialog button{min-height:44px;border:1px solid #6b9aa2;border-radius:.55rem;background:#e6f0ed;color:#143942;padding:.4rem .8rem;font:inherit;cursor:pointer}
 @media(max-width:600px){.event-detail-page .dfw-event-actions .dfw-share{width:100%}}
+
+/* High visibility pagination and browse-by-location controls */
+.pagination button,.back-to-top{background:#ff790e;color:#172630;border:2px solid #ff790e;font-weight:850}
+.pagination button{min-height:44px}
+.pagination button:hover:not(:disabled),.back-to-top:hover{background:#ff9a43;border-color:#ff9a43;color:#172630}
+.pagination button:focus-visible,.back-to-top:focus-visible,.city-event-links a:focus-visible{outline:3px solid #ffbf82;outline-offset:4px}
+.pagination button:disabled{opacity:.53}
+.city-events{padding-block:clamp(24px,5vw,60px)}
+.city-event-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:.65rem;list-style:none;margin:1rem 0 0;padding:0}
+.city-event-links a{display:flex;justify-content:space-between;align-items:center;gap:.55rem;min-height:48px;padding:.7rem .9rem;border:1px solid var(--line,#41535a);border-radius:.8rem;background:var(--night-2,#183645);color:var(--text,#fff);text-decoration:none;font-weight:750}
+.city-event-links a:hover{border-color:#ff790e}
+.city-event-links a span{border-radius:999px;padding:.12rem .52rem;background:#ff790e;color:#172630;font-variant-numeric:tabular-nums}
+.back-to-top{display:none;position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(16px,calc(10px + env(safe-area-inset-bottom)));z-index:900;min-width:48px;min-height:48px;border-radius:999px;box-shadow:0 4px 18px #0006;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:0;padding:.22rem .55rem;font-size:.7rem;line-height:1}
+.back-to-top[hidden]{display:none}
+@media (max-width:760px){ .back-to-top:not([hidden]){display:flex} }
+@media (max-width:380px){ .pagination{gap:8px}.pagination button{padding-inline:10px} }
+.city-count-jump{color:inherit;text-decoration-color:#ff790e;text-underline-offset:.25em}
+.city-count-jump:focus-visible{outline:2px solid #ff790e;outline-offset:4px}

@@ -18,9 +18,11 @@
   };
   const COLOR_ORDER = ['pink', 'amber', 'mint', 'sky', 'violet', 'coral'];
 
+  const loc = window.DFWLocations;
+  const params = new URLSearchParams(location.search);
   const state = {
     events: [], places: [],
-    day: 'all', category: 'all', area: 'all', q: '', savedOnly: new URLSearchParams(location.search).get('saved') === '1',
+    day: 'all', category: 'all', area: loc.slug(params.get('city')) || 'all', county: loc.slug(loc.countyName(params.get('county'))) || 'all', q: '', savedOnly: params.get('saved') === '1',
     page: 1, pageSize: 6, family: new URLSearchParams(location.search).get('family') === '1', age: ''
   };
 
@@ -108,10 +110,11 @@
   function matches(e, skip) {
     if (skip !== 'day' && state.day !== 'all' && !e._keys.includes(state.day)) return false;
     if (skip !== 'category' && state.category !== 'all' && e.category !== state.category) return false;
-    if (state.area !== 'all' && e.area !== state.area) return false;
+    if (state.area !== 'all' && loc.slug(e.area) !== state.area) return false;
+    if (state.county !== 'all' && loc.slug(e._county) !== state.county) return false;
     if (state.family && !window.DFWFamily.qualifies(e._family, state.age)) return false;
     if (state.savedOnly && !window.DFWSaved.has(e.id)) return false;
-    if (state.q && ![e.title, e.venue, e.area, e.description, e.category].join(' ').toLowerCase().includes(state.q)) return false;
+    if (state.q && ![e.title, e.venue, e.area, e._county, e.description, e.category].join(' ').toLowerCase().includes(state.q)) return false;
     return true;
   }
   const filtered = (skip) => state.events.filter((e) => matches(e, skip));
@@ -177,9 +180,28 @@
   function buildAreaOptions() {
     const sel = $('area');
     const areas = [...new Set(state.events.map((e) => e.area).filter(Boolean))].sort();
-    sel.innerHTML = '<option value="all">All of DFW</option>' + areas.map((a) => `<option value="${esc(a)}">${esc(a)}</option>`).join('');
-    if (!areas.includes(state.area)) state.area = 'all';
+    for (const area of areas) sel.add(new Option(area,loc.slug(area)));
+    if (state.area !== 'all' && !areas.some(area=>loc.slug(area)===state.area)) sel.add(new Option(state.area.replace(/-/g,' '),state.area));
     sel.value = state.area;
+    loc.fillCounties($('county'),state.events);
+    $('county').value = state.county;
+    loc.showCities($('city-event-links'),state.events);
+    updateLocationHeading();
+  }
+
+  function updateLocationHeading() {
+    const day = state.day === 'all' ? 'The next seven days' : `Plans for ${dayTitle(state.day).sub}`;
+    const city = state.area === 'all' ? '' : $('area').selectedOptions[0]?.textContent;
+    const county = state.county === 'all' ? '' : loc.countyName(state.county) + ' County';
+    $('radar-title').textContent = [day,city,county].filter(Boolean).join(' · ');
+  }
+  function syncLocation() {
+    const url = new URL(location.href);
+    for (const [k,v] of [['city',state.area],['county',state.county]]) {
+      if (v === 'all') url.searchParams.delete(k); else url.searchParams.set(k,v);
+    }
+    history.replaceState(null,'',url);
+    updateLocationHeading();
   }
 
   function renderSavedBadge() {
@@ -242,7 +264,7 @@
     if (!items.length) {
       cards.innerHTML = '';
       empty.hidden = false;
-      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.q || state.savedOnly || state.family;
+      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.county !== 'all' || state.q || state.savedOnly || state.family;
       empty.innerHTML = filtering
         ? `<h3>Nothing matches yet</h3><p>${state.savedOnly ? 'You haven’t saved anything in this view.' : 'No verified listings fit these filters.'} Try another day or clear the filters.</p><button type="button" class="btn" data-clear>Clear filters</button>`
         : `<h3>No plans posted yet</h3><p>The next listings haven’t been verified yet. The spots below are open any day.</p>`;
@@ -419,15 +441,15 @@
       const b = ev.target.closest('[data-day]'); if (!b) return;
       state.day = b.dataset.day; refreshListOnly();
       // Keep the selected day's actual listings in view on mobile and desktop.
-      if (state.day !== 'all') $('radar-title').textContent = `Plans for ${dayTitle(state.day).sub}`;
-      else $('radar-title').textContent = 'The next seven days';
+      updateLocationHeading();
     });
     $('chips').addEventListener('click', (ev) => {
       const b = ev.target.closest('[data-cat]'); if (!b) return;
       state.category = state.category === b.dataset.cat ? 'all' : b.dataset.cat; refreshListOnly();
     });
     $('search').addEventListener('input', (ev) => { state.q = ev.target.value.trim().toLowerCase(); refreshListOnly(); });
-    $('area').addEventListener('change', (ev) => { state.area = ev.target.value; refreshListOnly(); });
+    $('area').addEventListener('change', (ev) => { state.area = ev.target.value; syncLocation(); refreshListOnly(); });
+    $('county').addEventListener('change', (ev) => { state.county = ev.target.value; syncLocation(); refreshListOnly(); });
     $('savedToggle').addEventListener('click', () => { state.savedOnly = !state.savedOnly; refreshListOnly(); });
 
     document.addEventListener('click', (ev) => {
@@ -442,8 +464,8 @@
       const cal = ev.target.closest('[data-ics]');
       if (cal) { const e = state.events.find((x) => x.id === cal.dataset.ics); if (e) ics(e); return; }
       if (ev.target.closest('[data-clear]')) {
-        Object.assign(state, { day: 'all', category: 'all', area: 'all', q: '', savedOnly: false, family: false, age: '' });
-        $('search').value = ''; $('area').value = 'all'; filterFamily(); refreshListOnly();
+        Object.assign(state, { day: 'all', category: 'all', area: 'all', county: 'all', q: '', savedOnly: false, family: false, age: '' });
+        $('search').value = ''; $('area').value = 'all'; $('county').value = 'all'; syncLocation(); filterFamily(); refreshListOnly();
       }
     });
 
@@ -473,21 +495,14 @@
   async function start() {
     bind();
     try {
-      const [a, b, geocodes] = await Promise.all([
+      const [a, b, geography] = await Promise.all([
         fetch('data/events.json', { cache: 'no-store' }),
         fetch('data/places.json', { cache: 'no-store' }),
-        fetch('/data/venue-coordinates.json').then(r => r.ok ? r.json() : null).catch(() => null)
+        loc.loadLocations()
       ]);
       if (!a.ok || !b.ok) throw new Error('Data request failed');
-      const withCoordinates = (item) => {
-        if (Number.isFinite(item.lat) && Number.isFinite(item.lng)) return item;
-        const key = String(item.address || '').trim().toLowerCase().replace(/\s+/g, ' ');
-        const pair = geocodes?.addresses?.[key];
-        if (!Array.isArray(pair) || !pair.every(Number.isFinite) || pair.length !== 2) return item;
-        return { ...item, lat: pair[0], lng: pair[1] };
-      };
-      state.events = prepare((await a.json()).map(withCoordinates));
-      state.places = (await b.json()).map(withCoordinates);
+      state.events = prepare((await a.json()).map(geography.enrich));
+      state.places = (await b.json()).map(geography.enrich);
       buildAreaOptions();
       renderPlaces();
       render();
