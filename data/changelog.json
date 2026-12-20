@@ -1,5 +1,15 @@
 [
   {
+    "id": "added:828acd3b329c30569b1c94f3c6c89893d022e597:dallas-rebel-rose-santa-paws-2026-12-20",
+    "type": "added",
+    "date": "2026-12-20T19:29:36+00:00",
+    "title": "Santa Paws & Holiday Cheer at Rebel & Rose",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.rebelandrosebar.com/santa-paws",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/828acd3b329c30569b1c94f3c6c89893d022e597"
+  },
+  {
     "id": "tech:8cc165057f6df5a052db5825111f3d98ec5975ba",
     "type": "technology",
     "date": "2026-12-20T18:52:04+00:00",
