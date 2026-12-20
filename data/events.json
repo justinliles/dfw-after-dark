@@ -2546,5 +2546,31 @@
       "allAges": true,
       "ageSource": "https://www.eventbrite.com/e/yappy-hour-santa-paws-holiday-cheer-tickets-2006344377041"
     }
+  },
+  {
+    "id": "fort-worth-moonlit-saved-by-the-sleigh-2026-12-20",
+    "title": "Saved by the Sleigh Holiday Market",
+    "category": "Markets & Festivals",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T20:00:00-06:00",
+    "venue": "Martin House Brewing Company",
+    "area": "Fort Worth",
+    "address": "220 S Sylvania Ave, Building 209, Fort Worth, TX 76111",
+    "lat": null,
+    "lng": null,
+    "price": "Free admission; no ticket required",
+    "url": "https://www.eventbrite.com/e/saved-by-the-sleigh-holiday-market-tickets-2004550700105",
+    "description": "Bring your dog for last-minute holiday shopping from local artists and makers at Martin House Brewing. Moonlit Markets welcomes guests of all ages and pets.",
+    "featured": false,
+    "sourceUrl": "https://www.eventbrite.com/e/saved-by-the-sleigh-holiday-market-tickets-2004550700105",
+    "sourceName": "Moonlit Markets",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.eventbrite.com/e/saved-by-the-sleigh-holiday-market-tickets-2004550700105"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://www.eventbrite.com/e/saved-by-the-sleigh-holiday-market-tickets-2004550700105"
+    }
   }
 ]
