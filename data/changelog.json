@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:c6d095ad935591035b6d2e23e3908109d3554525",
+    "type": "technology",
+    "date": "2026-12-20T16:54:30+00:00",
+    "title": "Add Sponsored & Featured and Carrollton Camp Expo",
+    "description": "Website files updated: assets/featured/camp-expo.svg, assets/featured/sponsored.css, assets/featured/sponsored.js, how-it-works.html, index.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/c6d095ad935591035b6d2e23e3908109d3554525"
+  },
+  {
     "id": "added:2ace3da277a623c87e9c69490f26955d35a62109:plano-ntpa-scrooge-2026-12-20-1415",
     "type": "added",
     "date": "2026-12-20T15:22:58Z",
