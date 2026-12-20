@@ -2519,5 +2519,32 @@
       "audienceLabel": "Family outing",
       "sourceUrl": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/"
     }
+  },
+  {
+    "id": "dallas-rebel-rose-santa-paws-2026-12-20",
+    "title": "Santa Paws & Holiday Cheer at Rebel & Rose",
+    "category": "Pets & Outdoors",
+    "start": "2026-12-20T14:00:00-06:00",
+    "end": "2026-12-20T19:00:00-06:00",
+    "venue": "Rebel & Rose Neighborhood Bar",
+    "area": "Dallas",
+    "address": "2916 McKinney Ave, Dallas, TX 75204",
+    "lat": null,
+    "lng": null,
+    "price": "Free custom dog ornament with RSVP",
+    "url": "https://www.rebelandrosebar.com/santa-paws",
+    "description": "Bring your dog to this Uptown holiday yappy hour for Santa photos and pup cups. RSVP with the organizer for a free custom dog ornament; food and drinks are sold separately.",
+    "featured": false,
+    "sourceUrl": "https://www.rebelandrosebar.com/santa-paws",
+    "sourceName": "Rebel & Rose",
+    "ticketUrl": "https://www.eventbrite.com/e/yappy-hour-santa-paws-holiday-cheer-tickets-2006344377041",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.rebelandrosebar.com/santa-paws"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://www.eventbrite.com/e/yappy-hour-santa-paws-holiday-cheer-tickets-2006344377041"
+    }
   }
 ]
