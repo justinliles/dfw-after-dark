@@ -23,7 +23,7 @@
   const state = {
     events: [], places: [],
     day: 'all', category: 'all', area: loc.slug(params.get('city')) || 'all', county: loc.slug(loc.countyName(params.get('county'))) || 'all', q: '', savedOnly: params.get('saved') === '1',
-    page: 1, pageSize: 6, family: new URLSearchParams(location.search).get('family') === '1', age: ''
+    page: 1, pageSize: 6, family: params.get('family') === '1', pets: params.get('pets') === '1', age: ''
   };
 
   const $ = (id) => document.getElementById(id);
@@ -113,6 +113,7 @@
     if (state.area !== 'all' && loc.slug(e.area) !== state.area) return false;
     if (state.county !== 'all' && loc.slug(e._county) !== state.county) return false;
     if (state.family && !window.DFWFamily.qualifies(e._family, state.age)) return false;
+    if (state.pets && !(e.petPolicy?.allowed === true && isHttps(e.petPolicy.sourceUrl))) return false;
     if (state.savedOnly && !window.DFWSaved.has(e.id)) return false;
     if (state.q && ![e.title, e.venue, e.area, e._county, e.description, e.category].join(' ').toLowerCase().includes(state.q)) return false;
     return true;
@@ -193,11 +194,11 @@
     const day = state.day === 'all' ? 'The next seven days' : `Plans for ${dayTitle(state.day).sub}`;
     const city = state.area === 'all' ? '' : $('area').selectedOptions[0]?.textContent;
     const county = state.county === 'all' ? '' : loc.countyName(state.county) + ' County';
-    $('radar-title').textContent = [day,city,county].filter(Boolean).join(' · ');
+    $('radar-title').textContent = [day,city,county,state.pets ? 'Pet-Friendly Events' : '',state.family ? 'Kid-Friendly Events' : ''].filter(Boolean).join(' · ');
   }
   function syncLocation() {
     const url = new URL(location.href);
-    for (const [k,v] of [['city',state.area],['county',state.county]]) {
+    for (const [k,v] of [['city',state.area],['county',state.county],['pets',state.pets ? '1' : 'all'],['family',state.family ? '1' : 'all']]) {
       if (v === 'all') url.searchParams.delete(k); else url.searchParams.set(k,v);
     }
     history.replaceState(null,'',url);
@@ -264,7 +265,7 @@
     if (!items.length) {
       cards.innerHTML = '';
       empty.hidden = false;
-      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.county !== 'all' || state.q || state.savedOnly || state.family;
+      const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.county !== 'all' || state.q || state.savedOnly || state.family || state.pets;
       empty.innerHTML = filtering
         ? `<h3>Nothing matches yet</h3><p>${state.savedOnly ? 'You haven’t saved anything in this view.' : 'No verified listings fit these filters.'} Try another day or clear the filters.</p><button type="button" class="btn" data-clear>Clear filters</button>`
         : `<h3>No plans posted yet</h3><p>The next listings haven’t been verified yet. The spots below are open any day.</p>`;
@@ -415,16 +416,22 @@
     const ageSelect = $('familyAge');
     for (let age = 0; age <= 17; age++) ageSelect.add(new Option(age === 0 ? 'Under 1' : String(age),String(age)));
     function filterFamily() {
+      $('petsToggle')?.setAttribute('aria-pressed',String(state.pets));
+      const active=state.pets === state.family ? '' : (state.pets ? 'pets' : 'family');
+      document.querySelectorAll('.site-nav [data-audience-nav]').forEach(a=>{if(a.dataset.audienceNav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+      const eventsNav=document.querySelector('.site-nav a[href="/events.html"]');
+      if(active) eventsNav?.removeAttribute('aria-current'); else eventsNav?.setAttribute('aria-current','page');
       $('familyToggle').setAttribute('aria-pressed', String(state.family));
       ageSelect.value = state.age;
     }
     filterFamily();
     $('familyToggle').addEventListener('click', () => {
       state.family = !state.family; if (!state.family) state.age = '';
-      filterFamily(); refreshListOnly();
+      filterFamily(); syncLocation(); refreshListOnly();
     });
+    $('petsToggle')?.addEventListener('click',()=>{state.pets=!state.pets; filterFamily(); syncLocation(); refreshListOnly();});
     ageSelect.addEventListener('change', () => {
-      state.age=ageSelect.value; state.family=true; filterFamily(); refreshListOnly();
+      state.age=ageSelect.value; state.family=true; filterFamily(); syncLocation(); refreshListOnly();
     });
     document.addEventListener('dfw-saves-changed', () => { if(state.events.length) {renderHero();renderSavedBadge();renderList();} });
     $('pagination')?.addEventListener('click', ev => {
@@ -464,7 +471,7 @@
       const cal = ev.target.closest('[data-ics]');
       if (cal) { const e = state.events.find((x) => x.id === cal.dataset.ics); if (e) ics(e); return; }
       if (ev.target.closest('[data-clear]')) {
-        Object.assign(state, { day: 'all', category: 'all', area: 'all', county: 'all', q: '', savedOnly: false, family: false, age: '' });
+        Object.assign(state, { day: 'all', category: 'all', area: 'all', county: 'all', q: '', savedOnly: false, family: false, pets: false, age: '' });
         $('search').value = ''; $('area').value = 'all'; $('county').value = 'all'; syncLocation(); filterFamily(); refreshListOnly();
       }
     });
