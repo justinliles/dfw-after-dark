@@ -1,5 +1,105 @@
 [
   {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:dallas-farmers-market-dog-friendly-post-christmas-2026-12-26",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Post-Christmas Market at The Shed",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallasfarmersmarket.org/event/things-to-do-in-dallas-after-christmas/2026-12-26/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:dallas-operation-kindness-galleria-pet-adoption-2026-12-23",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Operation Kindness Holiday Pet Adoptions",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.operationkindness.org/13-years-of-holiday-adoptions-operation-kindness-returns-to-galleria-dallas-in-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:dallas-operation-kindness-galleria-pet-adoption-2026-12-24",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Operation Kindness Holiday Pet Adoptions",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.operationkindness.org/13-years-of-holiday-adoptions-operation-kindness-returns-to-galleria-dallas-in-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:dallas-spca-northpark-pet-adoption-2026-12-23",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "SPCA Holiday Pet Adoption Pavilion",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://spca.org/event/home-for-the-holidays-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:fort-worth-hsnt-montgomery-plaza-pet-adoption-2026-12-23",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Pet Adoption Pop-Up at PetSmart Montgomery Plaza",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://www.hsnt.org/event-details/petsmart-adoption-event-at-montgomery-plaza-2026-12-23-10-00",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:fort-worth-hsnt-montgomery-plaza-pet-adoption-2026-12-26",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Pet Adoption Pop-Up at PetSmart Montgomery Plaza",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://www.hsnt.org/event-details/petsmart-adoption-event-at-montgomery-plaza-2026-12-26-10-00",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:fort-worth-hsnt-presidio-pet-adoption-2026-12-24",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Pet Adoption Pop-Up at Petco Presidio",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://www.hsnt.org/event-details/petco-presidio-adoption-event-2026-12-24-10-00",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:mesquite-light-park-dog-friendly-2026-12-26",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "The Light Park – Dog-Friendly Drive-Through",
+    "description": "Added to the upcoming events feed",
+    "area": "Mesquite",
+    "url": "https://www.thelightpark.com/locations/mesquite-texas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:the-colony-grrrowlers-dog-friendly-trivia-2026-12-22",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Dog-Friendly Trivia at Grrrowler’s",
+    "description": "Added to the upcoming events feed",
+    "area": "The Colony",
+    "url": "https://www.grrrowlers.com/events",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
+    "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:the-colony-grrrowlers-free-pup-cups-2026-12-26",
+    "type": "added",
+    "date": "2026-12-20T18:42:32+00:00",
+    "title": "Free Pup Cups at Grrrowler’s",
+    "description": "Added to the upcoming events feed",
+    "area": "The Colony",
+    "url": "https://www.grrrowlers.com/events",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/3066a781191d7779fdad12b02b433aa6d252b30b"
+  },
+  {
     "id": "tech:c6d095ad935591035b6d2e23e3908109d3554525",
     "type": "technology",
     "date": "2026-12-20T16:54:30+00:00",
