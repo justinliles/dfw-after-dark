@@ -1176,5 +1176,77 @@
         "url": "https://www.dallaszoo.com/event/lights/"
       }
     ]
+  },
+  {
+    "slug": "2026-12-20-quiet-side-art-and-winter-trails",
+    "date": "2026-12-20",
+    "series": "The Quiet Side of DFW",
+    "title": "After the Rush: A Free Gallery and a Winter Nature Walk",
+    "description": "A slower Christmas-week itinerary in Plano and McKinney, with a free exhibition, a museum trail and a small acoustic stage.",
+    "topics": [
+      "Plano",
+      "McKinney",
+      "ArtCentre of Plano",
+      "James Gilbreath",
+      "Heard Museum",
+      "nature trails",
+      "acoustic music",
+      "Christmas week",
+      "free art exhibitions"
+    ],
+    "sections": [
+      {
+        "heading": "Find art inside a historic house",
+        "paragraphs": [
+          "The ArtCentre of Plano occupies the historic Saigling House in Haggard Park, at 902 East 16th Street. James Gilbreath's exhibition An Artist’s Journey brings together outdoor-inspired and abstract paintings through January 23. Exhibitions are free. The venue lists Tuesday–Saturday hours of 10 a.m.–5 p.m., with a December 23–25 closure; choose December 22 or 26 this week and confirm private-event closures. Our History in Plain Sight guide offers other historic interiors to explore."
+        ]
+      },
+      {
+        "heading": "Make time for an outdoor pause",
+        "paragraphs": [
+          "At the Heard Natural Science Museum and Wildlife Sanctuary in McKinney, the seasonal Dinosaurs Live exhibition is included in general admission. The half-mile exhibit trail winds through a natural setting. The museum normally closes Mondays but specifically opens December 21, 9 a.m.–5 p.m., with last entry at 4 p.m. It closes December 24–25 and resumes regular Saturday hours December 26. Check the museum's rules and weather before heading out."
+        ]
+      },
+      {
+        "heading": "An acoustic stage, without a big ticket",
+        "paragraphs": [
+          "Opening Bell Coffee's December 26 all-ages acoustic open mic runs from 4 to 6 p.m. at 1409 Botham Jean Boulevard in Dallas. Admission is free; seating and performer sign-up are subject to capacity. The event directory has dated listings, and The Small Stage and the Unofficial Guide to Intimate Live Jazz in Dallas–Fort Worth offer related ideas. Mood Finder and Saved Plans can help organize a quieter outing. These are sourced suggestions rather than firsthand visits. AI-assisted editorial research."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "ArtCentre of Plano exhibition",
+        "url": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r"
+      },
+      {
+        "name": "ArtCentre of Plano hours and admission",
+        "url": "https://www.artcentreofplano.org/visit"
+      },
+      {
+        "name": "Heard Museum Dinosaurs Live",
+        "url": "https://www.heardmuseum.org/dinosaurs-live/"
+      },
+      {
+        "name": "Heard Museum hours",
+        "url": "https://www.heardmuseum.org/hours/"
+      },
+      {
+        "name": "Opening Bell Coffee acoustic open mic",
+        "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18"
+      },
+      {
+        "name": "Out & About DFW event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      },
+      {
+        "name": "The Detour",
+        "url": "https://dfwdaily.midnightmeta.dev/blog/"
+      },
+      {
+        "name": "Saved Plans",
+        "url": "https://dfwdaily.midnightmeta.dev/saved.html"
+      }
+    ]
   }
 ]
