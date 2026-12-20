@@ -1,5 +1,15 @@
 [
   {
+    "id": "added:16363c3e75e50cb8474c8e5a67aa9804c5709b83:fort-worth-moonlit-saved-by-the-sleigh-2026-12-20",
+    "type": "added",
+    "date": "2026-12-20T19:30:09+00:00",
+    "title": "Saved by the Sleigh Holiday Market",
+    "description": "Added to the upcoming events feed",
+    "area": "Fort Worth",
+    "url": "https://www.eventbrite.com/e/saved-by-the-sleigh-holiday-market-tickets-2004550700105",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/16363c3e75e50cb8474c8e5a67aa9804c5709b83"
+  },
+  {
     "id": "added:828acd3b329c30569b1c94f3c6c89893d022e597:dallas-rebel-rose-santa-paws-2026-12-20",
     "type": "added",
     "date": "2026-12-20T19:29:36+00:00",
