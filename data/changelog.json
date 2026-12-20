@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:8cc165057f6df5a052db5825111f3d98ec5975ba",
+    "type": "technology",
+    "date": "2026-12-20T18:52:04+00:00",
+    "title": "Add Pet-Friendly and Kid-Friendly event navigation (#12)",
+    "description": "Website files updated: app.js, how-it-works.html, styles.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/8cc165057f6df5a052db5825111f3d98ec5975ba"
+  },
+  {
     "id": "added:3066a781191d7779fdad12b02b433aa6d252b30b:dallas-farmers-market-dog-friendly-post-christmas-2026-12-26",
     "type": "added",
     "date": "2026-12-20T18:42:32+00:00",
