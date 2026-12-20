@@ -468,7 +468,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-20",
@@ -870,7 +874,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-21",
@@ -1209,7 +1217,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-22",
@@ -1303,7 +1315,11 @@
     "description": "Bring your dog to this Geeks Who Drink pub quiz. The venue welcomes dogs inside and has an adjacent off-leash dog park.",
     "featured": false,
     "sourceUrl": "https://www.grrrowlers.com/events",
-    "sourceName": "Grrrowler’s"
+    "sourceName": "Grrrowler’s",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.grrrowlers.com/events"
+    }
   },
   {
     "id": "richardson-ccbt-nutcracker-2026-12-22-1930",
@@ -1714,7 +1730,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "ray-roberts-full-moon-santa-2026-12-23",
@@ -1990,7 +2010,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-24",
@@ -2085,7 +2109,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-25",
@@ -2161,7 +2189,11 @@
     "description": "Browse the outdoor Saturday market and catch live music at The Shed. Leashed dogs are welcome in The Shed, the outdoor market and on patios, not inside the food hall. The petting zoo is a separate Sunday activity.",
     "featured": false,
     "sourceUrl": "https://dallasfarmersmarket.org/event/things-to-do-in-dallas-after-christmas/2026-12-26/",
-    "sourceName": "Dallas Farmers Market"
+    "sourceName": "Dallas Farmers Market",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://dallasfarmersmarket.org/visit/plan-a-visit/"
+    }
   },
   {
     "id": "mckinney-heard-dinosaurs-2026-12-26",
@@ -2297,7 +2329,11 @@
     "description": "Bring your dog for a free pup cup during the one-hour weekend pet event.",
     "featured": false,
     "sourceUrl": "https://www.grrrowlers.com/events",
-    "sourceName": "Grrrowler’s"
+    "sourceName": "Grrrowler’s",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.grrrowlers.com/events"
+    }
   },
   {
     "id": "dallas-opening-bell-open-mic-2026-12-26",
@@ -2397,7 +2433,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
+    }
   },
   {
     "id": "mesquite-light-park-dog-friendly-2026-12-26",
@@ -2416,7 +2456,11 @@
     "featured": false,
     "sourceUrl": "https://www.thelightpark.com/locations/mesquite-texas",
     "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-samuell-farm"
+    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-samuell-farm",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://www.thelightpark.com/locations/mesquite-texas"
+    }
   },
   {
     "id": "frisco-square-lights-2026-12-26",
