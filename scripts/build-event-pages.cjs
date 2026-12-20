@@ -39,7 +39,7 @@ function socialFor(e, url) {
  const twitter = (key,value) => '<meta name="twitter:'+key+'" content="'+esc(value)+'">';
  return Object.entries({type:'website',site_name:'Out & About DFW',url,title,description,image,'image:secure_url':image,'image:type':'image/jpeg','image:width':'1200','image:height':'630','image:alt':alt}).map(([key,value])=>property(key,value)).join('') + Object.entries({card:'summary_large_image',title,description,image,'image:alt':alt}).map(([key,value])=>twitter(key,value)).join('');
 }
-const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/'];
+const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/','/sponsored/'];
 function dateLabel(e) {
  const d = new Date(e.start);
  if (dayKey(d)<today && dayKey(new Date(e.end))>=today) {
