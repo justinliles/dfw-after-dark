@@ -141,5 +141,18 @@
     "price": "Free during regular hours; special events may charge",
     "url": "https://www.grapevinetexasusa.com/nash-farm/",
     "description": "Living-history farm. Tuesday–Sunday 9 AM–5 PM; closed Monday. Special events may change access."
+  },
+  {
+    "id": "garland-tiny-hat-hunt",
+    "title": "Downtown Garland Tiny Hat Scavenger Hunt",
+    "category": "Art & Culture",
+    "venue": "Garland Visitor Center / Downtown Square",
+    "area": "Garland",
+    "address": "501 W State St, Garland, TX 75040",
+    "lat": null,
+    "lng": null,
+    "price": "Self-guided; no admission price posted",
+    "url": "https://www.visitgarlandtx.com/tiny-hat-hunt",
+    "description": "Download the clue sheet for a self-guided search for miniature hats around downtown landmarks; check individual shop and visitor center holiday hours."
   }
 ]
