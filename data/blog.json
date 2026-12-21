@@ -1248,5 +1248,84 @@
         "url": "https://dfwdaily.midnightmeta.dev/saved.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-21-hidden-room-garland-tiny-hats",
+    "date": "2026-12-21",
+    "series": "The Hidden Room",
+    "title": "Eight Tiny Hats and a Bigger Story: A Downtown Garland Detour",
+    "description": "Follow a miniature public-art trail through downtown Garland, discovering its hatmaking heritage and nearby landmarks at your own pace.",
+    "topics": [
+      "Garland",
+      "Tiny Hat Scavenger Hunt",
+      "public art",
+      "downtown Garland",
+      "historic downtown",
+      "family activities",
+      "scavenger hunt",
+      "McKinney Tiny Doors"
+    ],
+    "sections": [
+      {
+        "heading": "A miniature clue with a local story",
+        "paragraphs": [
+          "Visit Garland’s Tiny Hat Scavenger Hunt turns the downtown square into a self-guided art walk. The brass miniatures were made by Backcountry Blacksmith and placed around downtown landmarks. The clues connect public art, architecture, the local rail history and Garland’s hatmaking heritage. Download the clue sheet from the official tourism page before leaving; there is no need to guess an opening time for the outdoor trail. Some stops may depend on shop access."
+        ]
+      },
+      {
+        "heading": "Start at the square, not a checklist",
+        "paragraphs": [
+          "The Garland Visitor Center at 501 West State Street is a useful starting point when open. Check holiday hours and use the downloadable clues if the center is closed. The city identifies eight clues on its public hunt page. Give yourself permission to stop at a shop or look at a mural rather than rush between them. The public-art hunt in our McKinney guide offers a nearby alternative: a different city, the same pleasure of discovering details hiding in plain sight."
+        ]
+      },
+      {
+        "heading": "Add a dated outing when it suits you",
+        "paragraphs": [
+          "This week Assembly Park in Plano has an illuminated playground each evening from 4 to 11 p.m. through January 6. Visit Plano lists admission as free. On December 26 and 27, Dallas Farmers Market has live music and family crafts at The Shed. The market allows leashed dogs outdoors and in The Shed, not inside the food hall. Use the event directory for current listings, Mood Finder for ideas and Saved Plans to collect options. The hunt is evergreen, while the light display and market programming have specific dates. This is AI-assisted editorial research, not a firsthand account."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Visit Garland Tiny Hat Scavenger Hunt",
+        "url": "https://www.visitgarlandtx.com/tiny-hat-hunt"
+      },
+      {
+        "name": "Garland Visitor Center",
+        "url": "https://www.visitgarlandtx.com/business/garland-visitor-center"
+      },
+      {
+        "name": "Assembly Park Holiday Lights",
+        "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3"
+      },
+      {
+        "name": "Visit Plano admission listing",
+        "url": "https://events.visitplano.com/event/holiday-lights-at-assembly-park"
+      },
+      {
+        "name": "Dallas Farmers Market December 26 and 27",
+        "url": "https://dallasfarmersmarket.org/event/things-to-do-in-dallas-after-christmas/2026-12-27/"
+      },
+      {
+        "name": "Dallas Farmers Market visitor rules",
+        "url": "https://dallasfarmersmarket.org/visit/plan-a-visit/"
+      },
+      {
+        "name": "McKinney public-art guide",
+        "url": "https://dfwdaily.midnightmeta.dev/blog/mckinney-city-you-think-you-know/"
+      },
+      {
+        "name": "Out & About DFW event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      },
+      {
+        "name": "Mood Finder",
+        "url": "https://dfwdaily.midnightmeta.dev/mood.html"
+      },
+      {
+        "name": "Saved Plans",
+        "url": "https://dfwdaily.midnightmeta.dev/saved.html"
+      }
+    ]
   }
 ]
