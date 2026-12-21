@@ -2,7 +2,7 @@ const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),base='https://dfwdaily.midnightmeta.dev';
 const home=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const header=home.match(/<header class="top">[\s\S]*?<\/header>/)?.[0];if(!header)throw Error('Missing site header');
-const addAbout=s=>s.includes('href="/about/"')?s:s.replace(/(<nav\b[^>]*class="site-nav"[^>]*>[\s\S]*?)(<\/nav>)/,'$1<a href="/about/">About Us</a>$2');
+const addAbout=s=>s.replace(/<nav\b[^>]*class="site-nav"[^>]*>[\s\S]*?<\/nav>/,menu=>menu.includes('href="/about/"')?menu:menu.replace('</nav>','<a href="/about/">About Us</a></nav>'));
 const audienceLinks='<a href="/events.html?pets=1#event-filters" data-audience-nav="pets">Pet-Friendly Events</a><a href="/events.html?family=1#event-filters" data-audience-nav="family">Kid-Friendly Events</a>';
 function addAudienceNav(html){return html.replace(/<nav\b[^>]*class="(?:site-nav|event-nav)"[^>]*>[\s\S]*?<\/nav>/g, menu=>{
   if(menu.includes('data-audience-nav='))return menu;
