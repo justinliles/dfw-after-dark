@@ -26,6 +26,10 @@
     page: 1, pageSize: 6, family: params.get('family') === '1', pets: params.get('pets') === '1', age: ''
   };
 
+  const organizerLayout = matchMedia('(max-width:760px)');
+  const listPageSize = () => organizerLayout.matches ? 8 : state.pageSize;
+  const organizerCard = '<aside class="dfw-organizer-card" aria-label="For organizers"><p>Hosting something in DFW?</p><div><a href="/submit-event/">Submit your event</a><a href="/advertise/">Advertise with us</a></div></aside>';
+
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const icon = (name) => `<svg class="ico" aria-hidden="true"><use href="#i-${name}"/></svg>`;
@@ -252,15 +256,16 @@
   /* ---------- list ---------- */
   function renderList() {
     const allItems = filtered().slice().sort((a, b) => a._start - b._start);
-    const totalPages = Math.max(1, Math.ceil(allItems.length / state.pageSize));
+    const size = listPageSize();
+    const totalPages = Math.max(1, Math.ceil(allItems.length / size));
     state.page = Math.min(state.page, totalPages);
-    const items = allItems.slice((state.page - 1) * state.pageSize, state.page * state.pageSize);
+    const items = allItems.slice((state.page - 1) * size, state.page * size);
     const cards = $('cards');
     const empty = $('empty');
     cards.setAttribute('aria-busy', 'false');
     $('count').textContent = `Showing ${items.length} of ${allItems.length} events`; 
     const paging = $('pagination');
-    if (paging) paging.innerHTML = allItems.length > state.pageSize ? `<button type="button" data-page="prev" ${state.page === 1 ? 'disabled' : ''}>← Previous</button><span>Page ${state.page} of ${totalPages} · ${allItems.length} events</span><button type="button" data-page="next" ${state.page === totalPages ? 'disabled' : ''}>Next →</button>` : '';
+    if (paging) paging.innerHTML = allItems.length > size ? `<button type="button" data-page="prev" ${state.page === 1 ? 'disabled' : ''}>← Previous</button><span>Page ${state.page} of ${totalPages} · ${allItems.length} events</span><button type="button" data-page="next" ${state.page === totalPages ? 'disabled' : ''}>Next →</button>` : '';
 
     if (!items.length) {
       cards.innerHTML = '';
@@ -280,7 +285,7 @@
       cards.innerHTML = [...groups.entries()].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, list]) => {
         const { title, sub } = dayTitle(k);
         return `<section class="group" aria-label="${esc(title)}, ${esc(sub)}"><div class="grouphead"><h3>${esc(title)}</h3><span>${esc(sub)} · ${list.length} ${list.length === 1 ? 'plan' : 'plans'}</span></div>${list.map((e) => ticket(e)).join('')}</section>`;
-      }).join('');
+      }).join('') + (organizerLayout.matches && items.length === size ? organizerCard : '');
     }
     renderMap(allItems);
   }
@@ -447,7 +452,7 @@
       const target = ev.target.closest('[data-page]');
       if (!target) return;
       const next = state.page + (target.dataset.page === 'next' ? 1 : -1);
-      const max = Math.ceil(filtered().length / state.pageSize);
+      const max = Math.ceil(filtered().length / listPageSize());
       if (next < 1 || next > max) return;
       state.page = next;
       renderList();
@@ -499,6 +504,12 @@
     $('mapBackToList').addEventListener('click', () => {
       setView('list');
       $('radar-title').focus();
+    });
+    organizerLayout.addEventListener('change', () => {
+      if (!state.events.length) return;
+      const previousSize = organizerLayout.matches ? state.pageSize : 8;
+      state.page = Math.floor((state.page - 1) * previousSize / listPageSize()) + 1;
+      renderList();
     });
     mapLayout.addEventListener('change', () => {
       if ($('mapPanel').getClientRects().length) {
