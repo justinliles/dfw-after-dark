@@ -340,6 +340,26 @@
     }
   },
   {
+    "id": "plano-assembly-park-holiday-lights-2026-12-21",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-21T16:00:00-06:00",
+    "end": "2026-12-21T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": true,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
+  },
+  {
     "id": "addison-vitruvian-lights-2026-12-21",
     "title": "Vitruvian Lights — Evening Walk",
     "category": "Outdoors",
@@ -528,7 +548,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-21T19:30:00-06:00",
-    "end": "2026-12-21T23:59:00-06:00",
+    "end": "2026-12-21T22:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -540,7 +560,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "dallas-arboretum-day-2026-12-22",
@@ -787,6 +819,26 @@
     "endTBD": true
   },
   {
+    "id": "plano-assembly-park-holiday-lights-2026-12-22",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-22T16:00:00-06:00",
+    "end": "2026-12-22T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
+  },
+  {
     "id": "addison-vitruvian-lights-2026-12-22",
     "title": "Vitruvian Lights — Evening Walk",
     "category": "Outdoors",
@@ -1015,7 +1067,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-22T19:30:00-06:00",
-    "end": "2026-12-22T23:59:00-06:00",
+    "end": "2026-12-22T22:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -1027,7 +1079,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "richardson-ccbt-nutcracker-2026-12-22-1930",
@@ -1364,6 +1428,26 @@
     "sourceName": "Palace Arts Center"
   },
   {
+    "id": "plano-assembly-park-holiday-lights-2026-12-23",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-23T16:00:00-06:00",
+    "end": "2026-12-23T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
+  },
+  {
     "id": "addison-vitruvian-lights-2026-12-23",
     "title": "Vitruvian Lights — Evening Walk",
     "category": "Outdoors",
@@ -1594,6 +1678,29 @@
     }
   },
   {
+    "id": "frisco-library-dd-teens-2026-12-23",
+    "title": "D&D for Teens",
+    "category": "Games & Play",
+    "start": "2026-12-23T19:00:00-06:00",
+    "end": "2026-12-23T20:00:00-06:00",
+    "venue": "Frisco Public Library — Creativity Commons",
+    "area": "Frisco",
+    "address": "8000 Dallas Pkwy, Frisco, TX 75034",
+    "lat": null,
+    "lng": null,
+    "price": "Price not posted",
+    "url": "https://friscolibrary.bibliocommons.com/v2/events/6a5963487b79214226a916bd",
+    "sourceUrl": "https://friscolibrary.bibliocommons.com/v2/events/6a5963487b79214226a916bd",
+    "sourceName": "Frisco Public Library",
+    "description": "Beginner-friendly tabletop roleplaying session with pre-made character sheets available. Intended for grades 6–12.",
+    "featured": false,
+    "familyEvidence": {
+      "audienceLabel": "Grades 6–12",
+      "sourceUrl": "https://friscolibrary.bibliocommons.com/v2/events/6a5963487b79214226a916bd",
+      "admissionNote": "Library program for teens in grades 6–12."
+    }
+  },
+  {
     "id": "grapevine-palace-white-christmas-2026-12-23",
     "title": "White Christmas (1954)",
     "category": "Movies & Theatre",
@@ -1616,7 +1723,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-23T19:30:00-06:00",
-    "end": "2026-12-23T23:59:00-06:00",
+    "end": "2026-12-23T22:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -1628,7 +1735,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "richardson-ccbt-nutcracker-2026-12-23-1930",
@@ -1752,7 +1871,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-24T13:30:00-06:00",
-    "end": "2026-12-24T23:59:00-06:00",
+    "end": "2026-12-24T16:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -1764,7 +1883,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "fort-worth-tbt-nutcracker-2026-12-24-1400",
@@ -1787,6 +1918,26 @@
       "sourceUrl": "https://texasballettheater.org/performance/the-nutcracker-2026/",
       "admissionNote": "Every attendee requires a ticket; check age guidance with organizer."
     }
+  },
+  {
+    "id": "plano-assembly-park-holiday-lights-2026-12-24",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-24T16:00:00-06:00",
+    "end": "2026-12-24T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-24",
@@ -1909,6 +2060,26 @@
     "featured": false,
     "sourceUrl": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
     "sourceName": "City of Grand Prairie"
+  },
+  {
+    "id": "plano-assembly-park-holiday-lights-2026-12-25",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-25T16:00:00-06:00",
+    "end": "2026-12-25T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-25",
@@ -2239,7 +2410,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-26T13:30:00-06:00",
-    "end": "2026-12-26T23:59:00-06:00",
+    "end": "2026-12-26T16:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -2251,7 +2422,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "fort-worth-tbt-nutcracker-2026-12-26-1400",
@@ -2297,6 +2480,26 @@
       "ageSource": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18",
       "sourceUrl": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18"
     }
+  },
+  {
+    "id": "plano-assembly-park-holiday-lights-2026-12-26",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-26T16:00:00-06:00",
+    "end": "2026-12-26T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-26",
@@ -2465,7 +2668,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-26T19:30:00-06:00",
-    "end": "2026-12-26T23:59:00-06:00",
+    "end": "2026-12-26T22:00:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -2477,7 +2680,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "fort-worth-tbt-nutcracker-2026-12-26-2000",
@@ -2592,9 +2807,9 @@
     "address": "3110 Commonwealth Dr, Dallas, TX 75247",
     "lat": null,
     "lng": null,
-    "price": "See organizer; registration required",
+    "price": "$5 donation per child; registration required",
     "url": "https://dallaspetsalive.org/event/tales-to-tails-reading-to-rescue-pets/2026-12-27/",
-    "description": "Young readers read to adoptable animals in a supervised rescue program. Guest-pet admission not established.",
+    "description": "Children read to rescue dogs and cats in a supervised organizer program; limited space. Do not assume visitors' pets may attend.",
     "featured": false,
     "sourceUrl": "https://dallaspetsalive.org/event/tales-to-tails-reading-to-rescue-pets/2026-12-27/",
     "sourceName": "Dallas Pets Alive",
@@ -2626,7 +2841,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-27T13:00:00-06:00",
-    "end": "2026-12-27T23:59:00-06:00",
+    "end": "2026-12-27T15:30:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -2638,7 +2853,19 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   },
   {
     "id": "mckinney-heard-dinosaurs-2026-12-27",
@@ -2706,6 +2933,26 @@
       "sourceUrl": "https://texasballettheater.org/performance/the-nutcracker-2026/",
       "admissionNote": "Every attendee requires a ticket; check age guidance with organizer."
     }
+  },
+  {
+    "id": "plano-assembly-park-holiday-lights-2026-12-27",
+    "title": "Holiday Lights at Assembly Park",
+    "category": "Outdoors & Nature",
+    "start": "2026-12-27T16:00:00-06:00",
+    "end": "2026-12-27T23:00:00-06:00",
+    "venue": "Assembly Park",
+    "area": "Plano",
+    "address": "1717 East Spring Creek Parkway, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Free (Visit Plano listing)",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "sourceName": "Assembly Park",
+    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
+    "featured": false,
+    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
+    "discoveryPublisher": "Visit Plano"
   },
   {
     "id": "addison-vitruvian-lights-2026-12-27",
@@ -2898,7 +3145,7 @@
     "title": "The Phantom of the Opera",
     "category": "Art & Culture",
     "start": "2026-12-27T19:00:00-06:00",
-    "end": "2026-12-27T23:59:00-06:00",
+    "end": "2026-12-27T21:30:00-06:00",
     "venue": "Music Hall at Fair Park",
     "area": "Dallas",
     "address": "909 1st Ave, Dallas, TX 75210",
@@ -2910,6 +3157,18 @@
     "featured": false,
     "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
     "sourceName": "Broadway Dallas",
-    "endTBD": true
+    "endTBD": false,
+    "familyEvidence": {
+      "ageSource": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "sourceUrl": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+      "minimumRequired": 5,
+      "audienceMin": 8,
+      "audienceLabel": "Recommended ages 8+",
+      "admissionNote": "No children under 5 permitted; recommended for ages 8 and older.",
+      "durationMinutes": [
+        150,
+        150
+      ]
+    }
   }
 ]
