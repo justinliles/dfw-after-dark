@@ -27,7 +27,7 @@ module.exports=(html,relative)=>{
   return html
     .replace(/(<header\b[^>]*class="(?:top|event-header)"[^>]*>[\s\S]*?)(<\/header>)/,(_,header,close)=>header+menu+close)
     .replace(/<body\b([^>]*)>/,(_,attrs)=>'<body'+attrs+' data-phone-tabs>')
-    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20261221"><script defer src="/assets/mobile-navigation.js?v=20261221"></script></head>')
+    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20261221-2"><script defer src="/assets/mobile-navigation.js?v=20261221"></script></head>')
     .replace('</footer>',footer+'</footer>')
     .replace('</body>',(html.includes('</footer>')?'':footer)+bottom+'</body>');
 };

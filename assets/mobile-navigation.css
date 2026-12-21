@@ -1,5 +1,5 @@
 /* Phone-only navigation; native desktop chrome remains untouched. */
-.dfw-phone-menu,.dfw-phone-tabs,.dfw-phone-footer,.dfw-phone-audiences{display:none}
+.dfw-phone-menu,.dfw-phone-tabs,.dfw-phone-footer,.dfw-phone-audiences,.dfw-change-phone-copy{display:none}
 @media (max-width:760px){
   body[data-phone-tabs]{--phone-bar:calc(61px + env(safe-area-inset-bottom,0px));padding-bottom:var(--phone-bar)}
   html:has(body[data-phone-tabs]){scroll-padding-bottom:var(--phone-bar,72px)}
@@ -47,10 +47,13 @@
   .changelog-page .release-feature{order:2;width:calc(100% - 28px);margin-block:22px}
   .changelog-page .change-bottom{order:3}
   .changelog-page .change-content{padding-block:14px}
-  .changelog-page .change-heading{gap:5px}
-  .changelog-page .change-heading h2{font:800 1.55rem/1.09 system-ui}
-  .changelog-page .change-heading h2 br{display:none}
-  .changelog-page .change-heading>p{font-size:.85rem}
+  .changelog-page .dfw-change-desktop-copy{display:none}
+  .changelog-page .dfw-change-phone-copy{display:inline}
+  .changelog-page #event-directory-release .dfw-change-phone-copy{display:block;margin-top:3px}
+  .changelog-page .change-heading{display:none}
+  .changelog-page .change-filters{margin:0 0 11px;gap:5px}
+  .changelog-page .change-filters .change-chip{font:700 .78rem/1.15 system-ui;min-height:44px;padding:5px 9px}
+  .changelog-page .change-day-heading{font:800 1.16rem/1.2 system-ui;text-transform:none;padding-bottom:6px}
   .changelog-page .change-item{padding:13px;gap:6px}
   .changelog-page .change-item h3{font:700 1rem/1.2 system-ui;text-transform:none}
 }
