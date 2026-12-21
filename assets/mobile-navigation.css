@@ -58,3 +58,27 @@
   .changelog-page .change-item h3{font:700 1rem/1.2 system-ui;text-transform:none}
 }
 @media(max-width:335px){.dfw-phone-audiences button{padding-inline:7px}.dfw-phone-audiences svg{display:none}}
+
+/* Organizer actions and one consolidated footer, on phone only. */
+.dfw-phone-actions,.dfw-organizer-card{display:none}
+@media(max-width:760px){
+  html:has(body[data-phone-tabs]){scroll-padding-top:64px}
+  body[data-phone-tabs] :is(header.top,header.event-header){position:sticky;top:0;gap:6px}
+  body[data-phone-tabs] :is(header.top .brand,header.event-header .event-brand){flex:1;min-width:0}
+  body[data-phone-tabs] :is(header.top .brand .neon,header.event-header .event-brand a){display:block;overflow:hidden;text-overflow:ellipsis}
+  .dfw-phone-actions{display:flex;align-items:center;gap:4px;flex:none}
+  .dfw-phone-submit{display:inline-flex;align-items:center;gap:4px;min-height:44px;padding:0 8px;border:1px solid #a08558;border-radius:9px;color:#ffdc9d;font:750 .79rem/1 system-ui;white-space:nowrap}
+  .dfw-phone-submit span{font-size:1rem}
+  .dfw-phone-menu summary{padding:0 5px;gap:4px;font-size:.78rem}
+  .dfw-phone-menu summary svg{width:17px;height:17px}
+  .dfw-phone-sheet #phone-organizers-label{color:#ffdc9d;font-weight:800}
+  .dfw-phone-organizers{border-radius:10px;background:#203942;padding:0 10px}
+  .dfw-phone-sheet .dfw-phone-more{margin-top:15px}
+  body[data-phone-tabs] footer :is(.dfw-phone-footer-legacy,.intake-footer-links){display:none}
+  .dfw-organizer-card{display:block;margin:12px 0 4px;padding:16px;border:1px solid #a08558;border-radius:16px;background:#19343e;color:#f3f5f5}
+  .dfw-organizer-card p{margin:0;color:#ffdc9d;font:800 1.06rem/1.25 system-ui}
+  .dfw-organizer-card div{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+  .dfw-organizer-card a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 10px;border-radius:8px;background:#edc987;color:#13313b;text-decoration:none;font:750 .78rem/1.2 system-ui}
+  .dfw-organizer-card a:last-child{border:1px solid #a08558;background:transparent;color:#ffdc9d}
+  :is(.dfw-phone-submit,.dfw-organizer-card a):focus-visible{outline:2px solid #a7d7ff;outline-offset:3px}
+}
