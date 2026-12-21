@@ -62,7 +62,8 @@
 /* Organizer actions and one consolidated footer, on phone only. */
 .dfw-phone-actions,.dfw-organizer-card{display:none}
 @media(max-width:760px){
-  html:has(body[data-phone-tabs]){scroll-padding-top:64px}
+  html:has(body[data-phone-tabs]){scroll-padding-top:calc(var(--dfw-phone-header-height,54px) + 10px)}
+  body.events-page[data-phone-tabs] .daybar{top:var(--dfw-phone-header-height,54px)}
   body[data-phone-tabs] :is(header.top,header.event-header){position:sticky;top:0;gap:6px}
   body[data-phone-tabs] :is(header.top .brand,header.event-header .event-brand){flex:1;min-width:0}
   body[data-phone-tabs] :is(header.top .brand .neon,header.event-header .event-brand a){display:block;overflow:hidden;text-overflow:ellipsis}
