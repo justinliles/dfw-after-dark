@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:2d4ab842274b88dc8bdd1d642a6fc16139d25ed2",
+    "type": "technology",
+    "date": "2026-12-21T19:24:46+00:00",
+    "title": "Keep the DFW mobile Events date bar tappable (#19)",
+    "description": "Website files updated: assets/mobile-navigation.css, assets/mobile-navigation.js",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2d4ab842274b88dc8bdd1d642a6fc16139d25ed2"
+  },
+  {
     "id": "tech:ccb8a4dedee88f0e75b5fdfd20e94d2ca07b1cd6",
     "type": "technology",
     "date": "2026-12-21T18:39:20+00:00",
