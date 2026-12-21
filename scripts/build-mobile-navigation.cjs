@@ -33,7 +33,7 @@ module.exports=(html,relative)=>{
   return html
     .replace(/(<header\b[^>]*class="(?:top|event-header)"[^>]*>[\s\S]*?)(<\/header>)/,(_,header,close)=>header+'<div class="dfw-phone-actions">'+headerAction+menu+'</div>'+close)
     .replace(/<body\b([^>]*)>/,(_,attrs)=>'<body'+attrs+' data-phone-tabs>')
-    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20261221-organizers"><script defer src="/assets/mobile-navigation.js?v=20261221"></script></head>')
+    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20261221-sticky"><script defer src="/assets/mobile-navigation.js?v=20261221-sticky"></script></head>')
     .replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,original=>{
       // Preserve the desktop markup and credits. The mobile group contains those same shortcuts.
       const compact=original.replace(/(?:\s*·\s*)?<a\b[^>]*href="\/(?:events|search|how-it-works|changelog)(?:\.html|\/)?"[^>]*>[\s\S]*?<\/a>|(?:\s*·\s*)?<a\b[^>]*href="\/(?:blog|sponsored|about|feature-requests)\/"[^>]*>[\s\S]*?<\/a>/g,link=>'<span class="dfw-phone-footer-legacy">'+link+'</span>');
