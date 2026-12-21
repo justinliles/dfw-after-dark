@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:15ce8d71d4d12be18e3c1d71130314ea7b4923af",
+    "type": "technology",
+    "date": "2026-12-21T17:58:26+00:00",
+    "title": "Simplify DFW Daily navigation on phones (#14)",
+    "description": "Website files updated: app.js, assets/mobile-navigation.css, assets/mobile-navigation.js, changelog.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/15ce8d71d4d12be18e3c1d71130314ea7b4923af"
+  },
+  {
     "id": "tech:a87419a60cf2a5db055d4d755441f30b50bac982",
     "type": "technology",
     "date": "2026-12-21T16:50:18+00:00",
