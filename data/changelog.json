@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:ccb8a4dedee88f0e75b5fdfd20e94d2ca07b1cd6",
+    "type": "technology",
+    "date": "2026-12-21T18:39:20+00:00",
+    "title": "Make DFW organizer links easy to find on phones (#17)",
+    "description": "Website files updated: app.js, assets/mobile-navigation.css, changelog.html, how-it-works.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/ccb8a4dedee88f0e75b5fdfd20e94d2ca07b1cd6"
+  },
+  {
     "id": "tech:b1ad523bc701ce3fa29ffc813cbb368bbbf63d82",
     "type": "technology",
     "date": "2026-12-21T17:59:51+00:00",
