@@ -1,5 +1,85 @@
 [
   {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:frisco-library-dd-teens-2026-12-23",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "D&D for Teens",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://friscolibrary.bibliocommons.com/v2/events/6a5963487b79214226a916bd",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-21",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-22",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-23",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-24",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-25",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-26",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
+    "id": "added:29bb179c011c1537e5d5d90cdb1111cc6762f390:plano-assembly-park-holiday-lights-2026-12-27",
+    "type": "added",
+    "date": "2026-12-21T15:14:25+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/29bb179c011c1537e5d5d90cdb1111cc6762f390"
+  },
+  {
     "id": "added:f8c0a0050dda56ef5e1707dea0ced26874ee90af:addison-vitruvian-lights-2026-12-27",
     "type": "added",
     "date": "2026-12-21T15:08:43+00:00",
