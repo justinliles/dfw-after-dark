@@ -415,7 +415,13 @@
   function bind() {
     const ageSelect = $('familyAge');
     for (let age = 0; age <= 17; age++) ageSelect.add(new Option(age === 0 ? 'Under 1' : String(age),String(age)));
+    const phoneFilters=document.querySelector('.dfw-phone-audiences');
+    const phoneAll=$('phoneAudienceAll'), phonePets=$('phonePets'), phoneFamily=$('phoneFamily');
+    if(phoneFilters){phoneFilters.hidden=false;document.body.setAttribute('data-phone-filters','');}
     function filterFamily() {
+      phoneAll?.setAttribute('aria-pressed',String(!state.pets&&!state.family));
+      phonePets?.setAttribute('aria-pressed',String(state.pets));
+      phoneFamily?.setAttribute('aria-pressed',String(state.family));
       $('petsToggle')?.setAttribute('aria-pressed',String(state.pets));
       const active=state.pets === state.family ? '' : (state.pets ? 'pets' : 'family');
       document.querySelectorAll('.site-nav [data-audience-nav]').forEach(a=>{if(a.dataset.audienceNav===active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
@@ -430,6 +436,9 @@
       filterFamily(); syncLocation(); refreshListOnly();
     });
     $('petsToggle')?.addEventListener('click',()=>{state.pets=!state.pets; filterFamily(); syncLocation(); refreshListOnly();});
+    phonePets?.addEventListener('click',()=> $('petsToggle')?.click());
+    phoneFamily?.addEventListener('click',()=> $('familyToggle')?.click());
+    phoneAll?.addEventListener('click',()=>{state.pets=false;state.family=false;state.age='';filterFamily();syncLocation();refreshListOnly();});
     ageSelect.addEventListener('change', () => {
       state.age=ageSelect.value; state.family=true; filterFamily(); syncLocation(); refreshListOnly();
     });
