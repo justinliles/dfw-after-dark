@@ -1,5 +1,125 @@
 [
   {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:allen-art-of-giving-bazaar-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "The Art of Giving Holiday Bazaar",
+    "description": "Added to the upcoming events feed",
+    "area": "Allen",
+    "url": "https://allenartsalliance.org/events/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:allen-hue-heart-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Hue & Heart — Hearts United Showcase",
+    "description": "Added to the upcoming events feed",
+    "area": "Allen",
+    "url": "https://allenartsalliance.org/events/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:allen-kringles-corner-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Kringle’s Corner — Holiday Crafts",
+    "description": "Added to the upcoming events feed",
+    "area": "Allen",
+    "url": "https://allenartsalliance.org/events/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:allen-kringles-corner-2026-12-24",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Kringle’s Corner — Holiday Crafts",
+    "description": "Added to the upcoming events feed",
+    "area": "Allen",
+    "url": "https://allenartsalliance.org/events/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:arlington-150-stories-legacy-2026",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Arlington 150: Stories of a Legacy",
+    "description": "Added to the upcoming events feed",
+    "area": "Arlington",
+    "url": "https://arlingtonmuseum.org/arlington-150-stories-of-a-legacy",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:dallas-cedars-union-small-works-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Cedars Union Small Works Exhibition",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallas.culturalyst.com/events/6611",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:dallas-oak-cliff-free-guitar-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Free Guitar Lessons at Oak Cliff Cultural Center",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://dallas.culturalyst.com/events/3685?date=2026-12-22T18%3A45%3A00.000-06%3A00",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:frisco-a-feeling-called-home-2026",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "A Feeling Called Home",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.friscotexas.gov/1858/Art-Exhibitions",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:frisco-southwestern-watercolor-2026",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Frisco Gallery Signature Exhibition — Southwestern Watercolor Society",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.friscotexas.gov/1858/Art-Exhibitions",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:irving-candlelight-90s-hiphop-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Candlelight: 90s Hip-Hop on Strings",
+    "description": "Added to the upcoming events feed",
+    "area": "Irving",
+    "url": "https://feverup.com/m/572030",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:irving-candlelight-queen-abba-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Candlelight: Queen vs. ABBA",
+    "description": "Added to the upcoming events feed",
+    "area": "Irving",
+    "url": "https://feverup.com/m/349085",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
+    "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:richardson-champions-of-magic-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T23:41:13+00:00",
+    "title": "Young & Strange: Champions of Magic",
+    "description": "Added to the upcoming events feed",
+    "area": "Richardson",
+    "url": "https://www.eisemanncenter.com/event/?i=12401",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/deb78c68a08de270e3c2871969ab34e14b9de601"
+  },
+  {
     "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-cirque-musica-holiday-wonderland-2026-12-22",
     "type": "added",
     "date": "2026-12-22T21:55:00+00:00",
