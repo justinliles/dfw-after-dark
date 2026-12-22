@@ -79,6 +79,29 @@
     "endTBD": true
   },
   {
+    "id": "plano-st-andrew-stations-of-nativity-2026",
+    "title": "Stations of the Nativity",
+    "category": "Outdoors & Nature",
+    "start": "2026-11-29T00:00:00-06:00",
+    "end": "2026-12-31T23:59:00-06:00",
+    "venue": "St. Andrew Methodist Church — Hasley Chapel Patio",
+    "area": "Plano",
+    "address": "5801 W. Plano Pkwy, Plano, TX 75093",
+    "lat": null,
+    "lng": null,
+    "price": "Admission not posted; see organizer",
+    "url": "https://standrewmethodist.org/nativity/",
+    "description": "Self-guided audio walk of the Christmas story beginning on the Hasley Chapel patio. The organizer lists daily access dawn to dusk through December 31, with an online walking map.",
+    "featured": false,
+    "sourceUrl": "https://standrewmethodist.org/nativity/",
+    "sourceName": "St. Andrew Methodist Church",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "timeTBD": true,
+    "timeNote": "Hours: daily dawn to dusk",
+    "endTBD": true
+  },
+  {
     "id": "mckinney-millhouse-fragments-of-form-2026",
     "title": "Fragments of Form — Study in Geometrics",
     "category": "Art & Culture",
@@ -783,6 +806,27 @@
       "ageSource": "https://www.eisemanncenter.com/plan-your-visit",
       "admissionNote": "Every patron regardless of age must have a ticket."
     }
+  },
+  {
+    "id": "dallas-cirque-musica-holiday-wonderland-2026-12-22",
+    "title": "Cirque Musica: Holiday Wonderland",
+    "category": "Music & Jazz",
+    "start": "2026-12-22T19:30:00-06:00",
+    "end": "2026-12-22T23:59:00-06:00",
+    "venue": "Winspear Opera House",
+    "area": "Dallas",
+    "address": "2403 Flora St, Dallas, TX 75201",
+    "lat": 32.789885,
+    "lng": -96.797686,
+    "price": "See organizer for performance ticket price",
+    "url": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "description": "Circus artists and aerial performers take the stage to a holiday soundtrack. The organizer describes the production as suitable for the whole family; check age and ticket guidance before ordering.",
+    "featured": false,
+    "sourceUrl": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "sourceName": "AT&T Performing Arts Center",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true
   },
   {
     "id": "dallas-arboretum-day-2026-12-23",
@@ -1492,6 +1536,52 @@
     }
   },
   {
+    "id": "dallas-cirque-musica-holiday-wonderland-2026-12-23",
+    "title": "Cirque Musica: Holiday Wonderland",
+    "category": "Music & Jazz",
+    "start": "2026-12-23T19:30:00-06:00",
+    "end": "2026-12-23T23:59:00-06:00",
+    "venue": "Winspear Opera House",
+    "area": "Dallas",
+    "address": "2403 Flora St, Dallas, TX 75201",
+    "lat": 32.789885,
+    "lng": -96.797686,
+    "price": "See organizer for performance ticket price",
+    "url": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "description": "Circus artists and aerial performers take the stage to a holiday soundtrack. The organizer describes the production as suitable for the whole family; check age and ticket guidance before ordering.",
+    "featured": false,
+    "sourceUrl": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "sourceName": "AT&T Performing Arts Center",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true
+  },
+  {
+    "id": "frisco-bowl-liberty-new-mexico-2026-12-23",
+    "title": "2026 Frisco Bowl — Liberty vs. New Mexico",
+    "category": "Games & Play",
+    "start": "2026-12-23T20:00:00-06:00",
+    "end": "2026-12-23T23:59:00-06:00",
+    "venue": "Ford Center at The Star",
+    "area": "Frisco",
+    "address": "9 Cowboys Way, Frisco, TX 75034",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for seat pricing",
+    "url": "https://thefriscobowl.com/tickets/",
+    "description": "Liberty and New Mexico face off in the college football bowl game. Kickoff at 8 PM Central; all ages need a ticket. End time not published.",
+    "featured": false,
+    "sourceUrl": "https://thefriscobowl.com/tickets/",
+    "sourceName": "Frisco Bowl",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://thefriscobowl.com/tickets/",
+      "admissionNote": "All persons, regardless of age, need a ticket."
+    }
+  },
+  {
     "id": "dallas-arboretum-day-2026-12-24",
     "title": "Holiday at the Arboretum — Daytime",
     "category": "Markets & Festivals",
@@ -1854,6 +1944,27 @@
     "sourceName": "City of Grand Prairie"
   },
   {
+    "id": "plano-urban-seafood-feast-seven-fishes-2026-12-24",
+    "title": "Feast of Seven Fishes",
+    "category": "Art & Culture",
+    "start": "2026-12-24T18:00:00-06:00",
+    "end": "2026-12-24T23:59:00-06:00",
+    "venue": "Urban Seafood Company",
+    "area": "Plano",
+    "address": "1104 E. 14th St, Plano, TX 75074",
+    "lat": null,
+    "lng": null,
+    "price": "Ticket price: see organizer",
+    "url": "https://www.urbanseafoodcompany.com/event/feast-of-seven-fishes/",
+    "description": "A Christmas Eve seafood dinner celebrating the Italian-American Feast of Seven Fishes tradition. Tickets through the restaurant; check current availability and menu.",
+    "featured": false,
+    "sourceUrl": "https://www.urbanseafoodcompany.com/event/feast-of-seven-fishes/",
+    "sourceName": "Urban Seafood Company",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true
+  },
+  {
     "id": "plano-assembly-park-holiday-lights-2026-12-25",
     "title": "Holiday Lights at Assembly Park",
     "category": "Outdoors & Nature",
@@ -1994,6 +2105,34 @@
     "featured": false,
     "sourceUrl": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
     "sourceName": "City of Grand Prairie"
+  },
+  {
+    "id": "dallas-statler-winterproof-2026-12-26",
+    "title": "Winterproof at The Statler",
+    "category": "Art & Culture",
+    "start": "2026-12-26T00:00:00-06:00",
+    "end": "2026-12-26T23:59:00-06:00",
+    "venue": "Waterproof — The Statler",
+    "area": "Dallas",
+    "address": "1914 Commerce St, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "$200 prepaid private chalet for 1–8 guests; other options see venue",
+    "url": "https://www.waterproofdallas.com/happenings",
+    "description": "Seasonal rooftop lounge with skyline views, winter chalets, cocktails and a two-hour private package. Venue is 21+. Exact arrival times and availability depend on the reservation calendar; no walk-in availability promised.",
+    "featured": false,
+    "sourceUrl": "https://www.waterproofdallas.com/happenings",
+    "sourceName": "Waterproof at The Statler",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "ticketUrl": "https://www.opentable.com/r/lvi-the-statler-dallas/",
+    "timeTBD": true,
+    "timeNote": "Reservation times vary; see organizer",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.waterproofdallas.com/",
+      "minimumRequired": 21
+    }
   },
   {
     "id": "dallas-arboretum-day-2026-12-26",
@@ -2159,6 +2298,26 @@
     "sourceName": "ArtCentre of Plano"
   },
   {
+    "id": "dallas-crow-twisted-plaited-sculpted-2026-12-26",
+    "title": "Twisted, Plaited, Sculpted — Japanese Bamboo Art",
+    "category": "Art & Culture",
+    "start": "2026-12-26T11:00:00-06:00",
+    "end": "2026-12-26T17:00:00-06:00",
+    "venue": "Crow Museum of Asian Art — Dallas Arts District",
+    "area": "Dallas",
+    "address": "2010 Flora Street, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "Free",
+    "url": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "description": "A gallery exhibition of sculptural Japanese bamboo works, featuring artists from the Carl & Marilynn Thoma Foundation collection. The museum opens Dec 26–27; closed Dec 21–25 and Dec 28–Jan 1. Free admission; suggested donation and parking costs are separate.",
+    "featured": false,
+    "sourceUrl": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "sourceName": "Crow Museum of Asian Art",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile"
+  },
+  {
     "id": "grapevine-ipat-ornaments-2026-12-26",
     "title": "Make a Christmas Ornament at the Porcelain Museum",
     "category": "Art & Culture",
@@ -2249,6 +2408,31 @@
     "familyEvidence": {
       "sourceUrl": "https://texasballettheater.org/performance/the-nutcracker-2026/",
       "admissionNote": "Every attendee requires a ticket; check age guidance with organizer."
+    }
+  },
+  {
+    "id": "plano-jingle-mingle-open-mic-2026-12-26",
+    "title": "Jingle & Mingle Open Mic",
+    "category": "Games & Play",
+    "start": "2026-12-26T15:00:00-06:00",
+    "end": "2026-12-26T23:59:00-06:00",
+    "venue": "Mic Drop Comedy Plano",
+    "area": "Plano",
+    "address": "7301 Lone Star Dr Suite A-110, Plano, TX 75024",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for ticket price",
+    "url": "https://www.micdropcomedyplano.com/shows/396465",
+    "description": "Holiday comedy open mic with short sets and an ugly-sweater contest. Doors at 2 PM. Venue requires attendees to be 21 or older.",
+    "featured": false,
+    "sourceUrl": "https://www.micdropcomedyplano.com/shows/396465",
+    "sourceName": "Mic Drop Comedy Plano",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.micdropcomedyplano.com/shows/396465",
+      "minimumRequired": 21
     }
   },
   {
@@ -2488,6 +2672,27 @@
     }
   },
   {
+    "id": "dallas-love-actually-in-concert-2026-12-26",
+    "title": "Love Actually in Concert",
+    "category": "Movies & Theatre",
+    "start": "2026-12-26T19:30:00-06:00",
+    "end": "2026-12-26T23:59:00-06:00",
+    "venue": "Winspear Opera House",
+    "area": "Dallas",
+    "address": "2403 Flora St, Dallas, TX 75201",
+    "lat": 32.789885,
+    "lng": -96.797686,
+    "price": "See organizer for ticket price",
+    "url": "https://attpac.org/event/love-actually-in-concert",
+    "description": "The holiday romantic comedy is screened in full while a live orchestra performs the score. Check program and ticket details; film includes mature content.",
+    "featured": false,
+    "sourceUrl": "https://attpac.org/event/love-actually-in-concert",
+    "sourceName": "AT&T Performing Arts Center",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "endTBD": true
+  },
+  {
     "id": "fort-worth-tbt-nutcracker-2026-12-26-2000",
     "title": "The Nutcracker — Texas Ballet Theater",
     "category": "Art & Culture",
@@ -2507,6 +2712,34 @@
     "familyEvidence": {
       "sourceUrl": "https://texasballettheater.org/performance/the-nutcracker-2026/",
       "admissionNote": "Every attendee requires a ticket; check age guidance with organizer."
+    }
+  },
+  {
+    "id": "dallas-statler-winterproof-2026-12-27",
+    "title": "Winterproof at The Statler",
+    "category": "Art & Culture",
+    "start": "2026-12-27T00:00:00-06:00",
+    "end": "2026-12-27T23:59:00-06:00",
+    "venue": "Waterproof — The Statler",
+    "area": "Dallas",
+    "address": "1914 Commerce St, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "$200 prepaid private chalet for 1–8 guests; other options see venue",
+    "url": "https://www.waterproofdallas.com/happenings",
+    "description": "Seasonal rooftop lounge with skyline views, winter chalets, cocktails and a two-hour private package. Venue is 21+. Exact arrival times and availability depend on the reservation calendar; no walk-in availability promised.",
+    "featured": false,
+    "sourceUrl": "https://www.waterproofdallas.com/happenings",
+    "sourceName": "Waterproof at The Statler",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile",
+    "ticketUrl": "https://www.opentable.com/r/lvi-the-statler-dallas/",
+    "timeTBD": true,
+    "timeNote": "Reservation times vary; see organizer",
+    "endTBD": true,
+    "familyEvidence": {
+      "ageSource": "https://www.waterproofdallas.com/",
+      "minimumRequired": 21
     }
   },
   {
@@ -2570,6 +2803,26 @@
       "allowed": true,
       "sourceUrl": "https://dallasfarmersmarket.org/visit/plan-a-visit/"
     }
+  },
+  {
+    "id": "dallas-crow-twisted-plaited-sculpted-2026-12-27",
+    "title": "Twisted, Plaited, Sculpted — Japanese Bamboo Art",
+    "category": "Art & Culture",
+    "start": "2026-12-27T11:00:00-06:00",
+    "end": "2026-12-27T17:00:00-06:00",
+    "venue": "Crow Museum of Asian Art — Dallas Arts District",
+    "area": "Dallas",
+    "address": "2010 Flora Street, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "Free",
+    "url": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "description": "A gallery exhibition of sculptural Japanese bamboo works, featuring artists from the Carl & Marilynn Thoma Foundation collection. The museum opens Dec 26–27; closed Dec 21–25 and Dec 28–Jan 1. Free admission; suggested donation and parking costs are separate.",
+    "featured": false,
+    "sourceUrl": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "sourceName": "Crow Museum of Asian Art",
+    "discoveryUrl": "https://www.localprofile.com/amp/things-to-do/top-10-things-to-do-this-week-in-plano-frisco-and-beyond-13147658",
+    "discoveryPublisher": "Local Profile"
   },
   {
     "id": "dallas-northpark-trains-2026-12-27",
