@@ -1,5 +1,115 @@
 [
   {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-cirque-musica-holiday-wonderland-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Cirque Musica: Holiday Wonderland",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-cirque-musica-holiday-wonderland-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Cirque Musica: Holiday Wonderland",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://attpac.org/event/cirque-musica-holiday-wonderland-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-crow-twisted-plaited-sculpted-2026-12-26",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Twisted, Plaited, Sculpted — Japanese Bamboo Art",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-crow-twisted-plaited-sculpted-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Twisted, Plaited, Sculpted — Japanese Bamboo Art",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://crowmuseum.org/exhibition/twisted-plaited-sculpted-collection-of-the-carl-marilynn-thoma-foundation/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-love-actually-in-concert-2026-12-26",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Love Actually in Concert",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://attpac.org/event/love-actually-in-concert",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-statler-winterproof-2026-12-26",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Winterproof at The Statler",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.waterproofdallas.com/happenings",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:dallas-statler-winterproof-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Winterproof at The Statler",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.waterproofdallas.com/happenings",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:frisco-bowl-liberty-new-mexico-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "2026 Frisco Bowl — Liberty vs. New Mexico",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://thefriscobowl.com/tickets/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:plano-jingle-mingle-open-mic-2026-12-26",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Jingle & Mingle Open Mic",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.micdropcomedyplano.com/shows/396465",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:plano-st-andrew-stations-of-nativity-2026",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Stations of the Nativity",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://standrewmethodist.org/nativity/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
+    "id": "added:2c0556bd8b61ea93457a278baac59e99b5360c61:plano-urban-seafood-feast-seven-fishes-2026-12-24",
+    "type": "added",
+    "date": "2026-12-22T21:55:00+00:00",
+    "title": "Feast of Seven Fishes",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.urbanseafoodcompany.com/event/feast-of-seven-fishes/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/2c0556bd8b61ea93457a278baac59e99b5360c61"
+  },
+  {
     "id": "added:e7d43b76526d4a82d118642f1320f1fe958601b9:fort-worth-cowboy-santa-2026-12-22",
     "type": "added",
     "date": "2026-12-22T15:40:11+00:00",
