@@ -1327,5 +1327,80 @@
         "url": "https://dfwdaily.midnightmeta.dev/saved.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-22-make-something-porcelain-and-paper",
+    "date": "2026-12-22",
+    "series": "Make Something",
+    "title": "Porcelain, Paper and a Tiny Railway: Make a Memory This Christmas Week",
+    "description": "Three ways to explore small-scale creativity, from Grapevine porcelain to NorthPark miniatures and a weekend market craft.",
+    "topics": [
+      "Grapevine",
+      "porcelain art",
+      "Dallas Farmers Market",
+      "NorthPark",
+      "Christmas crafts",
+      "miniature trains",
+      "Plano",
+      "family activities"
+    ],
+    "sections": [
+      {
+        "heading": "Make a keepsake in Grapevine",
+        "paragraphs": [
+          "The IPAT Museum of Porcelain Art at 204 East Franklin Street offers a $10 take-home ornament or a $15 kiln-fired option that requires a later pickup. Supplies are limited. Christmas hours on December 22 and 23 are 10 AM–3 PM; the museum closes December 24–25 and reopens December 26. Check the museum before leaving. For other local art ideas, our 25 Things to Do in DFW That Aren't Dinner and a Movie guide includes ceramic studios and independent galleries."
+        ]
+      },
+      {
+        "heading": "Look closely at a miniature world",
+        "paragraphs": [
+          "The Trains at NorthPark is a model railway exhibition benefiting Ronald McDonald House Dallas. It runs through January 3, with adult admission $13, children ages 2–13 $11, seniors 65+ $8, and under two free. Christmas Eve closes at 4 PM and Christmas Day is closed. Observe how small buildings, tracks and scenery combine into a miniature landscape, then take those ideas home to sketch a scene of your own."
+        ]
+      },
+      {
+        "heading": "Make the weekend your own",
+        "paragraphs": [
+          "Dallas Farmers Market advertises a New Year's pom-pom craft and live music on December 26 and 27. Check the program for times. Leashed dogs may visit The Shed and designated outdoor areas, not the indoor food hall. Use the Out & About DFW event directory to compare dated activities, Mood Finder for ideas, and Saved Plans to keep a shortlist. This is AI-assisted editorial research, not a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "IPAT Museum Christmas program",
+        "url": "https://www.ipatinc.org/christmas"
+      },
+      {
+        "name": "NorthPark Center trains exhibition",
+        "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/"
+      },
+      {
+        "name": "Trains at NorthPark official tickets",
+        "url": "https://trainsatnorthpark.ticketspice.com/trains-at-northpark"
+      },
+      {
+        "name": "Dallas Farmers Market weekend program",
+        "url": "https://dallasfarmersmarket.org/event/things-to-do-in-dallas-after-christmas/2026-12-27/"
+      },
+      {
+        "name": "Dallas Farmers Market visitor rules",
+        "url": "https://dallasfarmersmarket.org/visit/plan-a-visit/"
+      },
+      {
+        "name": "25 Things to Do in DFW That Aren't Dinner and a Movie",
+        "url": "https://dfwdaily.midnightmeta.dev/blog/25-things-to-do-dfw/"
+      },
+      {
+        "name": "Out & About DFW event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      },
+      {
+        "name": "Mood Finder",
+        "url": "https://dfwdaily.midnightmeta.dev/mood.html"
+      },
+      {
+        "name": "Saved Plans",
+        "url": "https://dfwdaily.midnightmeta.dev/saved.html"
+      }
+    ]
   }
 ]
