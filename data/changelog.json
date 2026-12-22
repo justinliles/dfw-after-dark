@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:7ed1ab14b478c9f4a9b58b024f2b699a9b4ef9ae",
+    "type": "technology",
+    "date": "2026-12-22T23:42:03+00:00",
+    "title": "Document Local Profile and 26 arts calendar discovery sources",
+    "description": "Website files updated: how-it-works.html",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/7ed1ab14b478c9f4a9b58b024f2b699a9b4ef9ae"
+  },
+  {
     "id": "technology:publisher-arts-calendar-rotation-2026-12-22",
     "type": "technology",
     "date": "2026-12-22T23:41:32.325Z",
