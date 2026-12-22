@@ -9,6 +9,8 @@ import subprocess
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 EVENTS = "data/events.json"
 CHANGELOG = "data/changelog.json"
+SITEFILES = {"index.html", "styles.css", "app.js", "changelog.html", "changelog.js",
+             "how-it-works.html", "mood.html", "mood.js", "netlify.toml"}
 DESCRIPTIONS = {
     "added": "Added to the upcoming events feed",
     "removed": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
@@ -59,6 +61,25 @@ def confirmed_prepared_ids(prior, latest, before_log, after_log, base):
     return confirmed
 
 
+def tech_paths(files):
+    return sorted(x for x in files if x in SITEFILES or x.startswith(("assets/", "vendor/", "fonts/")))
+
+
+def confirmed_prepared_technology(before_log, after_log, base, paths):
+    old, new = by_id(before_log), by_id(after_log)
+    key = f"batch-tech:{base}"
+    candidate = new.get(key)
+    if not candidate or key in old:
+        return False
+    try:
+        stamp = dt.datetime.fromisoformat(candidate["date"].replace("Z", "+00:00"))
+    except (KeyError, TypeError, ValueError):
+        return False
+    return (stamp.tzinfo is not None and candidate.get("type") == "technology"
+            and candidate.get("baselineCommit") == base and candidate.get("changedPaths") == sorted(paths)
+            and bool(candidate.get("title")) and bool(candidate.get("description")))
+
+
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
@@ -70,7 +91,11 @@ def read_revision(ref, path):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--base", required=True, help="Exact current production-main parent commit")
+    parser.add_argument("--technology-title")
+    parser.add_argument("--technology-description")
     args = parser.parse_args()
+    if bool(args.technology_title) != bool(args.technology_description):
+        raise SystemExit("Supply both technology title and description for a meaningful release note.")
     base = git("rev-parse", args.base)
     if base != git("rev-parse", "HEAD"):
         raise SystemExit("Base must be the current checkout HEAD; rebase/recalculate after concurrent changes.")
@@ -92,6 +117,18 @@ def main():
         earlier = existing.get(e["id"])
         if earlier and same_change(e, earlier):
             e["date"] = earlier["date"]
+    paths = tech_paths(git("diff", "--name-only", base).splitlines())
+    if args.technology_title:
+        key = f"batch-tech:{base}"
+        preserved = [e for e in preserved if e["id"] != key]
+        prepared = dict(id=key, type="technology", date=stamp, title=args.technology_title,
+                        description=args.technology_description, baselineCommit=base, changedPaths=paths)
+        earlier = existing.get(key)
+        if earlier and all(earlier.get(k) == prepared[k] for k in ("title", "description", "baselineCommit", "changedPaths")):
+            prepared["date"] = earlier["date"]
+        preserved.insert(0, prepared)
+    elif paths:
+        raise SystemExit("Meaningful site code changes need a technology title and description in this same commit.")
     final = expected + preserved
     by_id(final)
     assert len(confirmed_prepared_ids(old, new, history, final, base)) == len(expected)

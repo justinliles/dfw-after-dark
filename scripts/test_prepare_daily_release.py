@@ -1,5 +1,5 @@
 import unittest
-from prepare_daily_release import event_changes, confirmed_prepared_ids, by_id
+from prepare_daily_release import event_changes, confirmed_prepared_ids, confirmed_prepared_technology, tech_paths, by_id
 
 BASE = "a" * 40
 STAMP = "2026-12-23T15:00:00+00:00"
@@ -27,6 +27,14 @@ class PrepareTests(unittest.TestCase):
         bad = dict(rows[0], date="unknown")
         self.assertEqual(confirmed_prepared_ids([A],[B],HISTORY,[bad]+HISTORY,BASE),set())
         self.assertEqual(confirmed_prepared_ids([A],[B],HISTORY,rows+HISTORY,"b"*40),set())
+
+    def test_exact_technology_and_missing_paths(self):
+        paths = tech_paths(["styles.css", "data/events.json", "index.html"])
+        row = dict(id=f"batch-tech:{BASE}",type="technology",date=STAMP,title="Footer update",
+                   description="New credit outline",baselineCommit=BASE,changedPaths=paths)
+        self.assertTrue(confirmed_prepared_technology(HISTORY,[row]+HISTORY,BASE,paths))
+        self.assertFalse(confirmed_prepared_technology(HISTORY,[row]+HISTORY,BASE,["styles.css"]))
+        self.assertFalse(confirmed_prepared_technology([row]+HISTORY,[row]+HISTORY,BASE,paths))
 
     def test_retained_unchanged_and_duplicates_refused(self):
         self.assertEqual(event_changes([A], [dict(A,title="Edited")], BASE, STAMP),[])

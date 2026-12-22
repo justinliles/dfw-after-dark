@@ -64,17 +64,24 @@ jobs:
           # A daily batch already contains the verified event diff. Only skip
           # individual fallback rows when the exact before/after record matches.
           prepared=set()
-          if 'data/events.json' in files and 'data/changelog.json' in files:
+          prepared_tech=False
+          tech=[]
+          if 'data/changelog.json' in files:
               import sys
               sys.path.insert(0,'scripts')
-              from prepare_daily_release import confirmed_prepared_ids
+              from prepare_daily_release import confirmed_prepared_ids, confirmed_prepared_technology, tech_paths
               prior_log=git('show',f'{before}:data/changelog.json')
               after_log=git('show',f'{after}:data/changelog.json')
               if prior_log.returncode==0 and after_log.returncode==0:
                   try:
-                      prepared=confirmed_prepared_ids(previous,current,json.loads(prior_log.stdout),json.loads(after_log.stdout),before)
+                      old_log=json.loads(prior_log.stdout)
+                      new_log=json.loads(after_log.stdout)
+                      if 'data/events.json' in files:
+                          prepared=confirmed_prepared_ids(previous,current,old_log,new_log,before)
+                      prepared_tech=confirmed_prepared_technology(old_log,new_log,before,tech_paths(files))
                   except (ValueError,TypeError,KeyError):
                       prepared=set()
+                      prepared_tech=False
               print(f'Exact prepared event change records: {len(prepared)}')
           date=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
           updates=[]
@@ -93,7 +100,7 @@ jobs:
                   updates.append(dict(id=f'removed:{after}:{key}',type='removed',date=date,title=e.get('title','Unnamed event'),description='Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.',area=e.get('area'),url=e.get('url'),commitUrl=f'https://github.com/justinliles/dfw-after-dark/commit/{after}'))
           sitefiles={'index.html','styles.css','app.js','changelog.html','changelog.js','how-it-works.html','mood.html','mood.js','netlify.toml'}
           tech=sorted(x for x in files if x in sitefiles or x.startswith(('assets/','vendor/','fonts/')))
-          if tech:
+          if tech and not prepared_tech:
               subject=git('show','-s','--format=%s',after).stdout.strip() or 'Website update'
               updates.append(dict(id=f'tech:{after}',type='technology',date=date,title=subject[:120],description='Website files updated: '+', '.join(tech[:12])+(' and more' if len(tech)>12 else ''),commitUrl=f'https://github.com/justinliles/dfw-after-dark/commit/{after}'))
           seen={x.get('id') for x in rows if isinstance(x,dict)}
