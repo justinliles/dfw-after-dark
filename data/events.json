@@ -288,6 +288,32 @@
     }
   },
   {
+    "id": "fort-worth-cowboy-santa-2026-12-22",
+    "title": "Photos with Cowboy Santa",
+    "category": "Markets & Festivals",
+    "start": "2026-12-22T11:00:00-06:00",
+    "end": "2026-12-22T19:00:00-06:00",
+    "venue": "Cowboy Santa’s Workshop, Fort Worth Stockyards",
+    "area": "Fort Worth",
+    "address": "130 E Exchange Ave, Fort Worth, TX 76164",
+    "lat": null,
+    "lng": null,
+    "price": "Photo package pricing: see organizer",
+    "url": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "description": "Walk-in holiday portraits for families and pets at the RFD-TV Lawn workshop. Storytime with Mrs. Claus is also advertised; check times. Follow the Stockyards' leash rules in common areas.",
+    "featured": false,
+    "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "sourceName": "Fort Worth Stockyards",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/"
+    },
+    "familyEvidence": {
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+      "audienceLabel": "Families with children"
+    }
+  },
+  {
     "id": "grapevine-palace-animated-double-feature-2026-12-22",
     "title": "A Charlie Brown Christmas & Frosty the Snowman",
     "category": "Movies & Theatre",
@@ -925,6 +951,32 @@
     }
   },
   {
+    "id": "fort-worth-cowboy-santa-2026-12-23",
+    "title": "Photos with Cowboy Santa",
+    "category": "Markets & Festivals",
+    "start": "2026-12-23T11:00:00-06:00",
+    "end": "2026-12-23T19:00:00-06:00",
+    "venue": "Cowboy Santa’s Workshop, Fort Worth Stockyards",
+    "area": "Fort Worth",
+    "address": "130 E Exchange Ave, Fort Worth, TX 76164",
+    "lat": null,
+    "lng": null,
+    "price": "Photo package pricing: see organizer",
+    "url": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "description": "Walk-in holiday portraits for families and pets at the RFD-TV Lawn workshop. Storytime with Mrs. Claus is also advertised; check times. Follow the Stockyards' leash rules in common areas.",
+    "featured": false,
+    "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "sourceName": "Fort Worth Stockyards",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/"
+    },
+    "familyEvidence": {
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+      "audienceLabel": "Families with children"
+    }
+  },
+  {
     "id": "grapevine-home-alone-2026-12-23",
     "title": "Home Alone (1990)",
     "category": "Movies & Theatre",
@@ -1539,6 +1591,32 @@
     "featured": false,
     "sourceUrl": "https://www.hsnt.org/event-details/petco-presidio-adoption-event-2026-12-24-10-00",
     "sourceName": "Humane Society of North Texas"
+  },
+  {
+    "id": "fort-worth-cowboy-santa-2026-12-24",
+    "title": "Photos with Cowboy Santa",
+    "category": "Markets & Festivals",
+    "start": "2026-12-24T11:00:00-06:00",
+    "end": "2026-12-24T16:00:00-06:00",
+    "venue": "Cowboy Santa’s Workshop, Fort Worth Stockyards",
+    "area": "Fort Worth",
+    "address": "130 E Exchange Ave, Fort Worth, TX 76164",
+    "lat": null,
+    "lng": null,
+    "price": "Photo package pricing: see organizer",
+    "url": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "description": "Walk-in holiday portraits for families and pets at the RFD-TV Lawn workshop. Storytime with Mrs. Claus is also advertised; check times. Follow the Stockyards' leash rules in common areas.",
+    "featured": false,
+    "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+    "sourceName": "Fort Worth Stockyards",
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/"
+    },
+    "familyEvidence": {
+      "sourceUrl": "https://fortworthstockyards.com/events/photos-with-cowboy-santa-5/",
+      "audienceLabel": "Families with children"
+    }
   },
   {
     "id": "plano-santa-clause-hallidays-2026-12-24",
