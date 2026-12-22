@@ -1,5 +1,425 @@
 [
   {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:addison-vitruvian-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Added to the upcoming events feed",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-arboretum-day-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-arboretum-night-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-23",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-24",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-26",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-27",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-northpark-trains-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Trains at NorthPark",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://northparkcenter.com/holiday/the-trains-at-northpark/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-perot-winter-discovery-camp-week2-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Winter Discovery Camp — STEAM into the New Year",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://ticketing.perotmuseum.org/events/01a00760-2bbf-3c68-ed6c-7d2eb5a3ee22",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:dallas-zoo-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Dallas Zoo Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallaszoo.com/event/lights/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:frisco-light-park-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Light Park — Drive-through Holiday Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.thelightpark.com/locations/frisco-texas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:frisco-square-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Christmas in the Square — Lights & Music",
+    "description": "Added to the upcoming events feed",
+    "area": "Frisco",
+    "url": "https://www.friscosquare.com/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:grand-prairie-prairie-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Prairie Lights",
+    "description": "Added to the upcoming events feed",
+    "area": "Grand Prairie",
+    "url": "https://prairielights.org/hours-pricing/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:mckinney-heard-dinosaurs-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Added to the upcoming events feed",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:mesquite-light-park-dog-friendly-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Light Park – Dog-Friendly Drive-Through",
+    "description": "Added to the upcoming events feed",
+    "area": "Mesquite",
+    "url": "https://www.thelightpark.com/locations/mesquite-texas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:plano-assembly-park-holiday-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:plano-farmstead-lights-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Lights on the Farmstead",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:plano-grinch-hallidays-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Grinch Themed Hall-idays",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/the-grinch-themed-hall-idays-at-legacy-hall/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:plano-holiday-movies-trivia-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday Movies Trivia Night",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/holiday-movies-trivia-night/?date=12%2F22-7%3A00pm",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "added:dbe70996b52d75c298c4b1232de6829472908981:plano-santa-clause-hallidays-2026-12-24",
+    "type": "added",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Santa Clause Themed Hall-idays",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/the-santa-clause-themed-hall-idays-at-legacy-hall/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:addison-vitruvian-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Vitruvian Lights — Evening Walk",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Addison",
+    "url": "https://visitaddison.com/events/vitruvian-park/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-arboretum-day-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday at the Arboretum — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-arboretum-night-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday at the Arboretum — Evening",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-degolyer-house-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-phantom-opera-2026-12-21-1930",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Phantom of the Opera",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://broadwaydallas.org/shows/phantom-of-the-opera/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-spca-northpark-pet-adoption-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "SPCA Holiday Pet Adoption Pavilion",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://spca.org/event/home-for-the-holidays-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:dallas-zoo-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Dallas Zoo Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Dallas",
+    "url": "https://www.dallaszoo.com/event/lights/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:fort-worth-tbt-nutcracker-2026-12-21-1400",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Nutcracker — Texas Ballet Theater",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:fort-worth-tbt-nutcracker-2026-12-21-1900",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Nutcracker — Texas Ballet Theater",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Fort Worth",
+    "url": "https://texasballettheater.org/performance/the-nutcracker-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:frisco-light-park-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Light Park — Drive-through Holiday Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Frisco",
+    "url": "https://www.thelightpark.com/locations/frisco-texas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:frisco-square-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Christmas in the Square — Lights & Music",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Frisco",
+    "url": "https://www.friscosquare.com/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:grand-prairie-prairie-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Prairie Lights",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grand Prairie",
+    "url": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:grapevine-palace-wonderful-life-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "It’s a Wonderful Life (1946)",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Grapevine",
+    "url": "https://www.grapevinetexasusa.com/event/it%E2%80%99s-a-wonderful-life-%281946%29/42084/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:mckinney-heard-dinosaurs-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Dinosaurs Live!",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "McKinney",
+    "url": "https://www.heardmuseum.org/dinosaurs-live/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:mesquite-light-park-dog-friendly-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "The Light Park – Dog-Friendly Drive-Through",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Mesquite",
+    "url": "https://www.thelightpark.com/locations/mesquite-texas",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-assembly-park-holiday-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Holiday Lights at Assembly Park",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-christmas-party-llama-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Family Day: Christmas Party Llama",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4437171/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-farmstead-lights-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Lights on the Farmstead — Ugly Sweater Night with Grinch",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-legacy-elf-2026-12-21",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Elf-themed Hall-idays",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://legacyfoodhall.com/event/elf-themed-hall-idays-at-legacy-hall/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-pso-sleigh-2026-12-21-1400",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Let's Go by Sleigh, Train, and Star",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://planosymphony.org/family-series/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
+    "id": "removed:dbe70996b52d75c298c4b1232de6829472908981:plano-pso-sleigh-2026-12-21-1530",
+    "type": "removed",
+    "date": "2026-12-22T15:31:41+00:00",
+    "title": "Let's Go by Sleigh, Train, and Star",
+    "description": "Removed from the rolling event feed; may have expired or been rescheduled. Not a cancellation notice.",
+    "area": "Plano",
+    "url": "https://planosymphony.org/family-series/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/dbe70996b52d75c298c4b1232de6829472908981"
+  },
+  {
     "id": "tech:2d4ab842274b88dc8bdd1d642a6fc16139d25ed2",
     "type": "technology",
     "date": "2026-12-21T19:24:46+00:00",
