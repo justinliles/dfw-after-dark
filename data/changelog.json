@@ -1,5 +1,21 @@
 [
   {
+    "id": "technology:publisher-arts-calendar-rotation-2026-12-22",
+    "type": "technology",
+    "date": "2026-12-22T23:41:32.325Z",
+    "title": "Expanded discovery: 26 arts and cultural calendars",
+    "description": "Added Garland Arts and 25 more civic arts, community theater and venue calendars to the scheduled discovery rotation. Sources include Eisemann Center, Irving Arts Center, Grapevine Palace Arts Center, Allen Arts Alliance, Mesquite Arts Center, Frisco Discovery Center, Heard-Craig Center, North Texas Performing Arts, Lewisville Grand, Greater Denton Arts Council, Theatre Denton, Artists Enclave, Sherman Community Players, Plano Arts & Events, ArtsInRichardson, Waxahachie Community Theatre, Theatre Off The Square, Dallas Office of Arts and Culture, Bath House, Latino and Oak Cliff cultural centers, Arts Fifth Avenue, Bass Performance Hall, Theatre Arlington and Arlington Museum of Art. The first rotating daily run is scheduled for Dec. 23; the Dec. 22 verification found 12 new listings for the rolling week. Check organizer dates, public access, holiday closures and ticket terms; failed sources are retried and future dates revisited when in range.",
+    "url": "https://www.garlandarts.com/173/Events"
+  },
+  {
+    "id": "technology:publisher-local-profile-2026-12-22",
+    "type": "technology",
+    "date": "2026-12-22T23:41:32.325Z",
+    "title": "New discovery publisher: Local Profile",
+    "description": "Added Local Profile’s Things to Do coverage to the discovery process. The Dec. 22 supplemental check recovered 11 organizer-verified listings. When the standard page is unavailable, consult its public AMP edition and confirm event details against the original organizer or ticket listing before publishing.",
+    "url": "https://www.localprofile.com/things-to-do"
+  },
+  {
     "id": "added:deb78c68a08de270e3c2871969ab34e14b9de601:allen-art-of-giving-bazaar-2026-12-23",
     "type": "added",
     "date": "2026-12-22T23:41:13+00:00",
