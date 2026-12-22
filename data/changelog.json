@@ -1,5 +1,35 @@
 [
   {
+    "id": "added:8f4a81fdcb2dc670ce108225bcb53f254a642fbd:dallas-degolyer-house-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:38:34+00:00",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "description": "Added to the upcoming events feed",
+    "area": "Dallas",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/8f4a81fdcb2dc670ce108225bcb53f254a642fbd"
+  },
+  {
+    "id": "added:8f4a81fdcb2dc670ce108225bcb53f254a642fbd:plano-neon-christmas-2026-12-22",
+    "type": "added",
+    "date": "2026-12-22T15:38:34+00:00",
+    "title": "Family Fun Day — Neon Christmas",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4421176/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/8f4a81fdcb2dc670ce108225bcb53f254a642fbd"
+  },
+  {
+    "id": "added:8f4a81fdcb2dc670ce108225bcb53f254a642fbd:plano-winter-squishy-2026-12-28",
+    "type": "added",
+    "date": "2026-12-22T15:38:34+00:00",
+    "title": "Family Fun Day — Create Your Own Winter Squishy",
+    "description": "Added to the upcoming events feed",
+    "area": "Plano",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4421177/",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/8f4a81fdcb2dc670ce108225bcb53f254a642fbd"
+  },
+  {
     "id": "added:dbe70996b52d75c298c4b1232de6829472908981:addison-vitruvian-lights-2026-12-28",
     "type": "added",
     "date": "2026-12-22T15:31:41+00:00",
