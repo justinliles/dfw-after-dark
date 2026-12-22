@@ -347,6 +347,31 @@
     "sourceName": "SPCA of Texas"
   },
   {
+    "id": "plano-neon-christmas-2026-12-22",
+    "title": "Family Fun Day — Neon Christmas",
+    "category": "Art & Culture",
+    "start": "2026-12-22T13:00:00-06:00",
+    "end": "2026-12-22T14:30:00-06:00",
+    "venue": "Painting with a Twist",
+    "area": "Plano",
+    "address": "1713 Preston Rd Suite B, Plano, TX 75093",
+    "lat": 33.023319,
+    "lng": -96.795252,
+    "price": "$35 base price",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4421176/",
+    "description": "Choose a festive character and paint your own canvas. Alcohol-free session; ages 6+ recommended, organizer also states minimum age 5 and requires parent/guardian for under 12. No drop-offs.",
+    "featured": false,
+    "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4421176/",
+    "sourceName": "Painting with a Twist",
+    "familyEvidence": {
+      "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4421176/",
+      "ageSource": "https://www.paintingwithatwist.com/studio/plano/event/4421176/",
+      "audienceMin": 6,
+      "audienceLabel": "Ages 6+ recommended",
+      "admissionNote": "Organizer also states minimum age 5, while its age policy says 6+. Confirm age-five admission with the studio; under 12 accompanied."
+    }
+  },
+  {
     "id": "grapevine-handmade-christmas-2026-12-22-1330",
     "title": "A Handmade Christmas at Nash Farm",
     "category": "Art & Culture",
@@ -2977,6 +3002,49 @@
     },
     "sourceName": "Heard Museum",
     "sourceUrl": "https://www.heardmuseum.org/dinosaurs-live/"
+  },
+  {
+    "id": "dallas-degolyer-house-2026-12-28",
+    "title": "Holiday at the DeGolyer House — Daytime",
+    "category": "Art & Culture",
+    "start": "2026-12-28T10:00:00-06:00",
+    "end": "2026-12-28T14:00:00-06:00",
+    "venue": "Dallas Arboretum and Botanical Garden",
+    "area": "Dallas",
+    "address": "8525 Garland Road, Dallas, TX 75218",
+    "lat": 32.821691,
+    "lng": -96.71624,
+    "price": "Garden daytime admission; see organizer",
+    "url": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "sourceUrl": "https://www.dallasarboretum.org/event/holiday-at-the-degolyer-house/",
+    "sourceName": "Dallas Arboretum",
+    "description": "Historic mansion rooms decorated with themes inspired by artists.",
+    "featured": false
+  },
+  {
+    "id": "plano-winter-squishy-2026-12-28",
+    "title": "Family Fun Day — Create Your Own Winter Squishy",
+    "category": "Art & Culture",
+    "start": "2026-12-28T13:00:00-06:00",
+    "end": "2026-12-28T14:30:00-06:00",
+    "venue": "Painting with a Twist",
+    "area": "Plano",
+    "address": "1713 Preston Rd Suite B, Plano, TX 75093",
+    "lat": 33.023319,
+    "lng": -96.795252,
+    "price": "$35 base price",
+    "url": "https://www.paintingwithatwist.com/studio/plano/event/4421177/",
+    "description": "Create a winter-themed character painting. Alcohol-free session; ages 6+ recommended, organizer also states minimum age 5 and requires parent/guardian for under 12. No drop-offs.",
+    "featured": false,
+    "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4421177/",
+    "sourceName": "Painting with a Twist",
+    "familyEvidence": {
+      "sourceUrl": "https://www.paintingwithatwist.com/studio/plano/event/4421177/",
+      "ageSource": "https://www.paintingwithatwist.com/studio/plano/event/4421177/",
+      "audienceMin": 6,
+      "audienceLabel": "Ages 6+ recommended",
+      "admissionNote": "Organizer also states minimum age 5, while its age policy says 6+. Confirm age-five admission with the studio; under 12 accompanied."
+    }
   },
   {
     "id": "plano-assembly-park-holiday-lights-2026-12-28",
