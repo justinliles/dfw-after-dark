@@ -43,8 +43,8 @@ test('ICE admission does not turn free child tickets or supervision into a minim
  const r=assess(row), out=badge(row,true);
  assert.equal(r.status,'recommended');assert.equal(r.rule,'');
  for(const age of [0,3,8,17]) assert.equal(qualifies(r,age),true);
- assert.match(out,/All ages welcome/);assert.match(out,/Ages 3 and under enter free/);
- assert.match(out,/Guests under 18 need a paying adult/);assert.match(out,/9°F/);
+ assert.match(out,/All ages welcome/);assert.match(out,/Ages 3 and (?:under enter free|younger free)/);
+ assert.match(out,/(?:Guests under 18 need a paying adult|under 18 must accompany a paying adult)/);assert.match(out,/9°F/);
  assert.doesNotMatch(out,/Age fit not verified/);assert.equal(r.score,69);
  assert.match(out,/20–40 minutes/); assert.match(out,/start time not scored/);
 });

@@ -1402,5 +1402,60 @@
         "url": "https://dfwdaily.midnightmeta.dev/saved.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-23-christmas-week-art-acoustic-lights",
+    "date": "2026-12-23",
+    "series": "The $50 Adventure",
+    "title": "A $50 Christmas-Week Adventure: Art, Acoustic Music and Lights",
+    "description": "Three stops for two people: holiday gardens, historic-house artwork and local acoustic music.",
+    "topics": [
+      "Christmas",
+      "Dallas Arboretum",
+      "Plano",
+      "Opening Bell Coffee",
+      "free local events",
+      "DFW weekend"
+    ],
+    "sections": [
+      {
+        "heading": "See the gardens light up",
+        "paragraphs": [
+          "The Arboretum advertises a $12 online Holiday Cheer Night admission on December 24 and 25. Two admissions are $24, subject to availability and fees."
+        ]
+      },
+      {
+        "heading": "Find art inside a historic house",
+        "paragraphs": [
+          "Saturday, December 26, browse James Gilbreath’s paintings at ArtCentre of Plano. The exhibition is free; check the gallery’s holiday hours."
+        ]
+      },
+      {
+        "heading": "Listen to local musicians",
+        "paragraphs": [
+          "Opening Bell Coffee lists a free all-ages acoustic open mic Saturday from 4–6 PM. Check the event page before visiting."
+        ]
+      },
+      {
+        "heading": "The budget",
+        "paragraphs": [
+          "The three stops total $24 in listed admission for two, leaving $26 of a $50 budget. Transportation, parking, refreshments and booking fees are excluded. This is AI-assisted editorial research, not a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Dallas Arboretum",
+        "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/"
+      },
+      {
+        "name": "ArtCentre of Plano",
+        "url": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r"
+      },
+      {
+        "name": "Opening Bell Coffee",
+        "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18"
+      }
+    ]
   }
 ]

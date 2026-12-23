@@ -365,6 +365,18 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
 .credit-links>a{display:inline-block;color:var(--amber);font-weight:700;margin-bottom:5px;text-decoration:underline;text-underline-offset:4px}
 .credit-links p a{color:var(--text);font-weight:700;text-decoration:underline;text-decoration-color:var(--pink);text-underline-offset:4px}
 .credit-links p a:hover{color:var(--amber)}
+/* Distinct partner credit: visible coral outline, not another navigation link row. */
+.credit-footer .studio-credit{
+  display:block;width:fit-content;max-width:100%;box-sizing:border-box;
+  margin:14px 0 0 auto;padding:12px 16px;border:2px solid #FF8266;border-radius:12px;
+  background:linear-gradient(115deg,#1A3D48,#142F3B);
+  box-shadow:0 0 0 1px rgba(255,130,102,.14),0 6px 16px rgba(0,0,0,.14);
+  color:var(--mist);overflow-wrap:anywhere;
+}
+.credit-footer .studio-credit a{color:#FFF8EB;text-underline-offset:4px}
+.credit-footer .studio-credit a:hover,.credit-footer .studio-credit a:focus-visible{color:var(--amber)}
+@media(max-width:700px){.credit-footer .studio-credit{display:block;width:auto;text-align:left;padding:12px 14px;margin:12px 0 0}}
+
 .change-hero{background:radial-gradient(700px 360px at 85% 20%,rgba(255,130,102,.20),transparent 73%),linear-gradient(180deg,var(--night),var(--night-2));padding:clamp(52px,7vw,92px) 0 clamp(45px,5vw,75px);border-bottom:1px solid var(--line)}
 .change-eyebrow{font-weight:800;font-size:12px;letter-spacing:.18em;color:var(--amber);margin-bottom:16px}
 .change-hero h1{font-size:clamp(82px,14vw,166px);line-height:.77;white-space:normal}

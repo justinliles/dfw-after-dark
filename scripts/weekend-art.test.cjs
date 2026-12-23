@@ -11,7 +11,8 @@ function build(t, transform) {
  t.after(()=>fs.rmSync(fixture,{recursive:true,force:true}));
  for(const name of ['scripts','assets','data','family-picks.js','saved-plans.js','event-share.js','index.html','events.html']) fs.cpSync(path.join(root,name),path.join(fixture,name),{recursive:true});
  const file=path.join(fixture,'data','events.json');
- if(transform) fs.writeFileSync(file,JSON.stringify(transform(JSON.parse(fs.readFileSync(file)))));
+ const frozen=JSON.parse(fs.readFileSync(path.join(root,'scripts','fixtures','weekend-art.json')));
+ fs.writeFileSync(file,JSON.stringify(transform?transform(frozen):frozen));
  execFileSync(process.execPath,['scripts/build-event-pages.cjs'],{cwd:fixture,env:{...process.env,DFW_BUILD_NOW:'2026-12-14T16:39:00Z'}});
  const html=fs.readFileSync(path.join(fixture,'index.html'),'utf8');
  assert.equal([...html.matchAll(/<article class="home-pick week-(?:lead|side)"/g)].length,3);
