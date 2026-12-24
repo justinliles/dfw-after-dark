@@ -13,7 +13,7 @@ const localKey = raw => {
 };
 const label = raw => new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(new Date(raw));
 let entries = [], current = 'all';
-function draw() {
+function groupEntries() {
  const groups = new Map();
  for (const e of entries) {
   const key=localKey(e.date);
@@ -24,7 +24,10 @@ function draw() {
   if (e.type==='removed') g.removed++;
   if (e.type==='technology') g.tech.push(e);
  }
- const html=Array.from(groups).sort((a,b)=>b[0].localeCompare(a[0])).map(([,g])=>{
+ return Array.from(groups).sort((a,b)=>b[0].localeCompare(a[0]));
+}
+function draw() {
+ const html=groupEntries().map(([,g])=>{
    const daily=current!=='technology'&&(g.added||g.removed);
    const tech=current!=='daily'&&g.tech.length;
    if (!daily&&!tech) return '';
@@ -41,6 +44,15 @@ fetch('data/changelog.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('U
  entries=(Array.isArray(data)?data:[]).filter(e=>e&&['added','removed','technology'].includes(e.type)&&localKey(e.date));
  for(const type of ['added','removed']) document.getElementById(type+'-count').textContent=entries.filter(e=>e.type===type).length.toLocaleString();
  document.getElementById('tech-count').textContent=entries.filter(e=>e.type==='technology').length.toLocaleString();
+ const latest=groupEntries().find(([,g])=>g.added||g.removed)?.[1];
+ const get=id=>document.getElementById(id);
+ if(latest){
+   get('change-latest-date').textContent=label(latest.date);
+   get('change-latest-added').textContent='+'+latest.added.toLocaleString();
+   get('change-latest-removed').textContent='−'+latest.removed.toLocaleString();
+   const net=latest.added-latest.removed;
+   get('change-latest-net').textContent=(net>0?'+':net<0?'−':'')+Math.abs(net).toLocaleString();
+ }else get('change-latest-date').textContent='No daily radar history recorded';
  draw();
-}).catch(()=>{list.innerHTML='<div class="change-message">Change history temporarily unavailable.</div>';});
+}).catch(()=>{list.innerHTML='<div class="change-message">Change history temporarily unavailable.</div>';document.getElementById('change-latest-date').textContent='Change history unavailable';});
 })();

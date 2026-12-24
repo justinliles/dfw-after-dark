@@ -1457,5 +1457,81 @@
         "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18"
       }
     ]
+  },
+  {
+    "slug": "2026-12-24-holiday-lights-with-or-without-your-dog",
+    "date": "2026-12-24",
+    "series": "After Dark",
+    "title": "Holiday Lights With (or Without) Your Dog",
+    "description": "Choose an evening walk or a cozy drive-through, with verified rules for pets and Christmas closures.",
+    "topics": [
+      "holiday lights",
+      "pet-friendly",
+      "Addison",
+      "Frisco",
+      "Mesquite",
+      "Fort Worth",
+      "Plano"
+    ],
+    "sections": [
+      {
+        "heading": "Walk the lights in Addison",
+        "paragraphs": [
+          "Vitruvian Lights runs nightly from 5–11 PM through January 1. The park organizer welcomes properly leashed pets with an attending owner. Dress warmly and check for weather updates before setting out."
+        ]
+      },
+      {
+        "heading": "Stay in the car",
+        "paragraphs": [
+          "The Light Park in Frisco and Mesquite and Gift of Lights at Texas Motor Speedway allow guest dogs to remain in the vehicle. One ticket covers the vehicle; prices and hours vary by date. These are driving outings, not off-leash or walking areas."
+        ]
+      },
+      {
+        "heading": "A family evening without pets",
+        "paragraphs": [
+          "Lights on the Farmstead in Plano has its final party on December 30, 6–9:30 PM, with last entry at 9 PM. The museum’s rules exclude pets. Check advance tickets and weather."
+        ]
+      },
+      {
+        "heading": "Check before you go",
+        "paragraphs": [
+          "Christmas Day aquarium hours are different: SEA LIFE Grapevine is closed on December 25. Use the event directory and pet-friendly filter to build a plan, and check official pages for cancellations or capacity. This is AI-assisted editorial research, not a firsthand visit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Visit Addison",
+        "url": "https://visitaddison.com/event/vitruvian-lights/477/"
+      },
+      {
+        "name": "Vitruvian Park event FAQ",
+        "url": "https://www.udr.com/vitruvian-park/vitruvian-park-events/"
+      },
+      {
+        "name": "The Light Park Frisco",
+        "url": "https://www.thelightpark.com/locations/frisco-texas"
+      },
+      {
+        "name": "The Light Park Mesquite",
+        "url": "https://www.thelightpark.com/locations/mesquite-texas"
+      },
+      {
+        "name": "Gift of Lights FAQ",
+        "url": "https://www.giftoflightstexas.com/faqs"
+      },
+      {
+        "name": "Heritage Farmstead Museum",
+        "url": "https://www.heritagefarmstead.org/event/lights-on-the-farmstead-2026/"
+      },
+      {
+        "name": "SEA LIFE Grapevine opening hours",
+        "url": "https://grapevine-support.visitsealife.com/hc/en-us/articles/115003124332-What-are-the-opening-and-closing-times-for-SEA-LIFE-Grapevine-Aquarium"
+      },
+      {
+        "name": "Events",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      }
+    ]
   }
 ]
