@@ -1533,5 +1533,84 @@
         "url": "https://dfwdaily.midnightmeta.dev/events.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-25-between-christmas-and-new-years",
+    "date": "2026-12-25",
+    "series": "After Dark",
+    "title": "The Weekend Edit: Between Christmas and New Year's",
+    "description": "Choose a quieter holiday outing now, then plan an early or late New Year’s countdown with organizer-checked dates.",
+    "topics": [
+      "New Year’s Eve",
+      "DFW events",
+      "holiday outings",
+      "family",
+      "dining",
+      "live music"
+    ],
+    "sections": [
+      {
+        "heading": "Start with a small stage",
+        "paragraphs": [
+          "Opening Bell’s all-ages acoustic open mic on December 26 is a low-pressure way to enjoy live music. ArtCentre of Plano’s James Gilbreath exhibition is another option; confirm holiday hours before visiting."
+        ]
+      },
+      {
+        "heading": "Celebrate before bedtime",
+        "paragraphs": [
+          "Frisco Public Library lists two separate sessions on December 31. The Krum, Pilot Point and Colleyville libraries also advertise early celebrations. In McKinney, Walls of Clay requires registration and a minimum pottery purchase; check the full per-person cost."
+        ]
+      },
+      {
+        "heading": "Choose an evening or a dinner",
+        "paragraphs": [
+          "Grandscape has a free lawn celebration with music and midnight fireworks. For a meal rather than a late-night party, Southlake Ferah offers a four-course menu, while Eataly’s Dallas marketplace celebrates Italian midnight at 5 PM. Ticket inventory and weather are not guaranteed."
+        ]
+      },
+      {
+        "heading": "Plan your trip before leaving",
+        "paragraphs": [
+          "For Reunion Tower, do not assume access to the tower grounds or observation deck. Nearby viewing access depends on crowd and road conditions. Check DART and Trinity Metro’s official holiday notices before planning your return. The event directory links to organizers for current times, prices and policies."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Opening Bell",
+        "url": "https://www.openingbellcoffee.com/events/open-mic-free-show-all-ages-18"
+      },
+      {
+        "name": "ArtCentre of Plano",
+        "url": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r"
+      },
+      {
+        "name": "Frisco Public Library",
+        "url": "https://friscolibrary.bibliocommons.com/v2/events/6ad2664c96ec3a003adb0d86"
+      },
+      {
+        "name": "Grandscape",
+        "url": "https://www.grandscape.com/event/new-years-eve-bash-2/2026-12-31/"
+      },
+      {
+        "name": "Ferah Southlake",
+        "url": "https://www.ferahtexmed.com/southlakenewyears"
+      },
+      {
+        "name": "Reunion Tower",
+        "url": "https://reuniontower.com/things-to-do/new-years-eve/"
+      },
+      {
+        "name": "DART holiday service",
+        "url": "https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dart-announces-holiday-service-modifications-and-free-rides-for-new-year%27s-eve"
+      },
+      {
+        "name": "Trinity Metro",
+        "url": "https://ridetrinitymetro.org/holiday-rider-alert-for-dec-26-jan-27/"
+      },
+      {
+        "name": "Event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      }
+    ]
   }
 ]
