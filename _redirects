@@ -1,0 +1,2 @@
+# Compatibility path for browsers requesting the default favicon.
+/favicon.ico /assets/favicon.svg 302
