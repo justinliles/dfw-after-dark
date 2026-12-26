@@ -188,174 +188,6 @@
     "sourceName": "MOCVA"
   },
   {
-    "id": "plano-assembly-park-holiday-lights-2026-12-25",
-    "title": "Holiday Lights at Assembly Park",
-    "category": "Outdoors & Nature",
-    "start": "2026-12-25T16:00:00-06:00",
-    "end": "2026-12-25T23:00:00-06:00",
-    "venue": "Assembly Park",
-    "area": "Plano",
-    "address": "6200 K Avenue, Plano, TX 75074",
-    "lat": null,
-    "lng": null,
-    "price": "Free (Visit Plano listing)",
-    "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
-    "sourceUrl": "https://www.assemblyparkplano.com/event-details/holiday-lights-3",
-    "sourceName": "Assembly Park",
-    "description": "Walk around the illuminated playground and grounds; organizer confirms nightly hours November 12–January 6. Pet admission not established.",
-    "featured": false,
-    "discoveryUrl": "https://events.visitplano.com/event/holiday-lights-at-assembly-park",
-    "discoveryPublisher": "Visit Plano"
-  },
-  {
-    "id": "addison-vitruvian-lights-2026-12-25",
-    "title": "Vitruvian Lights — Evening Walk",
-    "category": "Outdoors",
-    "start": "2026-12-25T17:00:00-06:00",
-    "end": "2026-12-25T23:00:00-06:00",
-    "venue": "Vitruvian Park",
-    "area": "Addison",
-    "address": "3966 Vitruvian Way, Addison, TX 75001",
-    "lat": 32.937502,
-    "lng": -96.849273,
-    "price": "Free; check parking",
-    "url": "https://visitaddison.com/events/vitruvian-park/",
-    "description": "Walk illuminated waterside paths; check posted park information. Properly leashed pets may attend with their owners; check organizer for weather-related changes.",
-    "featured": false,
-    "sourceUrl": "https://visitaddison.com/events/vitruvian-park/",
-    "sourceName": "Visit Addison",
-    "petPolicy": {
-      "allowed": true,
-      "sourceUrl": "https://www.udr.com/vitruvian-park/vitruvian-park-events/"
-    }
-  },
-  {
-    "id": "dallas-arboretum-night-2026-12-25",
-    "title": "Holiday at the Arboretum — Evening",
-    "category": "Markets & Festivals",
-    "start": "2026-12-25T17:00:00-06:00",
-    "end": "2026-12-25T22:00:00-06:00",
-    "venue": "Dallas Arboretum and Botanical Garden",
-    "area": "Dallas",
-    "address": "8525 Garland Road, Dallas, TX 75218",
-    "lat": 32.821691,
-    "lng": -96.71624,
-    "price": "$12 Holiday Cheer Night online; children under 3 free",
-    "url": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceUrl": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-    "sourceName": "Dallas Arboretum",
-    "description": "Christmas Eve or Christmas Day Holiday Cheer Night: illuminated gardens and Christmas Village; online-only promotional admission. Daytime garden is closed on Christmas Day.",
-    "featured": true,
-    "familyEvidence": {
-      "ageSource": "https://www.dallasarboretum.org/events-activities/holiday-at-the-arboretum/",
-      "admissionNote": "Children under 3 free; ages 3+ general admission."
-    }
-  },
-  {
-    "id": "frisco-light-park-2026-12-25",
-    "title": "The Light Park — Drive-through Holiday Lights",
-    "category": "Markets & Festivals",
-    "start": "2026-12-25T17:30:00-06:00",
-    "end": "2026-12-25T23:00:00-06:00",
-    "venue": "Riders Field",
-    "area": "Frisco",
-    "address": "7300 Rough Riders Trail, Frisco, TX 75034",
-    "lat": null,
-    "lng": null,
-    "price": "From $49.99 per vehicle, fees/tax may apply",
-    "url": "https://www.thelightpark.com/locations/frisco-texas",
-    "description": "Drive through synchronized holiday displays. Dogs may accompany visitors inside the vehicle; extended hours December 18–26. Bring your dog, but keep pets in the car for the entire drive.",
-    "featured": false,
-    "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas",
-    "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-frisco",
-    "petPolicy": {
-      "allowed": true,
-      "sourceUrl": "https://www.thelightpark.com/locations/frisco-texas"
-    }
-  },
-  {
-    "id": "mesquite-light-park-dog-friendly-2026-12-25",
-    "title": "The Light Park – Dog-Friendly Drive-Through",
-    "category": "Outdoors",
-    "start": "2026-12-25T17:30:00-06:00",
-    "end": "2026-12-25T23:00:00-06:00",
-    "venue": "Samuell Farm",
-    "area": "Mesquite",
-    "address": "100 US-80, Mesquite, TX 75149",
-    "lat": null,
-    "lng": null,
-    "price": "One ticket per vehicle; see organizer",
-    "url": "https://www.thelightpark.com/locations/mesquite-texas",
-    "description": "A holiday light drive with music on the car radio. Dogs are welcome if they stay in the vehicle for the whole visit.",
-    "featured": false,
-    "sourceUrl": "https://www.thelightpark.com/locations/mesquite-texas",
-    "sourceName": "The Light Park",
-    "ticketUrl": "https://tickets.thelightpark.com/2026-the-light-park-samuell-farm",
-    "petPolicy": {
-      "allowed": true,
-      "sourceUrl": "https://www.thelightpark.com/locations/mesquite-texas"
-    }
-  },
-  {
-    "id": "fort-worth-gift-of-lights-2026-12-25",
-    "title": "Gift of Lights — Texas Motor Speedway",
-    "category": "Markets & Festivals",
-    "start": "2026-12-25T18:00:00-06:00",
-    "end": "2026-12-25T22:00:00-06:00",
-    "venue": "Texas Motor Speedway",
-    "area": "Fort Worth",
-    "address": "3545 Lone Star Circle, Fort Worth, TX 76177",
-    "lat": null,
-    "lng": null,
-    "price": "$35 per car; online offers may vary",
-    "url": "https://www.giftoflightstexas.com/",
-    "description": "Holiday light displays along the speedway drive-through. Organizer welcomes pets that remain with their owners; stay in the vehicle for the drive. Check weather and admission before leaving.",
-    "featured": false,
-    "sourceUrl": "https://www.giftoflightstexas.com/",
-    "sourceName": "Gift of Lights",
-    "petPolicy": {
-      "allowed": true,
-      "sourceUrl": "https://www.giftoflightstexas.com/faqs"
-    }
-  },
-  {
-    "id": "frisco-square-lights-2026-12-25",
-    "title": "Christmas in the Square — Lights & Music",
-    "category": "Markets & Festivals",
-    "start": "2026-12-25T18:00:00-06:00",
-    "end": "2026-12-25T22:00:00-06:00",
-    "venue": "Frisco Square",
-    "area": "Frisco",
-    "address": "Frisco Square, Main Street and Coleman Boulevard, Frisco, TX",
-    "lat": null,
-    "lng": null,
-    "price": "Free",
-    "url": "https://www.friscotexas.gov/221/Special-Events",
-    "description": "Walk through the nightly synchronized holiday light and music display; separately ticketed activities may cost extra.",
-    "featured": false,
-    "sourceUrl": "https://www.friscotexas.gov/221/Special-Events",
-    "sourceName": "City of Frisco"
-  },
-  {
-    "id": "grand-prairie-prairie-lights-2026-12-25",
-    "title": "Prairie Lights",
-    "category": "Markets & Festivals",
-    "start": "2026-12-25T18:00:00-06:00",
-    "end": "2026-12-25T22:00:00-06:00",
-    "venue": "Lynn Creek Park",
-    "area": "Grand Prairie",
-    "address": "5610 Lake Ridge Parkway, Grand Prairie, TX 75052",
-    "lat": 32.6322371,
-    "lng": -97.0423702,
-    "price": "$50 listed by city; check ticket options",
-    "url": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
-    "description": "Drive through two miles of holiday displays; optional village stops. Open every night through December 31.",
-    "featured": false,
-    "sourceUrl": "https://www.gptx.org/Community-Calendar/Prairie-Lights-2026",
-    "sourceName": "City of Grand Prairie"
-  },
-  {
     "id": "dallas-statler-winterproof-2026-12-26",
     "title": "Winterproof at The Statler",
     "category": "Art & Culture",
@@ -1024,6 +856,24 @@
       "sourceUrl": "https://texasballettheater.org/performance/the-nutcracker-2026/",
       "admissionNote": "Every attendee requires a ticket; check age guidance with organizer."
     }
+  },
+  {
+    "id": "plano-kai-saturdays-unplugged-2026-12-26",
+    "title": "KĀI Saturdays Unplugged",
+    "category": "Music & Jazz",
+    "start": "2026-12-26T22:00:00-06:00",
+    "end": "2026-12-27T02:00:00-06:00",
+    "venue": "KĀI Legacy West",
+    "area": "Plano",
+    "address": "7301 Windrose Ave C200, Plano, TX 75024",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for admission",
+    "url": "https://www.kailegacywest.com/calendar",
+    "sourceUrl": "https://www.kailegacywest.com/calendar",
+    "description": "DJ set from 10 PM to 2 AM on December 27. Confirm age, dress code and admission.",
+    "featured": false,
+    "sourceName": "KĀI Legacy West"
   },
   {
     "id": "dallas-statler-winterproof-2026-12-27",
@@ -2695,6 +2545,31 @@
     }
   },
   {
+    "id": "dallas-stoneleigh-midnight-toast-2026-12-31",
+    "title": "The Midnight Toast at The Stoneleigh",
+    "category": "Food & Drink",
+    "start": "2026-12-31T00:00:00-06:00",
+    "end": "2026-12-31T23:59:00-06:00",
+    "venue": "Lion's Den at The Stoneleigh",
+    "area": "Dallas",
+    "address": "2927 Maple Ave, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "$249 per guest plus tax and gratuity",
+    "url": "https://www.thestoneleigh.com/happening/the-midnight-toast/",
+    "sourceUrl": "https://www.thestoneleigh.com/happening/the-midnight-toast/",
+    "description": "Six-course New Year’s Eve dinner; confirm exact seating and reservation terms.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "dining",
+      "checked": "2026-12-26"
+    },
+    "timeTBD": true,
+    "endTBD": true,
+    "sourceName": "The Stoneleigh"
+  },
+  {
     "id": "granbury-1890-grille-nye-dinner-2026-12-31",
     "title": "1890 Grille New Year's Eve Three-Course Dinner",
     "category": "Food & Drink",
@@ -2930,6 +2805,35 @@
     }
   },
   {
+    "id": "denton-north-branch-library-noon-nye-2026-12-31",
+    "title": "Denton North Branch Library Noon Year's Eve",
+    "category": "Family & Kids",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "venue": "Denton Public Library — North Branch",
+    "area": "Denton",
+    "address": "3020 N Locust St, Denton, TX 76209",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for admission and registration",
+    "url": "https://denton.bibliocommons.com/v2/events/6af8eb42ec8cc5003a2406d8",
+    "sourceUrl": "https://denton.bibliocommons.com/v2/events/6af8eb42ec8cc5003a2406d8",
+    "description": "Games, art activities and a noon countdown.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "family",
+      "checked": "2026-12-26"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://denton.bibliocommons.com/v2/events/6af8eb42ec8cc5003a2406d8",
+      "audienceMin": 0,
+      "fitReason": "Library family celebration"
+    },
+    "sourceName": "Denton Public Library"
+  },
+  {
     "id": "ennis-library-noon-nye-2026-12-31",
     "title": "Ennis Library Noon Year's Eve Party",
     "category": "Family & Kids",
@@ -3005,6 +2909,32 @@
     }
   },
   {
+    "id": "prosper-community-library-noon-nye-2026-12-31",
+    "title": "Prosper Community Library Noon Year's Eve",
+    "category": "Family & Kids",
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "venue": "Prosper Community Library",
+    "area": "Prosper",
+    "address": "200 S Main St, Prosper, TX 75078",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for admission and registration",
+    "url": "https://www.prospertx.gov/222/2026-Events-Programs-Calendar",
+    "sourceUrl": "https://www.prospertx.gov/222/2026-Events-Programs-Calendar",
+    "description": "Town calendar confirms the date; library-attributed listing advertises crafts, music and an early countdown. Confirm program hours and registration.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "family",
+      "checked": "2026-12-26"
+    },
+    "endTBD": true,
+    "sourceName": "Town of Prosper",
+    "discoveryUrl": "https://stayhappening.com/e/noon-years-eve-2027-E2IT08HE72D",
+    "discoveryPublisher": "Library-attributed event listing"
+  },
+  {
     "id": "the-colony-library-noon-nye-2026-12-31",
     "title": "The Colony Library Noon Year's Eve Party",
     "category": "Family & Kids",
@@ -3076,6 +3006,35 @@
       "audienceMin": 0,
       "fitReason": "Organizer describes a family celebration"
     }
+  },
+  {
+    "id": "decatur-library-noon-nye-2026-12-31",
+    "title": "Decatur Library Noon Year's Eve",
+    "category": "Family & Kids",
+    "start": "2026-12-31T11:30:00-06:00",
+    "end": "2026-12-31T12:30:00-06:00",
+    "venue": "Decatur Public Library — Activity Room",
+    "area": "Decatur",
+    "address": "1700 Hwy 51 South, Decatur, TX 76234",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for admission and registration",
+    "url": "https://decatur-tx.localhub.com/calendar/event/479578",
+    "sourceUrl": "https://decatur-tx.localhub.com/calendar/event/479578",
+    "description": "A family celebration with a noon toast, craft, games and music.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "family",
+      "checked": "2026-12-26"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://decatur-tx.localhub.com/calendar/event/479578",
+      "audienceMin": 0,
+      "fitReason": "Library program for all ages"
+    },
+    "sourceName": "Decatur Public Library"
   },
   {
     "id": "frisco-library-noon-nye-1130-2026-12-31",
@@ -3810,6 +3769,29 @@
     }
   },
   {
+    "id": "plano-kai-nye-dining-2026-12-31",
+    "title": "KĀI New Year's Eve Dining",
+    "category": "Food & Drink",
+    "start": "2026-12-31T17:00:00-06:00",
+    "end": "2026-12-31T23:00:00-06:00",
+    "venue": "KĀI Legacy West — Dining",
+    "area": "Plano",
+    "address": "7301 Windrose Ave C200, Plano, TX 75024",
+    "lat": null,
+    "lng": null,
+    "price": "See menu and reservation terms",
+    "url": "https://www.kailegacywest.com/calendar",
+    "sourceUrl": "https://www.kailegacywest.com/calendar",
+    "description": "Regular menu and holiday omakase before 9 PM; omakase only after 9 PM. Confirm seating and pricing.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "dining",
+      "checked": "2026-12-26"
+    },
+    "sourceName": "KĀI Legacy West"
+  },
+  {
     "id": "stephenville-seeker-interstate-inn-nye-2026-12-31",
     "title": "New Year's Eve at The Seeker and Interstate Inn",
     "category": "Food & Drink",
@@ -4444,6 +4426,30 @@
     }
   },
   {
+    "id": "dallas-stars-rangers-nye-2026-12-31",
+    "title": "Dallas Stars vs. New York Rangers — New Year's Eve",
+    "category": "Games & Play",
+    "start": "2026-12-31T20:00:00-06:00",
+    "end": "2026-12-31T23:59:00-06:00",
+    "venue": "American Airlines Center",
+    "area": "Dallas",
+    "address": "2500 Victory Ave, Dallas, TX 75219",
+    "lat": null,
+    "lng": null,
+    "price": "Ticketed; check current price",
+    "url": "https://www.americanairlinescenter.com/events/detail/stars-vs-rangers-9",
+    "sourceUrl": "https://www.americanairlinescenter.com/events/detail/stars-vs-rangers-9",
+    "description": "Hockey at 8 PM; doors at 6:30 PM. TRE westbound departure is scheduled 20 minutes after the game, not the fireworks. Verify the return trip.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "activity",
+      "checked": "2026-12-26"
+    },
+    "endTBD": true,
+    "sourceName": "American Airlines Center"
+  },
+  {
     "id": "denison-skatelands-new-year-late-skate-2026-12-31",
     "title": "New Year's Eve Late Skate and Balloon Drop",
     "category": "Games & Play",
@@ -4585,6 +4591,29 @@
       "kind": "nightlife",
       "checked": "2026-12-25"
     }
+  },
+  {
+    "id": "plano-kai-nye-lounge-2026-12-31",
+    "title": "KĀI New Year's Eve Lounge Experience",
+    "category": "Music & Jazz",
+    "start": "2026-12-31T20:00:00-06:00",
+    "end": "2027-01-01T02:00:00-06:00",
+    "venue": "KĀI Legacy West — Lounge",
+    "area": "Plano",
+    "address": "7301 Windrose Ave C200, Plano, TX 75024",
+    "lat": null,
+    "lng": null,
+    "price": "See organizer for price and reservation terms",
+    "url": "https://www.kailegacywest.com/calendar",
+    "sourceUrl": "https://www.kailegacywest.com/calendar",
+    "description": "Separate lounge experience, with a DJ from 9 PM and holiday omakase. Confirm age and admission policy.",
+    "featured": false,
+    "newYearEve": {
+      "year": 2026,
+      "kind": "nightlife",
+      "checked": "2026-12-26"
+    },
+    "sourceName": "KĀI Legacy West"
   },
   {
     "id": "plano-love-war-ed-burleson-2026-12-31",
@@ -4909,5 +4938,342 @@
       "checked": "2026-12-25"
     },
     "endTBD": true
+  },
+  {
+    "id": "dallas-stoneleigh-new-years-day-brunch-2027-01-01",
+    "title": "New Year's Day Brunch at The Stoneleigh",
+    "category": "Food & Drink",
+    "start": "2027-01-01T00:00:00-06:00",
+    "end": "2027-01-01T23:59:00-06:00",
+    "venue": "The Stoneleigh — Lion’s Den",
+    "area": "Dallas",
+    "address": "2927 Maple Ave, Dallas, TX 75201",
+    "lat": null,
+    "lng": null,
+    "price": "See reservation terms",
+    "url": "https://www.thestoneleigh.com/happening/new-years-day-brunch/",
+    "sourceUrl": "https://www.thestoneleigh.com/happening/new-years-day-brunch/",
+    "description": "Holiday brunch featuring seafood, breakfast favorites and carving stations. Confirm actual seating hours, price and reservations.",
+    "featured": false,
+    "timeTBD": true,
+    "endTBD": true,
+    "sourceName": "The Stoneleigh"
+  },
+  {
+    "id": "denison-eisenhower-mismatched-moving-first-day-hike-2027-01-01",
+    "title": "Mismatched & Moving First Day Hike",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T08:00:00-06:00",
+    "end": "2027-01-01T09:30:00-06:00",
+    "venue": "Eisenhower State Park — Armadillo Hill Trailhead 1",
+    "area": "Denison",
+    "address": "50 Park Road 20, Denison, TX 75020",
+    "lat": null,
+    "lng": null,
+    "price": "Included with $5 park admission ages 13+; ages 12 and under free",
+    "url": "https://tpwd.texas.gov/calendar/eisenhower/mismatched-moving-first-day-hike",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/mismatched-moving-first-day-hike",
+    "description": "Moderate 1.5-mile ranger walk; silly socks welcome. Programs may be weather-cancelled; check park capacity.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/mismatched-moving-first-day-hike"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/eisenhower/mismatched-moving-first-day-hike",
+      "audienceMin": 0,
+      "fitReason": "Ranger-led outdoor program; adult supervision required for children"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "ray-roberts-greenbelt-first-day-2027-01-01",
+    "title": "Ray Roberts First Day Hike — Greenbelt FM 428",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T08:30:00-06:00",
+    "end": "2027-01-01T10:00:00-06:00",
+    "venue": "Ray Roberts Greenbelt — FM 428 Picnic Day Use Area",
+    "area": "Aubrey",
+    "address": "FM 428 entrance, Aubrey, TX",
+    "lat": 33.306711,
+    "lng": -97.04007,
+    "price": "Included with regular park entry; check fee and day-pass availability",
+    "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-2027-greenbelt-fm-428-aubrey",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-2027-greenbelt-fm-428-aubrey",
+    "description": "Two-mile moderate Coyote Run trail. No street address; use organizer pin. All ages; dogs on secure non-retractable leashes, current vaccinations and socialized. Weather may affect program. Attend one or all three stops.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon",
+      "audienceMin": 0,
+      "fitReason": "All-ages guided hike"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "dallas-xoxo-love-brunch-2027-01-01",
+    "title": "Love Brunch at XOXO",
+    "category": "Food & Drink",
+    "start": "2027-01-01T10:00:00-06:00",
+    "end": "2027-01-01T14:00:00-06:00",
+    "venue": "XOXO Restaurant & Bar",
+    "area": "Dallas",
+    "address": "3121 Ross Ave, Dallas, TX 75204",
+    "lat": null,
+    "lng": null,
+    "price": "$55 per person; check fees",
+    "url": "https://www.eventbrite.com/e/love-brunch-at-xoxo-tickets-2007039897361",
+    "sourceUrl": "https://www.eventbrite.com/e/love-brunch-at-xoxo-tickets-2007039897361",
+    "description": "New Year’s Day brunch with appetizer and entrée; included alcoholic drinks are for guests of legal drinking age. Paid parking; no refunds advertised.",
+    "featured": false,
+    "sourceName": "XOXO Restaurant & Bar"
+  },
+  {
+    "id": "denison-eisenhower-wild-about-the-new-year-first-day-hike-2027-01-01",
+    "title": "Wild About the New Year First Day Hike",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T10:30:00-06:00",
+    "end": "2027-01-01T11:30:00-06:00",
+    "venue": "Eisenhower State Park — Cedar Hollow",
+    "area": "Denison",
+    "address": "50 Park Road 20, Denison, TX 75020",
+    "lat": null,
+    "lng": null,
+    "price": "Included with $5 park admission ages 13+; ages 12 and under free",
+    "url": "https://tpwd.texas.gov/calendar/eisenhower/wild-about-the-new-year-first-day-hike",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/wild-about-the-new-year-first-day-hike",
+    "description": "Moderate one-mile wildlife-themed ranger walk. Programs may be weather-cancelled; check park capacity.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/wild-about-the-new-year-first-day-hike"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/eisenhower/wild-about-the-new-year-first-day-hike",
+      "audienceMin": 0,
+      "fitReason": "Ranger-led outdoor program; adult supervision required for children"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "arlington-cotton-bowl-cfp-2027-01-01",
+    "title": "Cotton Bowl CFP Quarterfinal — Iowa vs. Notre Dame",
+    "category": "Games & Play",
+    "start": "2027-01-01T11:00:00-06:00",
+    "end": "2027-01-01T23:59:00-06:00",
+    "venue": "AT&T Stadium",
+    "area": "Arlington",
+    "address": "One AT&T Way, Arlington, TX 76011",
+    "lat": null,
+    "lng": null,
+    "price": "Ticketed; check organizer price",
+    "url": "https://attstadium.com/events/2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic/",
+    "sourceUrl": "https://attstadium.com/events/2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic/",
+    "description": "Kickoff at 11 AM Central per Cotton Bowl organizer. Tickets required for children ages one and up; final duration and inventory unknown.",
+    "featured": false,
+    "endTBD": true,
+    "sourceName": "AT&T Stadium",
+    "ticketUrl": "https://attstadium.com/events/2027-cfp-quarterfinal-at-the-91st-goodyear-cotton-bowl-classic/"
+  },
+  {
+    "id": "ray-roberts-isle-du-bois-first-day-2027-01-01",
+    "title": "Ray Roberts First Day Hike — Isle du Bois",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T11:00:00-06:00",
+    "end": "2027-01-01T12:30:00-06:00",
+    "venue": "Ray Roberts Isle du Bois — Boat Ramp parking lot",
+    "area": "Pilot Point",
+    "address": "100 PW 4137, Pilot Point, TX 76258",
+    "lat": null,
+    "lng": null,
+    "price": "Included with regular park entry; check fee and day-pass availability",
+    "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon",
+    "description": "Two-mile easy paved Randy Bell Scenic Trail with inclines. All ages; dogs on secure non-retractable leashes, current vaccinations and socialized. Weather may affect program. Attend one or all three stops.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon",
+      "audienceMin": 0,
+      "fitReason": "All-ages guided hike"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "denison-eisenhower-first-day-b-a-r-k-ranger-hike-2027-01-01",
+    "title": "First Day B.A.R.K. Ranger Hike",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T13:00:00-06:00",
+    "end": "2027-01-01T14:00:00-06:00",
+    "venue": "Eisenhower State Park — Swim Beach Parking Lot",
+    "area": "Denison",
+    "address": "50 Park Road 20, Denison, TX 75020",
+    "lat": null,
+    "lng": null,
+    "price": "Included with $5 park admission ages 13+; ages 12 and under free",
+    "url": "https://tpwd.texas.gov/calendar/eisenhower/first-day-b-a-r-k-ranger-hike",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/first-day-b-a-r-k-ranger-hike",
+    "description": "Moderate one-mile walk with dogs; bring water and waste bags. Programs may be weather-cancelled; check park capacity.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/first-day-b-a-r-k-ranger-hike"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/eisenhower/first-day-b-a-r-k-ranger-hike",
+      "audienceMin": 0,
+      "fitReason": "Ranger-led outdoor program; adult supervision required for children"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "ray-roberts-johnson-branch-first-day-2027-01-01",
+    "title": "Ray Roberts First Day Hike — Johnson Branch",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T13:30:00-06:00",
+    "end": "2027-01-01T15:15:00-06:00",
+    "venue": "Ray Roberts Johnson Branch — Nature Center or Dogwood Canyon",
+    "area": "Valley View",
+    "address": "100 PW 4153, Valley View, TX 76272",
+    "lat": null,
+    "lng": null,
+    "price": "Included with regular park entry; check fee and day-pass availability",
+    "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-johnson-branch-unit/special-events/1st-day-hike-guided-2027",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-johnson-branch-unit/special-events/1st-day-hike-guided-2027",
+    "description": "Choose the 2.6-mile paved Cross Timbers or 5.2-mile Dogwood Canyon route; approximate end 3:15 PM. All ages; dogs on secure non-retractable leashes, current vaccinations and socialized. Weather may affect program. Attend one or all three stops.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon",
+      "audienceMin": 0,
+      "fitReason": "All-ages guided hike"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "denison-eisenhower-superheroes-sidekicks-first-day-hike-2027-01-01",
+    "title": "Superheroes & Sidekicks First Day Hike",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T15:00:00-06:00",
+    "end": "2027-01-01T16:00:00-06:00",
+    "venue": "Eisenhower State Park — Swim Beach Parking Lot",
+    "area": "Denison",
+    "address": "50 Park Road 20, Denison, TX 75020",
+    "lat": null,
+    "lng": null,
+    "price": "Included with $5 park admission ages 13+; ages 12 and under free",
+    "url": "https://tpwd.texas.gov/calendar/eisenhower/superheroes-sidekicks-first-day-hike",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/superheroes-sidekicks-first-day-hike",
+    "description": "Explore plant and animal partnerships on a moderate one-mile ranger walk. Programs may be weather-cancelled; check park capacity.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/eisenhower/superheroes-sidekicks-first-day-hike"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/eisenhower/superheroes-sidekicks-first-day-hike",
+      "audienceMin": 0,
+      "fitReason": "Ranger-led outdoor program; adult supervision required for children"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "plano-kai-new-years-day-2027-01-01",
+    "title": "KĀI New Year's Day Dining",
+    "category": "Food & Drink",
+    "start": "2027-01-01T16:00:00-06:00",
+    "end": "2027-01-01T23:00:00-06:00",
+    "venue": "KĀI Legacy West",
+    "area": "Plano",
+    "address": "7301 Windrose Ave C200, Plano, TX 75024",
+    "lat": null,
+    "lng": null,
+    "price": "See menu and reservation terms",
+    "url": "https://www.kailegacywest.com/calendar",
+    "sourceUrl": "https://www.kailegacywest.com/calendar",
+    "description": "Holiday specials and regular menu; organizer separately lists late-night DJ. Confirm dining hours and availability.",
+    "featured": false,
+    "sourceName": "KĀI Legacy West"
+  },
+  {
+    "id": "lake-tawakoni-first-day-bark-ranger-2027-01-01",
+    "title": "Lake Tawakoni First Day BARK Ranger Sunset Hike",
+    "category": "Pets & Outdoors",
+    "start": "2027-01-01T17:15:00-06:00",
+    "end": "2027-01-01T18:15:00-06:00",
+    "venue": "Lake Tawakoni State Park — Spring Point Trailhead",
+    "area": "Wills Point",
+    "address": "10822 FM 2475, Wills Point, TX 75169",
+    "lat": null,
+    "lng": null,
+    "price": "Included with $5 park admission ages 13+; ages 12 and under free",
+    "url": "https://tpwd.texas.gov/calendar/lake-tawakoni/first-day-bark-ranger-guided-hike/",
+    "sourceUrl": "https://tpwd.texas.gov/calendar/lake-tawakoni/first-day-bark-ranger-guided-hike/",
+    "description": "Easy half-mile sunset hike for all ages, with or without a dog; bring leash, flashlight and waste bags. Park is in Hunt County.",
+    "featured": false,
+    "petPolicy": {
+      "allowed": true,
+      "sourceUrl": "https://tpwd.texas.gov/calendar/lake-tawakoni/first-day-bark-ranger-guided-hike/"
+    },
+    "familyEvidence": {
+      "allAges": true,
+      "ageSource": "https://tpwd.texas.gov/calendar/lake-tawakoni/first-day-bark-ranger-guided-hike/",
+      "audienceMin": 0,
+      "fitReason": "All-ages easy guided hike"
+    },
+    "sourceName": "Texas Parks & Wildlife"
+  },
+  {
+    "id": "frisco-revel-sunset-strip-2027-01-01",
+    "title": "Sunset Strip — 90s Rock Tribute",
+    "category": "Music & Jazz",
+    "start": "2027-01-01T21:30:00-06:00",
+    "end": "2027-01-02T01:00:00-06:00",
+    "venue": "The Revel Patio Grill",
+    "area": "Frisco",
+    "address": "9305 Preston Rd, Frisco, TX 75033",
+    "lat": null,
+    "lng": null,
+    "price": "Ticketed; see organizer for price",
+    "url": "https://www.eventbrite.com/e/sunset-strip-the-ultimate-tribute-to-90s-rock-n-roll-tickets-2006078395483",
+    "sourceUrl": "https://www.eventbrite.com/e/sunset-strip-the-ultimate-tribute-to-90s-rock-n-roll-tickets-2006078395483",
+    "description": "90s rock tribute; reservations due by 8:45 PM. After 9 PM, 21+ unless accompanied by a parent/legal guardian; no refunds.",
+    "featured": false,
+    "sourceName": "The Revel Patio Grill"
+  },
+  {
+    "id": "fort-worth-billy-bobs-chris-cagle-2027-01-01",
+    "title": "Chris Cagle at Billy Bob’s Texas",
+    "category": "Music & Jazz",
+    "start": "2027-01-01T22:00:00-06:00",
+    "end": "2027-01-01T23:59:00-06:00",
+    "venue": "Billy Bob's Texas",
+    "area": "Fort Worth",
+    "address": "2520 Rodeo Plaza, Fort Worth, TX 76164",
+    "lat": null,
+    "lng": null,
+    "price": "$20 GA; $35–40 reserved before fees",
+    "url": "https://www.billybobstexas.com/events/detail/chris-cagle",
+    "sourceUrl": "https://www.billybobstexas.com/events/detail/chris-cagle",
+    "description": "Main stage at 10 PM, Southern Chrome at 8 PM; verify current ticket inventory and event-specific age policy.",
+    "featured": false,
+    "endTBD": true,
+    "sourceName": "Billy Bob's Texas"
   }
 ]

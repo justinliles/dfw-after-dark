@@ -1612,5 +1612,96 @@
         "url": "https://dfwdaily.midnightmeta.dev/events.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-26-family-countdowns-and-first-day-hikes",
+    "date": "2026-12-26",
+    "series": "Small Humans. Big Adventures.",
+    "title": "Ring in 2027 Before Bedtime: Countdown Parties and First Day Hikes",
+    "description": "Noon celebrations, neighborhood dining and ranger-led outings offer an alternative to midnight crowds in North Texas.",
+    "topics": [
+      "New Year’s Eve",
+      "family",
+      "North Texas",
+      "First Day Hikes",
+      "pet-friendly",
+      "libraries"
+    ],
+    "sections": [
+      {
+        "heading": "A countdown small humans can make",
+        "paragraphs": [
+          "Try the Decatur Public Library noon party from 11:30 AM to 12:30 PM: crafts, music and a playful toast. Denton’s North Branch has a separate 11 AM celebration. The Town of Prosper also lists a December 31 library celebration; confirm the registration and end time. See the New Year’s Eve guide for current city and celebration filters."
+        ]
+      },
+      {
+        "heading": "A different kind of midnight",
+        "paragraphs": [
+          "For adults looking to plan their evening, KĀI lists separate dining and lounge experiences on December 31. The six-course dinner at The Stoneleigh is another option, with the advertised $249 price before tax and gratuity. Do not assume seating is available; check each organizer before travelling."
+        ]
+      },
+      {
+        "heading": "Start January outdoors",
+        "paragraphs": [
+          "On January 1, Ray Roberts offers three ranger-led hikes at separate park units, with the option to attend one or all. Dogs must be secured on a non-retractable leash and meet the park’s vaccination and behavior requirements. Lake Tawakoni’s easy sunset BARK Ranger hike runs from 5:15 to 6:15 PM. Day passes and weather conditions can affect access."
+        ]
+      },
+      {
+        "heading": "Make a return-trip plan",
+        "paragraphs": [
+          "DART advertises no-fare travel from 5 PM December 31 through end of service; GoLink requires NYE2027. Trinity Metro advertises free eligible rides 6 PM to midnight, while TRE has its own 5 PM-to-end offer and no January 1 service. For Denton, verify the separate DCTA schedule and fares; do not assume free transfers or later-than-posted return trips. Check the official operator pages before heading out."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "New Year’s Eve guide",
+        "url": "https://dfwdaily.midnightmeta.dev/new-years-eve/"
+      },
+      {
+        "name": "Decatur Public Library",
+        "url": "https://decatur-tx.localhub.com/calendar/event/479578"
+      },
+      {
+        "name": "Denton North Branch",
+        "url": "https://denton.bibliocommons.com/v2/events/6af8eb42ec8cc5003a2406d8"
+      },
+      {
+        "name": "Town of Prosper",
+        "url": "https://www.prospertx.gov/222/2026-Events-Programs-Calendar"
+      },
+      {
+        "name": "KĀI",
+        "url": "https://www.kailegacywest.com/calendar"
+      },
+      {
+        "name": "The Stoneleigh",
+        "url": "https://lionsdendallas.com/up-and-coming/"
+      },
+      {
+        "name": "Ray Roberts",
+        "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-isle-du-bois-unit/first-day-hike-tri-park-a-thon"
+      },
+      {
+        "name": "Lake Tawakoni",
+        "url": "https://tpwd.texas.gov/calendar/lake-tawakoni/first-day-bark-ranger-guided-hike/"
+      },
+      {
+        "name": "DART holiday service",
+        "url": "https://www.dart.org/about/news-and-events/newsreleases/newsrelease-detail/dart-announces-holiday-service-modifications-and-free-rides-for-new-year%27s-eve"
+      },
+      {
+        "name": "Trinity Metro",
+        "url": "https://ridetrinitymetro.org/holiday-rider-alert-for-dec-26-jan-27/"
+      },
+      {
+        "name": "TRE holiday service",
+        "url": "https://trinityrailwayexpress.org/holiday-rider-alert/"
+      },
+      {
+        "name": "Event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      }
+    ]
   }
 ]
