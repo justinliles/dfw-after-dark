@@ -12,8 +12,14 @@ test('event URLs survive rollover without advertising expired events or returnin
   const id=fixture.id, file='event/'+id+'.html', url='https://dfwdaily.midnightmeta.dev/event/'+id;
   write('data/events.json',JSON.stringify([fixture]));
   const hist=[{type:'added',eventId:id,title:fixture.title,area:fixture.area,url:fixture.url,date:'2026-12-17T15:00:00Z'},{type:'removed',eventId:'already-gone',title:'Historical & event',area:'Dallas',url:'https://example.org/event',date:'2026-12-16T15:00:00Z'},{type:'removed',eventId:'../unsafe',title:'Bad',url:'javascript:alert(1)'},{type:'removed',eventId:'unsafe-link',title:'Unsafe link',url:'javascript:alert(1)'}];
+  hist.push({id:'removed:'+'a'.repeat(40)+':legacy-event',type:'removed',title:'Legacy historical listing',area:'Dallas',url:'https://example.org/legacy',date:'2026-12-15T15:00:00Z'});
+  hist.push({id:'added:'+'a'.repeat(40)+':wrong-type',type:'removed',title:'Invalid record',date:'2026-12-15T15:00:00Z'});
   write('data/changelog.json',JSON.stringify(hist));
   build('2026-12-17T15:00:00Z');
+  assert.match(read('event/legacy-event.html'),/Legacy historical listing/);
+  assert.match(read('event/legacy-event.html'),/noindex,follow/);
+  assert.ok(!read('sitemap.xml').includes('/event/legacy-event'));
+  assert.equal(fs.existsSync(path.join(root,'event/wrong-type.html')),false);
   assert.ok(read(file).includes('href="'+url+'"'));
   assert.doesNotMatch(read(file),/Archived listing/);
   assert.match(read('event/already-gone.html'),/Historical &amp; event/);

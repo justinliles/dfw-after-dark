@@ -100,10 +100,19 @@ if(!Array.isArray(history)) throw Error('Expected array of event change records'
 const archived=new Map();
 const safeId=id=>typeof id==='string'&&/^[a-z0-9][a-z0-9_-]*$/i.test(id);
 const timestamp=x=>Number.isFinite(Date.parse(x))?Date.parse(x):-Infinity;
+// Older changelog records stored the event ID in a typed commit-scoped key.
+function historyEventId(record) {
+ if(!record||!['added','removed'].includes(record.type)) return null;
+ if(safeId(record.eventId)) return record.eventId;
+ if(typeof record.id!=='string') return null;
+ const match=/^(added|removed):[a-f0-9]{40}:([a-z0-9][a-z0-9_-]*)$/i.exec(record.id);
+ return match&&match[1]===record.type&&safeId(match[2])?match[2]:null;
+}
 for(const record of history) {
- if(!record||!['added','removed'].includes(record.type)||!safeId(record.eventId)||!record.title) continue;
- const prev=archived.get(record.eventId);
- if(!prev||timestamp(record.date)>timestamp(prev.date)) archived.set(record.eventId,record);
+ const id=historyEventId(record);
+ if(!id||!record.title) continue;
+ const prev=archived.get(id);
+ if(!prev||timestamp(record.date)>timestamp(prev.date)) archived.set(id,{...record,eventId:id});
 }
 // Retain full details when a past event remains in the source feed.
 for(const e of events) {
