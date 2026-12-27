@@ -137,13 +137,15 @@ const upcoming=active.filter(e=>!e.timeTBD&&Date.parse(e.end)>=now);
 const featured=upcoming.filter(e=>e.featured);
 const ordered=[...featured,...upcoming].filter((e,i,a)=>a.findIndex(x=>x.id===e.id)===i);
 const shortlist=[];
+const seriesKey=e=>[e.title,e.venue].map(v=>String(v||'').normalize('NFKC').toLowerCase().replace(/[\s]+/g,' ').trim()).join('|');
+const notRepeated=e=>!shortlist.some(x=>seriesKey(x)===seriesKey(e));
 for(const e of ordered) {
  if(shortlist.length===3)break;
- if(!shortlist.some(x=>dayKey(new Date(x.start))===dayKey(new Date(e.start))))shortlist.push(e);
+ if(notRepeated(e)&&!shortlist.some(x=>dayKey(new Date(x.start))===dayKey(new Date(e.start))))shortlist.push(e);
 }
 for(const e of ordered) {
  if(shortlist.length===3)break;
- if(!shortlist.some(x=>x.id===e.id))shortlist.push(e);
+ if(notRepeated(e))shortlist.push(e);
 }
 // Pick illustrative art, never actual photos of the named event or performer.
 function weekendArtwork(e) {
