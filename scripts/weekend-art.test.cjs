@@ -30,3 +30,11 @@ test('three events in the same lane get a text tile once relevant images run out
  assert.equal(photos.length,6);
  assert.equal([...html.matchAll(/class="weekend-art weekend-art-empty"/g)].length,1);
 });
+
+test('repeated series across dates never fills multiple Weekend Edit picks',t=>{
+ const {html}=build(t,events=>{
+  const a=events[0],b=events[1],c=events[2];
+  return [{...a,featured:true,title:'Shared Exhibition',venue:'Same Gallery',start:'2026-12-14T19:00:00Z',end:'2026-12-14T23:00:00Z'},{...a,id:'repeat-series-next-day',featured:true,title:' Shared Exhibition ',venue:'Same Gallery',start:'2026-12-15T19:00:00Z',end:'2026-12-15T23:00:00Z'},{...b,featured:true,start:'2026-12-14T20:00:00Z',end:'2026-12-14T23:00:00Z'},{...c,featured:true,start:'2026-12-16T19:00:00Z',end:'2026-12-16T23:00:00Z'}];
+ });
+ assert.equal([...html.matchAll(/<h3><a[^>]*>\s*Shared Exhibition\s*<\/a><\/h3>/g)].length,1);
+});

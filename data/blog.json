@@ -1703,5 +1703,92 @@
         "url": "https://dfwdaily.midnightmeta.dev/events.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-27-the-quiet-side-of-dfw",
+    "date": "2026-12-27",
+    "series": "The Detour",
+    "title": "The Quiet Side of DFW: Art, Early Countdowns and a January Reset",
+    "description": "A slower holiday-week itinerary across Plano, McKinney, Dallas and Fort Worth: discover local art, daylight celebrations and family-friendly museum programs.",
+    "topics": [
+      "Art",
+      "New Year’s Eve",
+      "family",
+      "North Texas",
+      "museums",
+      "January"
+    ],
+    "sections": [
+      {
+        "heading": "Make space for art",
+        "paragraphs": [
+          "In Plano, ArtCentre of Plano’s James Gilbreath exhibition resumes its regular Saturday hours January 2. McKinney’s guided downtown art tour is another way to see the city at walking pace. Check holiday opening hours and registration before setting out."
+        ]
+      },
+      {
+        "heading": "Celebrate on your own clock",
+        "paragraphs": [
+          "On December 31, TUPPS in McKinney offers a family-friendly afternoon celebration with a 2 PM countdown. In Grapevine, Messina Hof lists its early evening Midnight in Messina celebration. Allen has an afternoon hockey game and a separate late-night live-music celebration. Use the dedicated New Year’s Eve filter to find options closer to home."
+        ]
+      },
+      {
+        "heading": "Start the year with a museum stop",
+        "paragraphs": [
+          "January 2 offers a free first Saturday at the Nasher, with family activities during the day, plus a registered printmaking workshop at the Carter in Fort Worth. The Perot Museum’s soccer exhibition is another option; admission and exhibition tickets are separate."
+        ]
+      },
+      {
+        "heading": "Plan a little, leave room for surprise",
+        "paragraphs": [
+          "Treat the rolling seven-day radar as a starting point rather than a promise of availability. Check venue hours, weather, ticket inventory and return transportation. Quiet days can still be memorable without rushing from one thing to the next."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "ArtCentre of Plano",
+        "url": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r"
+      },
+      {
+        "name": "Emerald City Band",
+        "url": "https://www.emeraldcityband.com/event/emerald-city-band/rock-27/thu-dec-31-2026-800pm"
+      },
+      {
+        "name": "Credit Union of Texas Event Center",
+        "url": "https://www.cutxeventcenter.com/events/detail/allen-americans-v-savannah-ghost-pirates-dec-31-2026"
+      },
+      {
+        "name": "Messina Hof",
+        "url": "https://messinahof.com/events/midnight-in-messina-grapevine/"
+      },
+      {
+        "name": "TUPPS Brewery",
+        "url": "https://tuppsbrewery.com/upcoming-events/"
+      },
+      {
+        "name": "Nasher Sculpture Center",
+        "url": "https://www.nashersculpturecenter.org/programs-events/event/id/2323"
+      },
+      {
+        "name": "Amon Carter Museum of American Art",
+        "url": "https://www.cartermuseum.org/events/family-workshop-print-party"
+      },
+      {
+        "name": "Visit McKinney",
+        "url": "https://www.visitmckinney.com/events/guided-art-tour-x9vmxgev"
+      },
+      {
+        "name": "Perot Museum",
+        "url": "https://www.perotmuseum.org/exhibits/soccer-more-than-a-game/"
+      },
+      {
+        "name": "New Year’s Eve guide",
+        "url": "https://dfwdaily.midnightmeta.dev/new-years-eve/"
+      },
+      {
+        "name": "Event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      }
+    ]
   }
 ]
