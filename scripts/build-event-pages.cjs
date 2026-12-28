@@ -91,6 +91,50 @@ body.event-detail-page{margin:0;max-width:100%;overflow-x:clip;background:#142a3
 </style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · '+esc(e.timeNote || 'Hours: See organizer'):''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<div class="dfw-event-actions"><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${share.button(e)}</div>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script><script src="${share.scriptUrl}" defer></script></body></html>`;
  fs.writeFileSync(path.join(eventDir,slug),html);
 }
+// Preserve previously published IDs using the append-only feed change ledger.
+// An old URL is not proof of cancellation; only publish facts we actually retained.
+// Active pages win over historical records. Unknown URLs remain genuine 404s.
+const historyPath=path.join(root,'data/changelog.json');
+const history=fs.existsSync(historyPath)?JSON.parse(fs.readFileSync(historyPath,'utf8')):[];
+if(!Array.isArray(history)) throw Error('Expected array of event change records');
+const archived=new Map();
+const safeId=id=>typeof id==='string'&&/^[a-z0-9][a-z0-9_-]*$/i.test(id);
+const timestamp=x=>Number.isFinite(Date.parse(x))?Date.parse(x):-Infinity;
+// Older changelog records stored the event ID in a typed commit-scoped key.
+function historyEventId(record) {
+ if(!record||!['added','removed'].includes(record.type)) return null;
+ if(safeId(record.eventId)) return record.eventId;
+ if(typeof record.id!=='string') return null;
+ const match=/^(added|removed):[a-f0-9]{40}:([a-z0-9][a-z0-9_-]*)$/i.exec(record.id);
+ return match&&match[1]===record.type&&safeId(match[2])?match[2]:null;
+}
+for(const record of history) {
+ const id=historyEventId(record);
+ if(!id||!record.title) continue;
+ const prev=archived.get(id);
+ if(!prev||timestamp(record.date)>timestamp(prev.date)) archived.set(id,{...record,eventId:id});
+}
+// Retain full details when a past event remains in the source feed.
+for(const e of events) {
+ if(!e||!safeId(e.id)||!e.title||!Number.isFinite(Date.parse(e.end))||Date.parse(e.end)>=+clock) continue;
+ archived.set(e.id,{...archived.get(e.id),...e,eventId:e.id});
+}
+for(const [id,record] of archived) {
+ const slug=id+'.html';
+ if(keep.has(slug)) continue;
+ const canonical=base+eventPath({id});
+ const title=esc(record.title);
+ const area=record.area?'<p>Location: '+esc(record.area)+'</p>':'';
+ const venue=record.venue?'<p>Venue: '+esc(record.venue)+'</p>':'';
+ const date=Number.isFinite(Date.parse(record.start))?'<p>Originally listed for: '+esc(new Intl.DateTimeFormat('en-US',{timeZone:zone,dateStyle:'full'}).format(new Date(record.start)))+'</p>':'';
+ const sourceLink=typeof record.url==='string'&&/^https:\/\//i.test(record.url)?'<p><a href="'+esc(record.url)+'" rel="noopener noreferrer">Original event source ↗</a></p>':'';
+ const note=record.type==='removed'&&Number.isFinite(Date.parse(record.date))?'<p>Removed from the rolling feed on '+esc(new Intl.DateTimeFormat('en-US',{timeZone:zone,dateStyle:'long'}).format(new Date(record.date)))+'.</p>':'';
+ const description=record.start&&record.description?'<p>'+esc(record.description)+'</p>':'';
+ const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,follow"><title>'+title+' | Out &amp; About DFW — Event archive</title><link rel="canonical" href="'+esc(canonical)+'"><link rel="stylesheet" href="/styles.css"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"></head><body><main style="max-width:48rem;margin:3rem auto;padding:1rem"><p><a href="/">Out &amp; About DFW</a></p><h1>'+title+'</h1><p><strong>Archived listing — not in the current event guide.</strong></p><p>This event may have ended, been rescheduled, or been removed from the rolling guide. This is not a cancellation notice; verify current details with the organizer.</p>'+area+venue+date+note+description+sourceLink+'<p><a href="/events">Browse current DFW events →</a></p></main></body></html>';
+ fs.writeFileSync(path.join(eventDir,slug),html);
+ keep.add(slug);
+}
+// Never resurrect an unknown event as a generic 200 or redirect it to the homepage.
 for(const filename of fs.readdirSync(eventDir)) {
  if(filename.endsWith('.html')&&!keep.has(filename)) fs.unlinkSync(path.join(eventDir,filename));
 }

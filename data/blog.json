@@ -1790,5 +1790,94 @@
         "url": "https://dfwdaily.midnightmeta.dev/events.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-28-the-hidden-room-first-day-trails",
+    "series": "The Detour",
+    "title": "The Hidden Room: Six First Day Hikes and a Different Kind of New Year",
+    "description": "Six January 1 outings beyond the countdown: historic homesteads, lakeside sunsets, a quiet dinosaur trail and a dog-welcome photo hike.",
+    "date": "2026-12-28",
+    "topics": [
+      "First Day Hikes",
+      "Texas state parks",
+      "dogs",
+      "Glen Rose",
+      "Cedar Hill",
+      "Cleburne",
+      "New Year",
+      "outdoor activities"
+    ],
+    "sections": [
+      {
+        "heading": "A choose-your-own trail day in Glen Rose",
+        "paragraphs": [
+          "Dinosaur Valley State Park offers two separate experiences on January 1. Take an easy ranger-led half-mile Monarch Trail stroll at 10 AM, or make a self-guided photo hike anytime during the listed 8:30 AM–4 PM window. The latter welcomes leashed dogs; check trail access and the park’s admission requirements. The photo hike is not a guided all-day tour."
+        ]
+      },
+      {
+        "heading": "A different view of Cedar Hill",
+        "paragraphs": [
+          "Cedar Hill State Park has three distinct ranger departures: Penn Farm at 10 AM, Talala Trail at 1 PM and a Shoreline walk at 5 PM. Start with the shortest walk if you want an easier morning. Cleburne State Park’s historic spillway hike starts at 10 AM, with a moderate route and an optional longer continuation. These are separate events, not a continuous schedule."
+        ]
+      },
+      {
+        "heading": "The midnight-to-morning transition",
+        "paragraphs": [
+          "If your plans start on December 31, browse the New Year’s Eve guide before deciding where to make the countdown. Sundance Square’s plaza event continues until 2 AM, while Trinity Metro’s free fare window for its Tarrant County bus, TEXRail and On-Demand ends at midnight. Check the holiday rider alert, exact return service and street closures. The Southside On-Demand extension to 1 AM is limited to that zone, not a promise of a ride from the plaza."
+        ]
+      },
+      {
+        "heading": "Back in town",
+        "paragraphs": [
+          "The first weekend brings an Irving Arts Center guided gallery tour on January 2 and a drawing class for children at the Modern on January 3. Look at the event directory and Pet-Friendly listings before setting out, and distinguish a special guest-dog event from ordinary venue rules. Park passes, workshop spaces, ticket prices and weather can change."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Dinosaur Valley Monarch Trail stroll",
+        "url": "https://tpwd.texas.gov/calendar/dinosaur-valley/first-day-stroll-on-the-monarch-trail/"
+      },
+      {
+        "name": "Dinosaur Valley photo hike",
+        "url": "https://tpwd.texas.gov/calendar/dinosaur-valley/self-ie-guided-first-day-hike"
+      },
+      {
+        "name": "Cedar Hill First Day hikes",
+        "url": "https://tpwd.texas.gov/calendar/cedar-hill/copy_of_first-day-of-2026-hikes"
+      },
+      {
+        "name": "Cleburne First Day hike",
+        "url": "https://tpwd.texas.gov/calendar/cleburne/copy_of_first-day-hike"
+      },
+      {
+        "name": "Trinity Metro holiday rider alert",
+        "url": "https://ridetrinitymetro.org/holiday-rider-alert-for-dec-26-jan-27/"
+      },
+      {
+        "name": "Downtown Fort Worth street closures",
+        "url": "https://www.dfwi.org/get-around/street-closures"
+      },
+      {
+        "name": "TEXRail schedule",
+        "url": "https://ridetrinitymetro.org/texrail-schedule/"
+      },
+      {
+        "name": "Irving Arts Center",
+        "url": "https://www.irvingartscenter.com/tickets-events/first-saturday-guided-gallery-tour/"
+      },
+      {
+        "name": "Modern Art Museum of Fort Worth",
+        "url": "https://www.themodern.org/program/drawing-collection-children-8"
+      },
+      {
+        "name": "New Year’s Eve guide",
+        "url": "https://dfwdaily.midnightmeta.dev/new-years-eve/"
+      },
+      {
+        "name": "Event directory",
+        "url": "https://dfwdaily.midnightmeta.dev/events.html"
+      }
+    ]
   }
 ]
