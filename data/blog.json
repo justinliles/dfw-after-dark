@@ -1879,5 +1879,66 @@
         "url": "https://dfwdaily.midnightmeta.dev/events.html"
       }
     ]
+  },
+  {
+    "slug": "2026-12-29-the-weekend-edit-two-different-new-years",
+    "series": "The Weekend Edit",
+    "title": "A New Year on Your Own Terms",
+    "description": "Dinner, a midnight show, or an easy afternoon on the first day of 2027.",
+    "date": "2026-12-29",
+    "sections": [
+      {
+        "heading": "A table before the countdown",
+        "paragraphs": [
+          "The Legacy West calendar lists a four-course wine dinner at ŌMA from 7 to 10 PM on December 31. The Henry has a three-course dinner for $85 per guest; the regular dinner menu will not be served. Verify reservations and available seats before making plans."
+        ]
+      },
+      {
+        "heading": "Make midnight the main event",
+        "paragraphs": [
+          "At Legacy Hall, MJ Live performs in the outdoor Box Garden with three DJs and a midnight balloon drop. Doors are listed at 8 PM, showtime at 9 PM, and entry is 21+. Across Dallas, the Village Country Club hosts a two-floor Saints & Sinners celebration from 9 PM to 2 AM, also 21+. Plan transport home in advance."
+        ]
+      },
+      {
+        "heading": "Start 2027 outdoors or with friends",
+        "paragraphs": [
+          "The Johnson Branch First Day Hike has two routes, meeting at different parking lots. The Lone Oak Road bridge closure means drivers should route through Valley View and follow the official park alert. Reserve a park day pass if available. Over Under in Dallas has a free-entry New Year’s Day football watch party starting at 11 AM. Assembly Park’s nightly lights continue through January 6; the rolling guide lists the dates that fall within this week."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Legacy West dining calendar",
+        "url": "https://www.legacywest.com/eventcalendar"
+      },
+      {
+        "name": "Renaissance hotel ticket page",
+        "url": "https://www.eventbrite.com/e/new-years-eve-wine-dinner-at-oma-tickets-2004246284590"
+      },
+      {
+        "name": "Legacy Hall event",
+        "url": "https://legacyfoodhall.com/event/new-years-eve-2027-with-michael-jackson-tribute-mj-live/"
+      },
+      {
+        "name": "The Village Dallas celebration",
+        "url": "https://www.thevillagedallas.com/event/saints-sinners-new-years-eve-2027/"
+      },
+      {
+        "name": "TPWD park alerts",
+        "url": "https://tpwd.texas.gov/state-parks/ray-roberts-lake/alert"
+      },
+      {
+        "name": "Johnson Branch hiking details",
+        "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-johnson-branch-unit/special-events/1st-day-hike-guided-2027/"
+      },
+      {
+        "name": "Over Under watch party",
+        "url": "https://www.thevillagedallas.com/event/new-years-day-bowl-games-watch-party-at-over-under/"
+      },
+      {
+        "name": "Assembly Park",
+        "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3"
+      }
+    ]
   }
 ]
