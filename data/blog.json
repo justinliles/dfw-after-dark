@@ -1940,5 +1940,50 @@
         "url": "https://www.assemblyparkplano.com/event-details/holiday-lights-3"
       }
     ]
+  },
+  {
+    "slug": "2026-12-30-the-detour-first-day-on-the-trail",
+    "series": "The Detour",
+    "title": "Start the Year on the Trail",
+    "description": "Two ranger-led First Day hikes and a nearby option for a slower start to 2027.",
+    "date": "2026-12-30",
+    "sections": [
+      {
+        "heading": "A morning on the Black Trail",
+        "paragraphs": [
+          "Lake Mineral Wells State Park offers an 8:30–10 AM ranger-led hike on January 1. Meet at Cross Timbers Trailhead for a 2.3-mile easy-grade route."
+        ]
+      },
+      {
+        "heading": "An afternoon by the water",
+        "paragraphs": [
+          "The separate Red Trail walk begins at 2 PM at Penitentiary Hollow. The 1.5-mile loop has moderate terrain. Both programs are included with regular park admission; check availability and alerts before driving."
+        ]
+      },
+      {
+        "heading": "Plan your route before you leave",
+        "paragraphs": [
+          "At Ray Roberts Johnson Branch, choose the January 1 guided walk and check the official park alert because the Lone Oak Road bridge is closed. Wear appropriate shoes, bring water and confirm weather conditions. These are New Year’s Day plans, not midnight countdowns."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "TPWD Black Trail guided hike",
+        "url": "https://tpwd.texas.gov/calendar/lake-mineral-wells/guided-first-day-hike-black-trail/"
+      },
+      {
+        "name": "TPWD Red Trail guided hike",
+        "url": "https://tpwd.texas.gov/calendar/lake-mineral-wells/guided-first-day-hike-red-trail/"
+      },
+      {
+        "name": "Lake Mineral Wells alert",
+        "url": "https://tpwd.texas.gov/state-parks/lake-mineral-wells/alert"
+      },
+      {
+        "name": "Ray Roberts Lake alerts",
+        "url": "https://tpwd.texas.gov/state-parks/ray-roberts-lake/alert"
+      }
+    ]
   }
 ]

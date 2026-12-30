@@ -18,6 +18,9 @@ const today = dayKey(clock);
 const after = n => {const [y,m,d]=today.split('-').map(Number);return new Date(Date.UTC(y,m-1,d+n,18));};
 const last = dayKey(after(6));
 const events = JSON.parse(fs.readFileSync(path.join(root,'data/events.json'),'utf8'));
+// Only display end hours independently verified against the exact current listing and source.
+const endEvidencePath=path.join(root,'data/event-time-evidence.json');
+const endEvidence=fs.existsSync(endEvidencePath)?JSON.parse(fs.readFileSync(endEvidencePath,'utf8')):{};
 if(!Array.isArray(events)) throw Error('Expected array of events');
 const valid = events.filter(e=>e && e.id && e.title && e.venue && e.area && e.address && /^https:\/\//.test(e.url||'') && Number.isFinite(Date.parse(e.start)) && Number.isFinite(Date.parse(e.end)) && Date.parse(e.end)>=Date.parse(e.start) && dayKey(new Date(e.end))>=today && dayKey(new Date(e.start))<=last);
 const unique = new Map(valid.map(e=>[e.id,e]));
@@ -47,10 +50,21 @@ function dateLabel(e) {
  }
  return new Intl.DateTimeFormat('en-US',{timeZone:zone,dateStyle:'full',...(e.timeTBD?{}:{timeStyle:'short'})}).format(d);
 }
+function detailDateLabel(e) {
+ const label=dateLabel(e);
+ const proof=Object.prototype.hasOwnProperty.call(endEvidence,e.id)?endEvidence[e.id]:null;
+ const officialSource=e.sourceUrl||e.url;
+ if (!proof || e.timeTBD || e.endTBD || proof.start!==e.start || proof.end!==e.end || proof.source!==officialSource || !/^https:\/\//.test(officialSource||'') || !/^\d{4}-\d{2}-\d{2}$/.test(proof.checked||'') || proof.checked>today || dayKey(new Date(e.start))<today) return label;
+ const sameDay=dayKey(new Date(e.start))===dayKey(new Date(e.end));
+ const fmt=new Intl.DateTimeFormat('en-US',{timeZone:zone,...(sameDay?{timeStyle:'short'}:{dateStyle:'full',timeStyle:'short'})});
+ const labels={seating:'Seatings through ',gallery:'Gallery hours through ',menu:'Special hours through '};
+ if(proof.kind && !Object.hasOwn(labels,proof.kind)) return label;
+ return label+' · '+(proof.kind?labels[proof.kind]:'Ends ')+fmt.format(new Date(e.end))+' (Central time)';
+}
 function schemaFor(e,url) {
  // Do not use date-local midnight placeholders as confirmed event hours in structured data.
  if(e.timeTBD) return null;
- const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,...(e.endTBD?{}:{endDate:e.end}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
+ const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,...((e.endTBD || (endEvidence[e.id]?.kind && ['seating','gallery','menu'].includes(endEvidence[e.id].kind)))?{}:{endDate:e.end}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
  // Price strings with ranges/fees are not safe numeric offers; never infer availability.
  if(/^free$/i.test(String(e.price||'').trim())) schema.isAccessibleForFree=true;
  return schema;
@@ -88,7 +102,7 @@ body.event-detail-page{margin:0;max-width:100%;overflow-x:clip;background:#142a3
 .event-detail-page .event-title{font-size:clamp(2rem,10vw,2.8rem);line-height:1.12;letter-spacing:-.025em;margin:.8rem 0 1.5rem}
 .event-detail-page .event-cta{width:100%}
 }
-</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(dateLabel(e))}${e.timeTBD?' · '+esc(e.timeNote || 'Hours: See organizer'):''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<div class="dfw-event-actions"><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${share.button(e)}</div>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script><script src="${share.scriptUrl}" defer></script></body></html>`;
+</style></head><body class="event-detail-page"><header class="event-header"><div class="event-brand"><a href="/">✳ Out &amp; About DFW</a></div><nav class="event-nav" aria-label="Event navigation"><a href="/">Home</a><a href="/events.html">All events</a><a href="/mood.html">Mood Finder</a><a href="/saved.html">Saved Plans<span data-dfw-count></span></a></nav></header><main class="event-shell"><p class="event-kicker">${esc(e.category||'Local event')} · ${esc(e.area)}</p><h1 class="event-title">${esc(e.title)}</h1><div class="event-info"><p>📅 ${esc(detailDateLabel(e))}${e.timeTBD?' · '+esc(e.timeNote || 'Hours: See organizer'):''}</p><p>📍 ${esc(e.venue)} · ${esc(e.address)}</p><p>🎟 ${esc(e.price||'Price: See organizer')}</p></div><p class="event-description">${esc(e.description||'')}</p>${family.badge(e,true)}<div class="dfw-event-actions"><a class="event-cta" href="${esc(e.url)}" rel="noopener noreferrer" target="_blank">Official event details ↗</a>${share.button(e)}</div>${source(e)}<div data-dfw-event="${esc(e.id)}" data-dfw-save-only></div><p class="event-note">Confirm schedule, admission policies and tickets with the organizer.</p><a class="event-back" href="/events.html">← Browse more DFW events</a></main><footer class="foot"><div class="wrap"><nav class="intake-footer-links" aria-label="Get involved"><a href="/advertise/">Advertise With Us</a><a href="/submit-event/">Submit Your Event</a></nav></div></footer><script src="/saved-plans.js" defer></script><script src="${share.scriptUrl}" defer></script></body></html>`;
  fs.writeFileSync(path.join(eventDir,slug),html);
 }
 // Preserve previously published IDs using the append-only feed change ledger.
