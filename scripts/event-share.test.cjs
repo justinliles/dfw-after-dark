@@ -34,8 +34,7 @@ test('built event markup has canonical share, initial social metadata, image fal
  const sandbox=fs.mkdtempSync(path.join(os.tmpdir(),'dfw-share-test-'));
  try {
   for(const file of ['scripts/build-event-pages.cjs','family-picks.js','saved-plans.js','event-share.js','index.html','events.html','data/events.json']) {fs.mkdirSync(path.dirname(path.join(sandbox,file)),{recursive:true});fs.copyFileSync(path.join(__dirname,'..',file),path.join(sandbox,file));}
-  const events=JSON.parse(fs.readFileSync(path.join(sandbox,'data/events.json')));
-  const sample=events.find(e=>e.id===id);
+  const sample=JSON.parse(fs.readFileSync(path.join(__dirname,'fixtures/event-share.json')));
   assert.ok(sample); assert.equal(sample.image,undefined); assert.equal(sample.timeTBD,true);
   fs.writeFileSync(path.join(sandbox,'data/events.json'),JSON.stringify([sample,{...sample,id:'test-unknown',title:'Plain Neighborhood Gathering',category:'Other',timeTBD:false,endTBD:false,start:'2026-12-19T12:00:00-06:00',end:'2026-12-19T14:00:00-06:00'}]));
   child.execFileSync(process.execPath,['scripts/build-event-pages.cjs'],{cwd:sandbox,env:{...process.env,DFW_BUILD_NOW:'2026-12-17T15:00:00Z'}});

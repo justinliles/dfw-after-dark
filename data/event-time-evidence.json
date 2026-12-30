@@ -1,0 +1,41 @@
+{
+  "denton-north-branch-library-noon-nye-2026-12-31": {
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "source": "https://denton.bibliocommons.com/v2/events/6af8eb42ec8cc5003a2406d8",
+    "checked": "2026-12-30"
+  },
+  "mckinney-walls-of-clay-noon-nye-2026-12-31": {
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "source": "https://wallsofclaymckinney.com/event/12-31-2026-noon-years-eve-celebration-downtown-mckinney-1000-am-1200-pm-registration-fee/",
+    "checked": "2026-12-30"
+  },
+  "frisco-pga-ryder-cup-grille-nye-2026-12-31": {
+    "start": "2026-12-31T11:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "source": "https://www.pgafrisco.com/events/new-years-eve-special-at-ryder-cup-grille/",
+    "checked": "2026-12-30",
+    "kind": "menu"
+  },
+  "southlake-ferah-new-years-dinner-2026-12-31": {
+    "start": "2026-12-31T15:00:00-06:00",
+    "end": "2026-12-31T21:00:00-06:00",
+    "source": "https://www.ferahtexmed.com/southlakenewyears",
+    "checked": "2026-12-30",
+    "kind": "seating"
+  },
+  "fort-worth-museum-noon-years-2026-12-31": {
+    "start": "2026-12-31T10:00:00-06:00",
+    "end": "2026-12-31T12:00:00-06:00",
+    "source": "https://www.fwmuseum.org/calendar/noon-years-eve/2026-12-31/",
+    "checked": "2026-12-30"
+  },
+  "plano-gilbreath-art-2026-12-30": {
+    "start": "2026-12-30T10:00:00-06:00",
+    "end": "2026-12-30T17:00:00-06:00",
+    "source": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r",
+    "checked": "2026-12-30",
+    "kind": "gallery"
+  }
+}

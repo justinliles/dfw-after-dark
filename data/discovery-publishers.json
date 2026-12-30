@@ -46,6 +46,13 @@
       "adapter": "arboretum",
       "mode": "family-discovery",
       "requiresOrganizerVerification": true
+    },
+    {
+      "id": "eventnoire-dallas",
+      "name": "Eventnoire Dallas",
+      "url": "https://www.eventnoire.com/discover?location=Dallas_TX",
+      "mode": "editorial-discovery",
+      "requiresOrganizerVerification": true
     }
   ]
 }
