@@ -79,6 +79,8 @@
     }
     const empty = document.getElementById('city-events-empty');
     if (empty) empty.hidden = list.children.length > 0;
+    const fallback = document.getElementById('city-events-fallback');
+    if (fallback) fallback.hidden = list.children.length > 0;
   }
   function topButton() {
     const button = document.getElementById('back-to-top');

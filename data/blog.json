@@ -1985,5 +1985,50 @@
         "url": "https://tpwd.texas.gov/state-parks/ray-roberts-lake/alert"
       }
     ]
+  },
+  {
+    "slug": "2026-12-31-the-detour-midnight-with-a-way-home",
+    "series": "The Detour",
+    "title": "Midnight with a Way Home",
+    "description": "A final New Year’s Eve field guide to downtown fireworks, the last train and watching from home.",
+    "date": "2026-12-31",
+    "sections": [
+      {
+        "heading": "Choose a real public vantage point",
+        "paragraphs": [
+          "Reunion Tower’s fireworks display is scheduled for 11:59 PM Central on December 31. The organizer says the tower lawn and observation deck are not public viewing areas for the show; use only accessible public viewpoints. Both separately advertised Crown Block dinner and Crown Room party are marked sold out. A reservation link is not proof of available entry."
+        ]
+      },
+      {
+        "heading": "Plan the return before the toast",
+        "paragraphs": [
+          "DART fares are waived from 5 PM through the end of service on December 31. Its NYE schedule lists final West End departures on January 1: Red Line to Parker Road at 2:07 AM and Westmoreland at 1:19 AM; Blue Line to Rowlett at 1:19 AM and UNT Dallas at 1:16 AM; Green Line to North Carrollton at 1:26 AM and Buckner at 1:29 AM. Check operator alerts and transfers. TRE runs its regular December 31 service and does not run January 1; avoid relying on an assumed midnight through connection."
+        ]
+      },
+      {
+        "heading": "An evening in is still an evening out of the ordinary",
+        "paragraphs": [
+          "Watch the special on NBC5-KXAS from 11:30 PM until 12:30 AM Central, or use the official Reunion Tower YouTube stream linked from the organizer page. The best plan is the one that ends with everyone safely home."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Reunion Tower NYE official viewing and sold-out notices",
+        "url": "https://reuniontower.com/things-to-do/new-years-eve/"
+      },
+      {
+        "name": "DART New Year’s Eve official ride and final rail schedule",
+        "url": "https://www.dart.org/about/news-and-events/dart-holiday-event/new-year%27s-eve"
+      },
+      {
+        "name": "TRE holiday rider alert",
+        "url": "https://trinityrailwayexpress.org/holiday-rider-alert/"
+      },
+      {
+        "name": "City of Dallas public safety and access memo",
+        "url": "https://dallascityhall.com/government/citymanager/Documents/FY26-27%20Memos/Combined%20Memos_%2012112026.pdf"
+      }
+    ]
   }
 ]
