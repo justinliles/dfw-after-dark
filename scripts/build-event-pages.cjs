@@ -75,7 +75,7 @@ for(const e of active) {
  const url=base+eventPath(e);
  const json=schemaFor(e,url);
  const head=json?'<script type="application/ld+json">'+JSON.stringify(json).replace(/</g,'\\u003c')+'</script>':'';
- const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102B36"><title>${esc(e.title)} | Out & About DFW</title><meta name="description" content="${esc(e.description||e.title)}"><link rel="canonical" href="${url}"><link rel="stylesheet" href="/styles.css?v=20261217-share">${socialFor(e,url)}${head}
+ const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#102B36"><title>${esc(e.title)} | Out & About DFW</title><meta name="description" content="${esc(e.description||e.title)}"><link rel="canonical" href="${url}"><link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css?v=20261217-share">${socialFor(e,url)}${head}
 <style>
 *,*::before,*::after{box-sizing:border-box}
 html{max-width:100%;overflow-x:clip}
