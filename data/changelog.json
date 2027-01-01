@@ -1,5 +1,13 @@
 [
   {
+    "id": "tech:138119883c0e11bc2dde46813db78f143fef4474",
+    "type": "technology",
+    "date": "2027-01-01T15:05:44+00:00",
+    "title": "DFW Daily: January 1 verified events and seasonal guide rollover",
+    "description": "Website files updated: assets/new-years-eve.css",
+    "commitUrl": "https://github.com/justinliles/dfw-after-dark/commit/138119883c0e11bc2dde46813db78f143fef4474"
+  },
+  {
     "id": "batch:d8612989f23fc1f0efa8d46024389e3478c77e8f:added:dallas-aac-blackhawks-2027-01-02",
     "type": "added",
     "date": "2027-01-01T15:01:40+00:00",
