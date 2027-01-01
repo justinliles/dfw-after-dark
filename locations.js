@@ -37,10 +37,10 @@
   }
   const read = path => fetch(path).then(r => r.ok ? r.json() : null).catch(() => null);
   async function loadLocations() {
-    const [boundaries, geocodes, venues] = await Promise.all([read('/data/north-texas-counties.json'),read('/data/venue-coordinates.json'),read('/data/venue-counties.json')]);
+    const [boundaries, geocodes, venues, cityPoints] = await Promise.all([read('/data/north-texas-counties.json'),read('/data/venue-coordinates.json'),read('/data/venue-counties.json'),read('/data/texas-city-points.json')]);
     return {enrich(e) {
       const located = normalize(e, geocodes);
-      return {...located, _county:countyFor(located,boundaries,venues)};
+      return {...located, _county:countyFor(located,boundaries,venues), _mapCity:cityPoints?.places?.[slug(e.area)] || null};
     }};
   }
   function cityCounts(events) {

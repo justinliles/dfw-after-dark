@@ -1,7 +1,7 @@
 {
-  "source": "U.S. Census Geocoder: Public_AR_Current, exact public street-address matches. Street positions are approximate.",
+  "source": "U.S. Census Geocoder: Public_AR_Current, exact public street-address matches. Street positions are interpolated/approximate; use the organizer for directions.",
   "sourceUrl": "https://geocoding.geo.census.gov/geocoder/",
-  "asOf": "2026-12-03",
+  "asOf": "2027-01-01",
   "addresses": {
     "1 nature place, mckinney, tx 75069": [
       33.161431,
@@ -238,6 +238,406 @@
     "902 e 16th st, plano, tx 75074": [
       33.021322,
       -96.702743
+    ],
+    "3200 darnell st, fort worth, tx 76107": [
+      32.748632,
+      -97.36321
+    ],
+    "2146 gilford street, dallas, tx 75235": [
+      32.833731,
+      -96.859549
+    ],
+    "1515 young street, dallas, tx 75201": [
+      32.778322,
+      -96.794933
+    ],
+    "5626 royal lane, dallas, tx 75229": [
+      32.89475,
+      -96.813416
+    ],
+    "8687 north central expressway suite 1514, dallas, tx 75225": [
+      32.869462,
+      -96.770782
+    ],
+    "6990 belt line road, dallas, tx 75254": [
+      32.949878,
+      -96.784852
+    ],
+    "302 west tenth street, dallas, tx 75208": [
+      32.745007,
+      -96.826584
+    ],
+    "1350 manufacturing st, #109, dallas, tx 75207": [
+      32.797475,
+      -96.829798
+    ],
+    "5800 park road 21, cleburne, tx 76033": [
+      32.256833,
+      -97.545679
+    ],
+    "3000 main st, dallas, tx 75226": [
+      32.78445,
+      -96.780475
+    ],
+    "3121 ross ave, dallas, tx 75204": [
+      32.793685,
+      -96.791296
+    ],
+    "200 s weaver st, gainesville, tx 76240": [
+      33.623232,
+      -97.147864
+    ],
+    "15150 preston rd, dallas, tx 75248": [
+      32.955114,
+      -96.804211
+    ],
+    "100 pw 4137, pilot point, tx 76258": [
+      33.366171,
+      -97.010656
+    ],
+    "6525 forest ln, dallas, tx 75230": [
+      32.909549,
+      -96.793634
+    ],
+    "100 pw 4153, valley view, tx 76272": [
+      33.429987,
+      -97.056068
+    ],
+    "6200 k avenue, plano, tx 75074": [
+      33.05843,
+      -96.689629
+    ],
+    "502 oakland st, denton, tx 76201": [
+      33.218181,
+      -97.131366
+    ],
+    "10822 fm 2475, wills point, tx 75169": [
+      32.845538,
+      -95.99361
+    ],
+    "3656 howell st, dallas, tx 75204": [
+      32.805358,
+      -96.794646
+    ],
+    "9305 preston rd, frisco, tx 75033": [
+      33.153822,
+      -96.803519
+    ],
+    "1600 gendy st, fort worth, tx 76107": [
+      32.742319,
+      -97.368535
+    ],
+    "1200 ballpark way, arlington, tx 76011": [
+      32.754192,
+      -97.081145
+    ],
+    "2927 maple ave, dallas, tx 75201": [
+      32.797387,
+      -96.806723
+    ],
+    "50 park road 20, denison, tx 75020": [
+      33.810102,
+      -96.600036
+    ],
+    "1629 park rd 59, glen rose, tx 76043": [
+      32.244454,
+      -97.811113
+    ],
+    "1570 w fm 1382, cedar hill, tx 75104": [
+      32.613295,
+      -96.967431
+    ],
+    "3020 n locust st, denton, tx 76209": [
+      33.242624,
+      -97.131748
+    ],
+    "1340 manufacturing st, dallas, tx 75207": [
+      32.797319,
+      -96.82983
+    ],
+    "5959 grove lane, the colony, tx 75056": [
+      33.070287,
+      -96.858136
+    ],
+    "2520 rodeo plaza, fort worth, tx 76164": [
+      32.790466,
+      -97.348153
+    ],
+    "100 w eldorado pkwy, little elm, tx 75068": [
+      33.158926,
+      -96.94019
+    ],
+    "950 e lawther dr, dallas, tx 75218": [
+      32.826857,
+      -96.715478
+    ],
+    "3311 sw green oaks blvd, arlington, tx 76017": [
+      32.65904,
+      -97.161243
+    ],
+    "2922 martin luther king jr. blvd., dallas, tx 75215": [
+      32.770412,
+      -96.766837
+    ],
+    "2201 n field st, dallas, tx 75201": [
+      32.788246,
+      -96.806561
+    ],
+    "1201 municipal way, grapevine, tx 76051": [
+      32.929251,
+      -97.076716
+    ],
+    "18505 midway road, dallas, tx 75287": [
+      33.00327,
+      -96.843901
+    ],
+    "285 shady oaks dr, southlake, tx 76092": [
+      32.944034,
+      -97.159565
+    ],
+    "8000 dallas pkwy, frisco, tx 75034": [
+      33.143282,
+      -96.838688
+    ],
+    "2001 flora st, dallas, tx 75201": [
+      32.787831,
+      -96.80019
+    ],
+    "200 w virginia st, mckinney, tx 75069": [
+      33.198021,
+      -96.616733
+    ],
+    "402 e louisiana st, mckinney, tx 75069": [
+      33.197203,
+      -96.610692
+    ],
+    "6400 frankford road, dallas, tx 75252": [
+      32.998108,
+      -96.795109
+    ],
+    "909 1st ave, dallas, tx 75210": [
+      32.781126,
+      -96.7664
+    ],
+    "121 e exchange ave, fort worth, tx 76164": [
+      32.788947,
+      -97.347953
+    ],
+    "10045 audelia road, dallas, tx 75238": [
+      32.885276,
+      -96.718016
+    ],
+    "9619 greenville ave., dallas, tx 75243": [
+      32.906421,
+      -96.748065
+    ],
+    "3501 camp bowie blvd, fort worth, tx 76107": [
+      32.74836,
+      -97.368128
+    ],
+    "3333 n macarthur blvd, irving, tx 75062": [
+      32.850221,
+      -96.959122
+    ],
+    "740 s central expy, richardson, tx 75080": [
+      32.943472,
+      -96.742062
+    ],
+    "8101 county road 802, burleson, tx 76028": [
+      32.49635,
+      -97.339964
+    ],
+    "5624 sears st., dallas, tx 75206": [
+      32.814505,
+      -96.771759
+    ],
+    "2500 victory ave, dallas, tx 75219": [
+      32.785645,
+      -96.809942
+    ],
+    "320 coit rd, plano, tx 75075": [
+      33.00162,
+      -96.76763
+    ],
+    "9480 webb chapel road, dallas, tx 75220": [
+      32.861039,
+      -96.857883
+    ],
+    "8333 park ln, dallas, tx 75231": [
+      32.871253,
+      -96.761737
+    ],
+    "3912 cedar springs rd, dallas, tx 75219": [
+      32.810455,
+      -96.810414
+    ],
+    "9336 clifford st suite 120, fort worth, tx 76108": [
+      32.76546,
+      -97.478932
+    ],
+    "5805 grandscape blvd, the colony, tx 75056": [
+      33.076705,
+      -96.861201
+    ],
+    "4980 belt line rd #250, dallas, tx 75254": [
+      32.953962,
+      -96.824758
+    ],
+    "3036 elm street, dallas, tx 75226": [
+      32.785288,
+      -96.780171
+    ],
+    "3200 commerce st, dallas, tx 75226": [
+      32.784241,
+      -96.777525
+    ],
+    "3524 greenville ave, dallas, tx 75206": [
+      32.830901,
+      -96.770094
+    ],
+    "815 s main st, grapevine, tx 76051": [
+      32.933438,
+      -97.07829
+    ],
+    "505 travis st, coppell, tx 75019": [
+      32.951853,
+      -97.007259
+    ],
+    "100 e 3rd st, fort worth, tx 76102": [
+      32.755124,
+      -97.331464
+    ],
+    "3101 prairie vista dr, fort worth, tx 76177": [
+      32.909654,
+      -97.314461
+    ],
+    "1197 w main st, lewisville, tx 75067": [
+      33.042228,
+      -97.022049
+    ],
+    "112 w oak st, denton, tx 76201": [
+      33.215643,
+      -97.132615
+    ],
+    "122 e exchange ave, ft worth, tx 76164": [
+      32.788833,
+      -97.347955
+    ],
+    "8829 mccart ave, fort worth, tx 76123": [
+      32.614307,
+      -97.371501
+    ],
+    "3030 broadmoor lane, flower mound, tx 75022": [
+      33.033555,
+      -97.075987
+    ],
+    "106 n lambert st, granbury, tx 76048": [
+      32.442335,
+      -97.788682
+    ],
+    "2913 yucca ave, fort worth, tx 76111": [
+      32.781016,
+      -97.304074
+    ],
+    "1300 ne 35th st, fort worth, tx 76106": [
+      32.80918,
+      -97.339405
+    ],
+    "1062 evans ave, fort worth, tx 76104": [
+      32.733203,
+      -97.318373
+    ],
+    "2424 forest ridge dr, bedford, tx 76021": [
+      32.845301,
+      -97.143345
+    ],
+    "3630 harry hines blvd., dallas, tx 75219": [
+      32.800145,
+      -96.816844
+    ],
+    "1520 main street, dallas, tx 75201": [
+      32.780729,
+      -96.79848
+    ],
+    "100 s center st, arlington, tx 76010": [
+      32.737063,
+      -97.10712
+    ],
+    "3411 barker ave, melissa, tx 75454": [
+      33.292992,
+      -96.572754
+    ],
+    "6301 bridge st, fort worth, tx 76112": [
+      32.760677,
+      -97.223994
+    ],
+    "3851 e lancaster ave, fort worth, tx 76103": [
+      32.741057,
+      -97.268357
+    ],
+    "3816 kimberly ln, fort worth, tx 76133": [
+      32.669573,
+      -97.374299
+    ],
+    "305 s anglin st, cleburne, tx 76031": [
+      32.345605,
+      -97.384314
+    ],
+    "2720 elm st, dallas, tx 75226": [
+      32.784395,
+      -96.784776
+    ],
+    "781 w debbie ln, mansfield, tx 76063": [
+      32.591633,
+      -97.158357
+    ],
+    "4322 elm st, dallas, tx 75226": [
+      32.790924,
+      -96.769656
+    ],
+    "423 s main st, grapevine, tx 76051": [
+      32.937441,
+      -97.078279
+    ],
+    "931 w division st, arlington, tx 76012": [
+      32.739181,
+      -97.118077
+    ],
+    "13350 dallas pkwy, dallas, tx 75240": [
+      32.930506,
+      -96.820998
+    ],
+    "8687 n central expy, dallas, tx 75225": [
+      32.869462,
+      -96.770782
+    ],
+    "3601 parry ave, dallas, tx 75226": [
+      32.781344,
+      -96.766777
+    ],
+    "2200 n lamar st, dallas, tx 75202": [
+      32.784717,
+      -96.808098
+    ],
+    "318 w main st., denison, tx 75020": [
+      33.755358,
+      -96.53879
+    ],
+    "96 mcmakin rd, bartonville, tx 76226": [
+      33.073789,
+      -97.131515
+    ],
+    "581 w campbell rd suite 101, richardson, tx 75080": [
+      32.977749,
+      -96.739149
+    ],
+    "224 n center st, arlington, tx 76011": [
+      32.738121,
+      -97.107055
+    ],
+    "1313 main st, dallas, tx 75202": [
+      32.780348,
+      -96.800838
     ]
   }
 }

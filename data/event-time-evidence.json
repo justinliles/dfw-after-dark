@@ -286,5 +286,479 @@
     "end": "2027-01-06T23:30:00-06:00",
     "source": "https://rubberglovesdenton.com/events/our-daily-bread-benefit/",
     "checked": "2027-01-01"
+  },
+  "dallas-christmas-bird-count-2027-01-02-0700": {
+    "start": "2027-01-02T07:00:00-06:00",
+    "end": "2027-01-02T14:30:00-06:00",
+    "source": "https://calendar.utdallas.edu/event/christmas-bird-count",
+    "checked": "2027-01-01"
+  },
+  "plano-paw-patrol-rescue-pups-an-immersive-experience-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://events.visitplano.com/event/paw-patrol-rescue-pups-an-immersive-experience",
+    "checked": "2027-01-01"
+  },
+  "dallas-community-beer-cycling-group-ride-1-2-27-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T11:00:00-06:00",
+    "source": "https://communitybeer.com/event/community-beer-cycling-group-ride-1-2-27/",
+    "checked": "2027-01-01"
+  },
+  "dallas-the-shed-saturday-farmers-market-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T17:00:00-06:00",
+    "source": "https://dallasfarmersmarket.org/event/the-shed-saturday/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-national-soup-month-kick-off-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T17:00:00-06:00",
+    "source": "https://dallasfarmersmarket.org/event/national-soup-month-dallas-farmers-market/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "bedford-adult-book-swap-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T10:00:00-06:00",
+    "source": "https://bedfordtx.libcal.com/event/17441795",
+    "checked": "2027-01-01"
+  },
+  "dallas-african-drum-dance-class-2027-01-02-0930": {
+    "start": "2027-01-02T09:30:00-06:00",
+    "end": "2027-01-02T12:30:00-06:00",
+    "source": "https://sammonsartcenter.org/event/african-drum-dance-class/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-culturemap-city-rink-main-street-garden-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://downtowndallas.com/event/culturemap-city-rink-main-street-garden-2/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-girls-just-want-to-have-brunch-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://downtowndallas.com/event/girls-just-want-to-have-brunch/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-you-ve-tried-everything-now-try-this-hint-meditate-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T13:00:00-06:00",
+    "source": "https://downtowndallas.com/event/youve-tried-everything-now-try-this-hint-meditate/",
+    "checked": "2027-01-01"
+  },
+  "bedford-cozy-craft-club-bring-your-own-craft-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T12:00:00-06:00",
+    "source": "https://bedfordtx.libcal.com/event/17321427",
+    "checked": "2027-01-01"
+  },
+  "arlington-advanced-conversation-circle-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T11:30:00-06:00",
+    "source": "https://arlingtontx.libcal.com/event/16826117",
+    "checked": "2027-01-01"
+  },
+  "grapevine-stitchcraft-circle-18-2027-01-02-1000": {
+    "start": "2027-01-02T10:00:00-06:00",
+    "end": "2027-01-02T13:00:00-06:00",
+    "source": "https://grapevine.libcal.com/event/18108635",
+    "checked": "2027-01-01"
+  },
+  "melissa-adult-sewing-class-with-grace-2027-01-02-1030": {
+    "start": "2027-01-02T10:30:00-06:00",
+    "end": "2027-01-02T13:30:00-06:00",
+    "source": "https://cityofmelissa.libcal.com/event/17651424",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-music-and-movement-2027-01-02-1030": {
+    "start": "2027-01-02T10:30:00-06:00",
+    "end": "2027-01-02T11:15:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17976628",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-knit-and-crochet-club-2027-01-02-1030": {
+    "start": "2027-01-02T10:30:00-06:00",
+    "end": "2027-01-02T11:30:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17976603",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-story-bites-2027-01-02-1100": {
+    "start": "2027-01-02T11:00:00-06:00",
+    "end": "2027-01-02T12:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978672",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-little-builders-2027-01-02-1130": {
+    "start": "2027-01-02T11:30:00-06:00",
+    "end": "2027-01-02T12:30:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978001",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-tape-town-2027-01-02-1130": {
+    "start": "2027-01-02T11:30:00-06:00",
+    "end": "2027-01-02T12:30:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978942",
+    "checked": "2027-01-01"
+  },
+  "plano-free-indoor-putt-putt-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://events.visitplano.com/event/free-indoor-putt-putt-at-sipstroke",
+    "checked": "2027-01-01"
+  },
+  "dallas-tiles-and-teas-mahjong-afternoon-tea-at-the-conservatory-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://downtowndallas.com/event/tiles-and-teas-mahjong-afternoon-tea-at-the-conservatory/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "richardson-cory-brooks-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://truckyard.com/event/cory-brooks-6/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-kirk-holloway-acoustic-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://truckyard.com/event/kirk-holloway-acoustic-34/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-devin-leigh-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://truckyard.com/event/devin-leigh-28/",
+    "checked": "2027-01-01"
+  },
+  "lewisville-adult-board-gaming-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://lewisville.libcal.com/event/17752958",
+    "checked": "2027-01-01"
+  },
+  "denton-kollin-kennedy-local-author-book-signing-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T18:00:00-06:00",
+    "source": "https://recycledbooks.com/events/2027/1/2/kollin-kennedy-local-author-book-signing",
+    "checked": "2027-01-01"
+  },
+  "denton-d20-ac-saturday-2027-01-02-1300": {
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T17:00:00-06:00",
+    "source": "https://d20tavern.com/events/d20-ac-saturday-5/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-mel-garsek-2027-01-02-1300": {
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://secondrodeobrewing.com/event/mel-garsek-36/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-3d-printing-basics-2027-01-02-1300": {
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T14:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978711",
+    "checked": "2027-01-01"
+  },
+  "flower-mound-flomo-rocks-2027-01-02-1300": {
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T14:00:00-06:00",
+    "source": "https://fmlibrary.libnet.info/event/17622444",
+    "checked": "2027-01-01"
+  },
+  "granbury-b-ray-the-humans-2027-01-02-1300": {
+    "start": "2027-01-02T13:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://bobsgranbury.com/events/",
+    "checked": "2027-01-01"
+  },
+  "dallas-jason-hatch-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T17:00:00-06:00",
+    "source": "https://truckyard.com/event/jason-hatch-73/",
+    "checked": "2027-01-01"
+  },
+  "cedar-hill-family-movie-night-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T15:30:00-06:00",
+    "source": "https://cedarhilltx.libcal.com/event/17798763",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-chair-yoga-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T14:45:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978205",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-artist-spotlight-dinh-q-l-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978718",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-world-of-crafts-portuguese-rooster-noisemaker-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17976393",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-write-here-write-now-2027-01-02-1400": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T15:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17976749",
+    "checked": "2027-01-01"
+  },
+  "grapevine-read-to-a-furry-friend-2027-01-02-1430": {
+    "start": "2027-01-02T14:30:00-06:00",
+    "end": "2027-01-02T15:30:00-06:00",
+    "source": "https://grapevine.libcal.com/event/18263023",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-senior-social-hour-2027-01-02-1500": {
+    "start": "2027-01-02T15:00:00-06:00",
+    "end": "2027-01-02T16:30:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978291",
+    "checked": "2027-01-01"
+  },
+  "dallas-dance-lessons-weekly-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://thestriponcedarsprings.com/event/dance-lessons-weekly/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-wild-salsa-wild-hour-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T18:00:00-06:00",
+    "source": "https://downtowndallas.com/event/wild-salsa-wild-hour/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-mattie-rose-acoustic-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://truckyard.com/event/mattie-rose-acoustic/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-tom-pahl-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://truckyard.com/event/tom-pahl-5/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-nature-journals-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T16:45:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17976146",
+    "checked": "2027-01-01"
+  },
+  "plano-fireside-s-mores-2027-01-02-1700": {
+    "start": "2027-01-02T17:00:00-06:00",
+    "end": "2027-01-02T23:00:00-06:00",
+    "source": "https://events.visitplano.com/event/fireside-smores",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-pok-mon-club-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T17:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/17978028",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-new-year-s-square-contra-dance-with-african-american-dance-caller-pathways-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T18:00:00-06:00",
+    "source": "https://fortworthtexas.libcal.com/event/18253110",
+    "checked": "2027-01-01"
+  },
+  "denton-bass-bone-levi-mathias-and-judah-sensabaugh-2027-01-02-1600": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://dentonharvesthouse.com/events/3f1f6485-919a-4557-a33a-b5eae5fe0456",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-cash-byers-2027-01-02-1700": {
+    "start": "2027-01-02T17:00:00-06:00",
+    "end": "2027-01-02T20:00:00-06:00",
+    "source": "https://secondrodeobrewing.com/event/cash-byers-24/",
+    "checked": "2027-01-01"
+  },
+  "plano-date-night-chardonnay-scallops-risotto-byob-2027-2027-01-02-1800": {
+    "start": "2027-01-02T18:00:00-06:00",
+    "end": "2027-01-02T20:00:00-06:00",
+    "source": "https://events.visitplano.com/event/date-night-chardonnay-scallops-risotto-byob-2027",
+    "checked": "2027-01-01"
+  },
+  "denton-houses-we-die-in-self-inflicted-hxc-streetbreed-where-angels-are-reborn-part-the-sky-so-near-yet-2027-01-02-1800": {
+    "start": "2027-01-02T18:00:00-06:00",
+    "end": "2027-01-02T23:30:00-06:00",
+    "source": "https://rubberglovesdenton.com/events/houses-we-die-in-self-inflicted-hxc-streetbreed-where-angels-are-reborn-part-the-sky-so-near-yet-somehow-out-of-reach-patio/",
+    "checked": "2027-01-01"
+  },
+  "denton-dallas-mavericks-at-atlanta-hawks-2027-01-02-1830": {
+    "start": "2027-01-02T18:30:00-06:00",
+    "end": "2027-01-02T21:30:00-06:00",
+    "source": "https://dentonharvesthouse.com/events/79242f80-7797-427a-a050-975abdbf4e59",
+    "checked": "2027-01-01"
+  },
+  "denton-dead-week-asshats-coach-light-bathtub-fishing-rubber-room-2027-01-02-1900": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T23:30:00-06:00",
+    "source": "https://rubberglovesdenton.com/events/dead-week-asshats-coachlight-bathtub-fishing-rubber-room/",
+    "checked": "2027-01-01"
+  },
+  "denison-music-bingo-denison-2027-01-02-1900": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T21:00:00-06:00",
+    "source": "https://www.landonwinery.com/event/music-bingo-denison-2-2-2/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "bartonville-raised-right-men-2027-01-02-1900": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://thebartonvillestore.com/bartonville-lantana-the-bartonville-store-live-music-and-events",
+    "checked": "2027-01-01"
+  },
+  "richardson-trapper-keeper-2027-01-02-1900": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://guitarsandgrowlers.com/events",
+    "checked": "2027-01-01"
+  },
+  "mckinney-mckinney-live-music-wild-man-willy-2027-01-02-1900": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://www.lionandcrownpub.com/event-details/mckinney-live-music-wild-man-willy",
+    "checked": "2027-01-01"
+  },
+  "richardson-jason-hatch-2027-01-02-2000": {
+    "start": "2027-01-02T20:00:00-06:00",
+    "end": "2027-01-02T23:00:00-06:00",
+    "source": "https://truckyard.com/event/jason-hatch-69/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-justin-pickard-acoustic-2027-01-02-2000": {
+    "start": "2027-01-02T20:00:00-06:00",
+    "end": "2027-01-02T23:00:00-06:00",
+    "source": "https://truckyard.com/event/justin-pickard-acoustic-14/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-amanda-victoria-2027-01-02-2000": {
+    "start": "2027-01-02T20:00:00-06:00",
+    "end": "2027-01-02T23:00:00-06:00",
+    "source": "https://truckyard.com/event/amanda-victoria-9/",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-william-dunhill-2027-01-02-2100": {
+    "start": "2027-01-02T21:00:00-06:00",
+    "end": "2027-01-03T00:00:00-06:00",
+    "source": "https://secondrodeobrewing.com/event/william-dunhill-11/",
+    "checked": "2027-01-01"
+  },
+  "dallas-joeski-2027-01-02-2100": {
+    "start": "2027-01-02T21:00:00-06:00",
+    "end": "2027-01-03T02:00:00-06:00",
+    "source": "https://www.eventbrite.com/e/joeski-at-itll-do-club-tickets-2004976379323",
+    "checked": "2027-01-01"
+  },
+  "mansfield-dj-kpro-live-on-the-patio-2027-01-02-2100": {
+    "start": "2027-01-02T21:00:00-06:00",
+    "end": "2027-01-03T01:00:00-06:00",
+    "source": "https://www.fatdaddyslive.com/event-details/dj-kpro-live-on-the-patio-1",
+    "checked": "2027-01-01"
+  },
+  "dallas-gear-night-with-dj-philip-webb-2027-01-02-2100": {
+    "start": "2027-01-02T21:00:00-06:00",
+    "end": "2027-01-03T02:00:00-06:00",
+    "source": "https://www.thedallaseagle.com/events/gear-night-with-dj-philip-webb-2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "dallas-huntr-x-hangouts-2027-01-02-1200": {
+    "start": "2027-01-02T12:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://galleriadallas.com/programs/events/huntr-x-hangouts/",
+    "checked": "2027-01-01"
+  },
+  "dallas-the-trains-2027-01-02-0900": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T20:00:00-06:00",
+    "source": "https://trainsatnorthpark.org/",
+    "checked": "2027-01-01"
+  },
+  "dallas-rustic-kyle-redd-2027-01-02": {
+    "start": "2027-01-02T11:30:00-06:00",
+    "end": "2027-01-02T13:30:00-06:00",
+    "source": "https://www.therustic.com/dallas/music-events/",
+    "checked": "2027-01-01"
+  },
+  "dallas-rustic-andrew-miller-2027-01-02": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://www.therustic.com/dallas/music-events/",
+    "checked": "2027-01-01"
+  },
+  "dallas-rustic-jojo-disalvo-2027-01-02": {
+    "start": "2027-01-02T17:30:00-06:00",
+    "end": "2027-01-02T19:30:00-06:00",
+    "source": "https://www.therustic.com/dallas/music-events/",
+    "checked": "2027-01-01"
+  },
+  "dallas-rustic-timothy-jacob-2027-01-02": {
+    "start": "2027-01-02T20:30:00-06:00",
+    "end": "2027-01-02T22:30:00-06:00",
+    "source": "https://www.therustic.com/dallas/music-events/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-rustic-zack-shepherd-2027-01-02": {
+    "start": "2027-01-02T11:30:00-06:00",
+    "end": "2027-01-02T13:30:00-06:00",
+    "source": "https://www.therustic.com/the-colony/music-events/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-rustic-chant-duplantier-2027-01-02": {
+    "start": "2027-01-02T14:00:00-06:00",
+    "end": "2027-01-02T16:00:00-06:00",
+    "source": "https://www.therustic.com/the-colony/music-events/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-rustic-logan-samford-2027-01-02": {
+    "start": "2027-01-02T17:30:00-06:00",
+    "end": "2027-01-02T19:30:00-06:00",
+    "source": "https://www.therustic.com/the-colony/music-events/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-rustic-mike-randall-2027-01-02": {
+    "start": "2027-01-02T20:30:00-06:00",
+    "end": "2027-01-02T22:30:00-06:00",
+    "source": "https://www.therustic.com/the-colony/music-events/",
+    "checked": "2027-01-01"
+  },
+  "grapevine-harvest-hall-sleigher-2027-01-02": {
+    "start": "2027-01-02T19:00:00-06:00",
+    "end": "2027-01-02T21:00:00-06:00",
+    "source": "https://www.eventbrite.com/e/sleigher-live-in-third-rail-tickets-2006548591853",
+    "checked": "2027-01-01"
+  },
+  "coppell-arts-center-make-take-2027-01-02": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T12:00:00-06:00",
+    "source": "https://discovercoppelltexas.com/event/saturday-make-take-crafts/",
+    "checked": "2027-01-01"
+  },
+  "mckinney-chestnut-square-farmers-market-2027-01-02": {
+    "start": "2027-01-02T09:00:00-06:00",
+    "end": "2027-01-02T12:00:00-06:00",
+    "source": "https://www.chestnutsquare.org/farmers-market",
+    "checked": "2027-01-01"
+  },
+  "fort-worth-sundance-first-saturday-2027-01-02": {
+    "start": "2027-01-02T17:00:00-06:00",
+    "end": "2027-01-02T22:00:00-06:00",
+    "source": "https://sundancesquare.com/event-location/sundance-square-plaza/",
+    "checked": "2027-01-01"
+  },
+  "frisco-revel-american-petty-little-skynyrd-2027-01-02": {
+    "start": "2027-01-02T19:15:00-06:00",
+    "end": "2027-01-03T00:15:00-06:00",
+    "source": "https://www.eventbrite.com/e/tom-petty-trib-american-petty-lynyrd-skynyrd-trib-little-skynyrd-tickets-2006079088556",
+    "checked": "2027-01-01"
   }
 }

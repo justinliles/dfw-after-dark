@@ -83,7 +83,7 @@
     if (e.timeTBD) return e.timeNote || 'Hours: See organizer';
     const s = new Date(e.start);
     if (Number.isNaN(+s)) return 'Check organizer';
-    const hasEnd = e.end && !Number.isNaN(+new Date(e.end));
+    const hasEnd = !e.endTBD && e.end && !Number.isNaN(+new Date(e.end));
     if (!hasEnd) return F.time.format(s);
     const en = new Date(e.end);
     if (keyOf(s) === keyOf(en)) {
@@ -106,7 +106,8 @@
     const keys = windowKeys();
     const today = keys[0];
     const t = now();
-    return raw.map((e) => {
+    // A malformed source record must not crash the entire event feed.
+    return raw.filter(e => typeof e.start === 'string' && Number.isFinite(Date.parse(e.start)) && (!e.end || Number.isFinite(Date.parse(e.end)))).map((e) => {
       const start = new Date(e.start);
       const end = e.end ? new Date(e.end) : new Date(+start + DEFAULT_DURATION_MS);
       return { ...e, _family: window.DFWFamily.assess(e), _start: start, _end: end, _keys: eventKeys(e), _today: today };
@@ -328,24 +329,51 @@
   let latestMapItems = [];
   const mapLayout = matchMedia('(max-width: 980px)');
 
-  function spread(items) {
-    // Venues that share a block would stack on one pin, so nudge them apart in a small circle.
-    const buckets = new Map();
-    items.forEach((e) => {
-      if (!Number.isFinite(e.lat) || !Number.isFinite(e.lng)) return;
-      const k = `${e.lat.toFixed(3)},${e.lng.toFixed(3)}`;
-      if (!buckets.has(k)) buckets.set(k, []);
-      buckets.get(k).push(e);
-    });
-    const out = [];
-    for (const list of buckets.values()) {
-      list.forEach((e, i) => {
-        if (list.length === 1) return out.push({ e, lat: e.lat, lng: e.lng });
-        const a = (2 * Math.PI * i) / list.length;
-        out.push({ e, lat: e.lat + Math.sin(a) * 0.0011, lng: e.lng + Math.cos(a) * 0.0014 });
-      });
+  let latestMapPlan = {groups:[],unknown:[],venueCount:0,cityCount:0,total:0};
+  let latestMapSignature = '';
+  const eventMap = window.DFWEventMap;
+  const groupHeading = group => group.kind === 'city'
+    ? `${group.label} · Approximate city pin`
+    : `${[...new Set(group.events.map(e => e.venue || e.area || 'Venue'))].join(' / ')} · Approximate venue position`;
+  function mapEventList(items) {
+    return '<ul class="map-event-list">' + items.map(e => {
+      const title = esc(e.title);
+      const details = isHttps(e.url) ? `<a href="/event/${encodeURIComponent(e.id)}">${title}</a>` : title;
+      return `<li data-map-event="${esc(e.id)}">${details}<span>${esc(e.venue || e.area || 'Location not published')} · ${esc(timeLabel(e))}</span></li>`;
+    }).join('') + '</ul>';
+  }
+  function renderMapDirectory(plan) {
+    $('mapIndexSummary').textContent = `Browse all ${plan.total} matching ${plan.total === 1 ? 'event' : 'events'}`;
+    const groups = plan.groups.map(group =>
+      `<section class="map-index-group"><h4>${esc(groupHeading(group))} · ${group.events.length}</h4>${mapEventList(group.events)}</section>`);
+    if (plan.unknown.length) groups.push(`<section class="map-index-group unknown"><h4>No mapped location · ${plan.unknown.length}</h4><p>These events remain listed here; we have no verified location point for them.</p>${mapEventList(plan.unknown)}</section>`);
+    $('mapIndexContent').innerHTML = groups.join('') || '<p>No matching events.</p>';
+    $('mapUnknownNotice').hidden = !plan.unknown.length;
+    $('mapUnknownNotice').textContent = plan.unknown.length ? `${plan.unknown.length} matching ${plan.unknown.length === 1 ? 'event has' : 'events have'} no verified map location. Open Browse all matching events below to see every listing.` : '';
+  }
+  function drawMapGroups() {
+    if (!map || !layer) return;
+    layer.clearLayers();
+    markers.clear();
+    const groups=eventMap.clusters(latestMapPlan.groups,g=>map.latLngToLayerPoint([g.lat,g.lng]));
+    for (const cluster of groups) {
+      const count=cluster.events.length;
+      const cityOnly=cluster.groups.every(g=>g.kind==='city');
+      const hasCity=cluster.groups.some(g=>g.kind==='city');
+      const mixed=cluster.groups.length>1;
+      const title = mixed ? `${count} events across ${cluster.groups.length} nearby groups${hasCity ? ', includes approximate city locations' : ''}`
+        : `${groupHeading(cluster.groups[0])}: ${count} ${count===1 ? 'event' : 'events'}`;
+      const category = count===1 && !hasCity ? catColor(cluster.events[0].category) : 'var(--amber)';
+      const html=`<div class="map-event-marker${cityOnly?' is-city':''}${mixed?' is-cluster':''}" data-event-count="${count}" style="--pc:${category}"><span>${count}</span></div>`;
+      const m=L.marker([cluster.lat,cluster.lng],{
+        icon:L.divIcon({className:'map-event-icon',html,iconSize:[36,36],iconAnchor:[18,18]}),
+        title,alt:title,keyboard:true,zIndexOffset:1000
+      }).addTo(layer);
+      m.bindPopup(`<div class="map-popup-events"><strong>${esc(title)}</strong>${mixed ? '<p>Nearby locations grouped at this zoom. Zoom in to separate them.</p>' : ''}${cluster.groups.map(g=>`<section><h4>${esc(groupHeading(g))}</h4>${mapEventList(g.events)}</section>`).join('')}</div>`,{maxHeight:260,minWidth:220,maxWidth:300});
+      if (count===1) m.on('click',()=>highlight(cluster.events[0].id,false));
+      for (const e of cluster.events) markers.set(e.id,m);
     }
-    return out;
+    $('eventPinCount').textContent = `${latestMapPlan.venueCount+latestMapPlan.cityCount} of ${latestMapPlan.total} matching events mapped · ${latestMapPlan.venueCount} venue/address · ${latestMapPlan.cityCount} approximate city · ${latestMapPlan.unknown.length} unmapped · ${groups.length} markers (numbers count events).`;
   }
 
   function ensureMap() {
@@ -367,43 +395,44 @@
       }).addTo(map);
     layer = L.featureGroup().addTo(map);
     placeLayer = L.layerGroup().addTo(map);
+    map.on('zoomend',drawMapGroups);
     return true;
   }
 
   function renderMap(items) {
     latestMapItems = items;
     if (!$('mapPanel').getClientRects().length) return;
-    const eventPins = spread(items);
-    $('eventPinCount').textContent = eventPins.length
-      ? `${eventPins.length} of ${items.length} matching ${items.length === 1 ? 'event' : 'events'} have map pins.`
-      : (items.length ? 'No matching events have map coordinates yet.' : 'No events match these filters.');
-    if (!ensureMap()) { $('mapUnavailable').hidden = false; return; }
-    layer.clearLayers();
-    markers.clear();
-    eventPins.forEach(({ e, lat, lng }) => {
-      const html = `<div class="pinwrap"><div class="pin" style="--pc:${catColor(e.category)}"></div></div>`;
-      const m = L.marker([lat, lng], { icon: L.divIcon({ className: '', html, iconSize: [28, 28], iconAnchor: [14, 14] }), title: e.title, keyboard: true }).addTo(layer);
-      const link = isHttps(e.url) ? `<br><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">Event details</a>` : '';
-      m.bindPopup(`<strong>${esc(e.title)}</strong><br>${esc(e.venue)}, ${esc(e.area)}${link}`);
-      m.on('click', () => highlight(e.id, true));
-      markers.set(e.id, m);
-    });
-
+    const plan = eventMap.planLocations(items);
+    latestMapPlan=plan;
+    renderMapDirectory(plan);
+    const represented=plan.venueCount+plan.cityCount;
+    $('eventPinCount').textContent = `${represented} of ${plan.total} matching events have map locations · ${plan.venueCount} venue/address · ${plan.cityCount} approximate city · ${plan.unknown.length} unmapped.`;
+    if (!ensureMap()) {
+      $('mapUnavailable').hidden = false;
+      $('eventPinCount').textContent += ' Map display unavailable; all matches are listed below.';
+      return;
+    }
     placeLayer.clearLayers();
     state.places.forEach((p) => {
-      if (!Number.isFinite(p.lat) || !Number.isFinite(p.lng)) return;
+      if (!eventMap.point(p.lat,p.lng)) return;
       L.marker([p.lat, p.lng], { icon: L.divIcon({ className: '', html: '<div class="pinwrap"><div class="placepin"></div></div>', iconSize: [28, 28], iconAnchor: [14, 14] }), title: p.title })
         .addTo(placeLayer).bindPopup(`<strong>${esc(p.title)}</strong><br>${esc(p.area)} · open any day`);
     });
-
-    if (layer.getLayers().length) map.fitBounds(layer.getBounds().pad(0.25), { maxZoom: 12 });
-    setTimeout(() => map.invalidateSize(), 80);
+    const signature=plan.groups.map(g=>g.key+':'+g.events.map(e=>e.id).join(',')).join('|');
+    // Refitting only on changed matches preserves the reader's map zoom while
+    // browsing pages, toggling view density and saving an event.
+    if (plan.groups.length && latestMapSignature!==signature) {
+      map.fitBounds(L.latLngBounds(plan.groups.map(g=>[g.lat,g.lng])).pad(.20), {maxZoom:12,animate:false});
+    }
+    latestMapSignature=signature;
+    drawMapGroups();
+    setTimeout(() => { map.invalidateSize(); drawMapGroups(); }, 80);
   }
 
   function setActive(id, on) {
     document.querySelectorAll(`.ticket[data-id="${CSS.escape(id)}"]`).forEach((t) => t.classList.toggle('is-active', on));
     const m = markers.get(id);
-    const pin = m && m.getElement() && m.getElement().querySelector('.pin');
+    const pin = m && m.getElement() && m.getElement().querySelector('.map-event-marker');
     if (pin) pin.classList.toggle('is-active', on);
   }
 
@@ -434,7 +463,7 @@
     const z = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
     const t = (s) => String(s || '').replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n');
     const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//DFW After Dark//EN', 'BEGIN:VEVENT',
-      `UID:${e.id}@dfw-after-dark`, `DTSTAMP:${z(new Date())}`, `DTSTART:${z(e._start)}`, `DTEND:${z(e._end)}`,
+      `UID:${e.id}@dfw-after-dark`, `DTSTAMP:${z(new Date())}`, `DTSTART:${z(e._start)}`, ...(!e.endTBD && e.end ? [`DTEND:${z(e._end)}`] : []),
       `SUMMARY:${t(e.title)}`, `LOCATION:${t(`${e.venue}, ${e.address}`)}`,
       `DESCRIPTION:${t(`${e.description}${isHttps(e.url) ? `\n${e.url}` : ''}`)}`, 'END:VEVENT', 'END:VCALENDAR'];
     const blob = new Blob([lines.join('\r\n')], { type: 'text/calendar' });
@@ -553,6 +582,10 @@
     $('viewList').addEventListener('click', () => setView('list'));
     $('viewCompact').addEventListener('click', () => setView('compact'));
     $('viewMap').addEventListener('click', () => setView('map'));
+    $('mapDirectoryJump')?.addEventListener('click', () => {
+      $('mapIndex').open = true;
+      $('mapIndexSummary').focus();
+    });
     $('mapBackToList').addEventListener('click', () => {
       setView(listView, false);
       $(listView === 'compact' ? 'viewCompact' : 'viewList').focus();

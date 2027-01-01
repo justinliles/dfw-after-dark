@@ -889,3 +889,31 @@ body[data-view="compact"] #cards .group+.group{margin-top:14px}
  .compact-meta{gap:4px 7px}
  .compact-actions{padding-inline:1px}
 }
+
+/* Counted event markers, source-backed approximate city reference pins, and accessible map directory. */
+.map-event-icon{background:transparent;border:0}
+.map-event-marker{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:var(--pc,var(--amber));color:var(--paper-ink);border:3px solid var(--night);box-shadow:0 0 0 2px var(--pc,var(--amber)),0 1px 8px rgba(0,0,0,.5);font:850 15px/1 var(--body)}
+.map-event-marker.is-city{border:3px dashed var(--paper-ink);box-shadow:0 0 0 2px var(--amber);background:var(--amber)}
+.map-event-marker.is-cluster{background:var(--text);box-shadow:0 0 0 2px var(--amber)}
+.map-event-marker.is-active{outline:3px solid var(--pink);outline-offset:2px;transform:scale(1.08)}
+.key-city{border:2px dashed var(--amber);margin-left:10px;background:transparent}
+.mapnote #eventPinCount{font-size:14px;font-weight:800;color:var(--text);margin-bottom:7px}
+.mapnote .map-legend{margin-bottom:6px}
+.map-unknown{padding:10px 16px;border-top:1px solid var(--line);font-size:13px;color:var(--amber)}
+.map-index{padding:10px 16px 16px;border-top:1px solid var(--line);font-size:14px}
+.map-index summary{cursor:pointer;font-weight:800;color:var(--text);line-height:1.35;padding-block:8px}
+.map-index #mapIndexContent{max-height:min(45vh,340px);overflow:auto;padding-right:7px}
+.map-index-group{padding:10px 0;border-top:1px solid var(--line)}
+.map-index-group h4,.map-popup-events h4{font-size:13px;line-height:1.3;margin:0 0 4px;font-weight:800}
+.map-index-group.unknown{color:var(--amber)}
+.map-index-group.unknown p{font-size:13px;margin:4px 0}
+.map-event-list{padding-left:18px;margin:4px 0 0}
+.map-event-list li{margin:8px 0;line-height:1.3;overflow-wrap:anywhere}
+.map-event-list a{text-decoration:underline;text-underline-offset:2px;font-weight:750}
+.map-event-list li span{display:block;font-size:12px;font-weight:400;opacity:.86}
+.map-popup-events section{margin-top:9px;padding-top:7px;border-top:1px solid rgba(20,22,58,.24)}
+.map-popup-events>strong{font-family:var(--body);font-size:16px;line-height:1.2;text-transform:none}
+.map-popup-events>p{font-size:12px;margin:4px 0}
+
+.mapnote{border-bottom:1px solid var(--line)}
+.mapnote #mapDirectoryJump{color:var(--text);font-weight:750;text-decoration:underline;text-underline-offset:2px}

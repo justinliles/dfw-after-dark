@@ -22,7 +22,12 @@ const events = JSON.parse(fs.readFileSync(path.join(root,'data/events.json'),'ut
 const endEvidencePath=path.join(root,'data/event-time-evidence.json');
 const endEvidence=fs.existsSync(endEvidencePath)?JSON.parse(fs.readFileSync(endEvidencePath,'utf8')):{};
 if(!Array.isArray(events)) throw Error('Expected array of events');
-const valid = events.filter(e=>e && e.id && e.title && e.venue && e.area && e.address && /^https:\/\//.test(e.url||'') && Number.isFinite(Date.parse(e.start)) && Number.isFinite(Date.parse(e.end)) && Date.parse(e.end)>=Date.parse(e.start) && dayKey(new Date(e.end))>=today && dayKey(new Date(e.start))<=last);
+// Unknown organizer end times still get stable event pages. A three-hour display
+// window is internal only, matching the browser's visibility fallback; it is not
+// exported as an event end date, an actual duration, or calendar-day evidence.
+const effectiveEnd = e => Number.isFinite(Date.parse(e.end)) ? Date.parse(e.end) : e.endTBD && Number.isFinite(Date.parse(e.start)) ? Date.parse(e.start)+10800000 : NaN;
+const coveredDay = e => dayKey(new Date(Number.isFinite(Date.parse(e.end)) ? Date.parse(e.end) : Date.parse(e.start)));
+const valid = events.filter(e=>e && e.id && e.title && e.venue && e.area && e.address && /^https:\/\//.test(e.url||'') && Number.isFinite(Date.parse(e.start)) && Number.isFinite(effectiveEnd(e)) && effectiveEnd(e)>=Date.parse(e.start) && coveredDay(e)>=today && dayKey(new Date(e.start))<=last);
 const unique = new Map(valid.map(e=>[e.id,e]));
 const active = [...unique.values()].sort((a,b)=>Date.parse(a.start)-Date.parse(b.start));
 const eventDir = path.join(root,'event');
@@ -45,7 +50,7 @@ function socialFor(e, url) {
 const staticPaths = ['/','/events.html','/search.html','/mood.html','/how-it-works.html','/changelog.html','/advertise/','/submit-event/','/sponsored/'];
 function dateLabel(e) {
  const d = new Date(e.start);
- if (dayKey(d)<today && dayKey(new Date(e.end))>=today) {
+ if (Number.isFinite(Date.parse(e.end)) && dayKey(d)<today && dayKey(new Date(e.end))>=today) {
   return 'Ongoing through '+new Intl.DateTimeFormat('en-US',{timeZone:zone,dateStyle:'full'}).format(new Date(e.end));
  }
  return new Intl.DateTimeFormat('en-US',{timeZone:zone,dateStyle:'full',...(e.timeTBD?{}:{timeStyle:'short'})}).format(d);
@@ -130,7 +135,7 @@ for(const record of history) {
 }
 // Retain full details when a past event remains in the source feed.
 for(const e of events) {
- if(!e||!safeId(e.id)||!e.title||!Number.isFinite(Date.parse(e.end))||Date.parse(e.end)>=+clock) continue;
+ if(!e||!safeId(e.id)||!e.title||!Number.isFinite(effectiveEnd(e))||effectiveEnd(e)>=+clock) continue;
  archived.set(e.id,{...archived.get(e.id),...e,eventId:e.id});
 }
 for(const [id,record] of archived) {
@@ -156,7 +161,7 @@ const indexPath=path.join(root,'index.html');
 let index=fs.readFileSync(indexPath,'utf8');
 // Prefer future, confirmed-time featured events and avoid hard-coded daily IDs.
 const now = +clock;
-const upcoming=active.filter(e=>!e.timeTBD&&Date.parse(e.end)>=now);
+const upcoming=active.filter(e=>!e.timeTBD&&effectiveEnd(e)>=now);
 const featured=upcoming.filter(e=>e.featured);
 const ordered=[...featured,...upcoming].filter((e,i,a)=>a.findIndex(x=>x.id===e.id)===i);
 const shortlist=[];
@@ -198,7 +203,7 @@ const cards=shortlist.map((e,i)=>{
 }).join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
-const familyShortlist = active.filter(e=>Date.parse(e.end)>=now).map(e=>[e,family.assess(e)])
+const familyShortlist = active.filter(e=>effectiveEnd(e)>=now).map(e=>[e,family.assess(e)])
  .filter(([,r])=>r.status==='recommended' && r.score!==null)
  .sort((a,b)=>b[1].score-a[1].score||Date.parse(a[0].start)-Date.parse(b[0].start))
  .filter(([e],i,a)=>a.findIndex(([x])=>x.title===e.title&&x.venue===e.venue)===i)
@@ -218,4 +223,4 @@ const urls=[...staticPaths,...active.map(eventPath)];
 const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+base+u+'</loc></url>').join('\n')+'\n</urlset>\n';
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);
 fs.writeFileSync(path.join(root,'robots.txt'),'User-agent: *\nAllow: /\nSitemap: '+base+'/sitemap.xml\n');
-console.log(JSON.stringify({today,last,sourceCount:events.length,activeCount:active.length,familyScored:active.filter(e=>Date.parse(e.end)>=now&&family.assess(e).score!==null).length,shortlist:shortlist.map(e=>e.id),sitemapUrls:urls.length}));
+console.log(JSON.stringify({today,last,sourceCount:events.length,activeCount:active.length,familyScored:active.filter(e=>effectiveEnd(e)>=now&&family.assess(e).score!==null).length,shortlist:shortlist.map(e=>e.id),sitemapUrls:urls.length}));

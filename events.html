@@ -15,7 +15,7 @@
   <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20270101-view-style">
+  <link rel="stylesheet" href="styles.css?v=20270101-map-coverage">
 </head>
 <body class="events-page" data-view="list">
 
@@ -117,9 +117,12 @@
 
         <aside class="mapcol" id="mapPanel" aria-label="Map of event venues">
           <div class="mapcard">
-            <div id="map" role="application" aria-label="Map of event venues. Event details are in the list."></div>
+            <div class="mapnote"><p id="eventPinCount" role="status" aria-live="polite"></p><p class="map-legend"><span class="key key-event"></span>Venue/address area <span class="key key-city"></span>Approximate city <span class="key key-place"></span>Open any day</p><p>Markers show how many events they represent. Zoom in for nearby groups. City pins are not venue addresses; confirm directions with organizers. <a id="mapDirectoryJump" href="#mapIndex">Browse all events ↓</a></p></div>
+            <div id="map" role="application" aria-label="Map of matching events. Numbers count events; the map directory contains every match."></div>
             <div id="mapUnavailable" class="map-unavailable" hidden><p role="status">The map background couldn’t load. The event list and directions are still available.</p><button id="mapBackToList" class="toggle" type="button">Back to event list</button></div>
-            <p class="mapnote"><span class="key key-event"></span>Event <span class="key key-place"></span>Open any day · Pins show approximate locations. Use Directions for the exact spot. <span id="eventPinCount" role="status"></span></p>
+            
+            <p class="map-unknown" id="mapUnknownNotice" role="status" hidden></p>
+            <details class="map-index" id="mapIndex"><summary id="mapIndexSummary">Browse matching events</summary><div id="mapIndexContent"></div></details>
           </div>
         </aside>
       </div>
@@ -164,6 +167,6 @@
 
 <noscript><style>.viewswitch{display:none!important}</style><p class="noscript">Viewing styles, filters and the map need JavaScript. You can still <a href="#event-directory">browse all event links</a> above.</p></noscript>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="/locations.js?v=20261231-city-fallback" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20270101-view-style" defer></script>
+<script src="/locations.js?v=20270101-map-coverage" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="event-map.js?v=20270101-map-coverage" defer></script><script src="app.js?v=20270101-map-coverage" defer></script>
 </body>
 </html>
