@@ -29,3 +29,9 @@
   from = "/favicon.ico"
   to = "/assets/favicon.svg"
   status = 302
+
+# Compatibility for clients resolving the default icon relative to an event page.
+[[redirects]]
+  from = "/event/favicon.ico"
+  to = "/assets/favicon.svg"
+  status = 302
