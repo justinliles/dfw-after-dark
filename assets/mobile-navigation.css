@@ -83,3 +83,51 @@
   .dfw-organizer-card a:last-child{border:1px solid #a08558;background:transparent;color:#ffdc9d}
   :is(.dfw-phone-submit,.dfw-organizer-card a):focus-visible{outline:2px solid #a7d7ff;outline-offset:3px}
 }
+
+/* Neon wayfinding — mobile only; the five routes and saved count are unchanged. */
+@media(max-width:760px){
+  .dfw-phone-tabs{
+    --neon-nav:#ff9b59;
+    --neon-nav-hot:#ffd2a3;
+    background:linear-gradient(180deg,#172b34 0%,#10232b 100%);
+    border-top:1px solid #b56c43;
+    box-shadow:0 -1px 12px #ff843f25,0 -8px 22px #08131888;
+  }
+  .dfw-phone-tabs a{
+    position:relative;isolation:isolate;min-width:0;border-radius:12px 12px 0 0;
+    color:#e0e8eb;transition:background .2s ease,color .2s ease;
+  }
+  .dfw-phone-tabs a>svg{
+    flex:none;color:var(--neon-nav);stroke-width:1.9;
+    filter:drop-shadow(0 0 3px #ff87377a) drop-shadow(0 0 6px #ff87372a);
+    transition:color .2s ease,filter .2s ease,transform .2s ease;
+  }
+  .dfw-phone-tabs a[aria-current="page"]{
+    color:var(--neon-nav-hot);
+    background:radial-gradient(ellipse at 50% 24%,#fa74252e,transparent 75%),linear-gradient(180deg,#3a2b27,#192a30);
+  }
+  .dfw-phone-tabs a[aria-current="page"]::before{
+    content:"";position:absolute;top:0;left:14%;right:14%;height:2px;border-radius:99px;
+    background:linear-gradient(90deg,transparent,#ff8b42 32%,#fff0d3 50%,#ff8b42 68%,transparent);
+    background-size:200% 100%;background-position:50% 50%;
+    box-shadow:0 0 7px #ff8b42,0 0 14px #ff8b4270;
+    pointer-events:none;
+    animation:dfw-neon-flow 4s ease-in-out infinite alternate;
+  }
+  .dfw-phone-tabs a[aria-current="page"]>svg{
+    color:var(--neon-nav-hot);
+    filter:drop-shadow(0 0 3px #ff9b59) drop-shadow(0 0 8px #ff7118b0);
+  }
+  .dfw-phone-tabs a:active>svg{transform:scale(.91);color:#fff0d3;filter:drop-shadow(0 0 5px #ff9b59)}
+  .dfw-phone-tabs a:focus-visible{outline:2px solid #ffd2a3;outline-offset:-3px}
+  .dfw-phone-tabs [data-phone-saved-count]:not(:empty){color:#ffd2a3}
+  .dfw-phone-menu summary>svg,.dfw-phone-submit>span{
+    color:#ffb47c;filter:drop-shadow(0 0 4px #ff873764);
+  }
+  @keyframes dfw-neon-flow{from{background-position:0% 50%}to{background-position:100% 50%}}
+  @media(prefers-reduced-motion:reduce){
+    .dfw-phone-tabs a,.dfw-phone-tabs a>svg{transition:none}
+    .dfw-phone-tabs a[aria-current="page"]::before{animation:none}
+    .dfw-phone-tabs a:active>svg{transform:none}
+  }
+}

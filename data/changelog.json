@@ -1,5 +1,16 @@
 [
   {
+    "id": "batch-tech:92307d94f214e26f7061a97a7ab44ad2d07a8ee2",
+    "type": "technology",
+    "date": "2027-01-01T18:37:40+00:00",
+    "title": "Neon-orange mobile navigation",
+    "description": "All five mobile navigation icons now have warm orange edge lighting, with a distinct active-tab glow and a slow flowing highlight. Menu and Submit icons match. Keyboard focus, saved count, mobile touch targets, and reduced-motion preferences are preserved. No event listings or map coverage changed.",
+    "baselineCommit": "92307d94f214e26f7061a97a7ab44ad2d07a8ee2",
+    "changedPaths": [
+      "assets/mobile-navigation.css"
+    ]
+  },
+  {
     "id": "batch:8789637f1f032ce588c823b4f55990e581324b2b:added:addison-improv-family-magic-2027-01-02",
     "type": "added",
     "date": "2027-01-01T18:27:26+00:00",
