@@ -851,3 +851,41 @@ h2{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size
   .change-earlier-note summary{font-weight:800;cursor:pointer;color:var(--amber)}
   .change-earlier-note a{text-decoration:underline}
 }
+
+/* Reader-controlled event density. The desktop map stays alongside both list styles. */
+.viewswitch{display:flex;flex:1 1 230px;min-width:0}
+.viewswitch button{padding-inline:10px;white-space:nowrap;min-width:0}
+.viewswitch #viewCompact{border-radius:0 12px 12px 0}
+.viewswitch #viewMap{display:none}
+@media(max-width:980px){
+  .viewswitch{flex:1 1 100%}
+  .viewswitch #viewCompact{border-radius:0}
+  .viewswitch #viewMap{display:inline-flex}
+}
+.compact-ticket.ticket{--compact-stub:60px;grid-template-columns:var(--compact-stub) minmax(0,1fr) auto;border-radius:12px;align-items:stretch;min-width:0}
+.compact-ticket.ticket::before,.compact-ticket.ticket::after{display:none}
+.compact-stub{display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--cat);border-radius:12px 0 0 12px;line-height:1.15;text-align:center;padding:8px 4px;gap:2px;font-size:12px;font-weight:750}
+.compact-stub .dnum{font-family:var(--display);font-size:32px;font-weight:850;line-height:.92}
+.compact-stub .wd{font-size:11px}
+.compact-main{min-width:0;padding:10px 8px 10px 12px;display:flex;flex-direction:column;justify-content:center;gap:4px}
+.compact-category{display:flex;align-items:center;gap:5px;color:var(--paper-mute);font-size:12px;font-weight:750;line-height:1.2}
+.compact-dot{display:inline-block;flex:0 0 8px;width:8px;height:8px;border-radius:50%;background:var(--cat);border:1px solid var(--paper-mute)}
+.compact-ticket.ticket h3{font-family:var(--body);font-size:clamp(15px,1.5vw,19px);line-height:1.23;letter-spacing:0;text-transform:none;font-weight:850;overflow-wrap:anywhere}
+.compact-ticket h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.compact-meta{font-size:12px;color:var(--paper-mute);line-height:1.25;display:flex;flex-wrap:wrap;align-items:baseline;gap:3px 12px}
+.compact-meta span{display:inline-flex;gap:4px;align-items:flex-start;min-width:0;overflow-wrap:anywhere}
+.compact-meta .ico{width:13px;height:13px;flex:0 0 13px}
+.compact-actions{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 3px;gap:0}
+.compact-ticket .compact-save{position:static;width:44px;height:44px}
+.compact-ticket .compact-open{min-width:44px;min-height:44px;display:grid;place-items:center;border-radius:50%;opacity:.9}
+.compact-ticket .compact-open:hover{background:rgba(20,22,58,.08)}
+body[data-view="compact"] #cards .group{gap:8px}
+body[data-view="compact"] #cards .group+.group{margin-top:14px}
+@media(max-width:430px){
+ .viewswitch button{font-size:13px;gap:5px;padding-inline:6px}
+ .viewswitch .ico{width:15px;height:15px}
+ .compact-ticket.ticket{--compact-stub:47px}
+ .compact-main{padding:8px 2px 8px 8px}
+ .compact-meta{gap:4px 7px}
+ .compact-actions{padding-inline:1px}
+}

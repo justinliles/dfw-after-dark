@@ -27,7 +27,14 @@
   };
 
   const organizerLayout = matchMedia('(max-width:760px)');
-  const listPageSize = () => organizerLayout.matches ? 8 : state.pageSize;
+  // The map is a temporary surface; remember only the preferred event-list style.
+  const VIEW_KEY = 'dfw-event-view-v1';
+  function readListView() {
+    try { return localStorage.getItem(VIEW_KEY) === 'compact' ? 'compact' : 'list'; }
+    catch { return 'list'; }
+  }
+  let listView = readListView();
+  const listPageSize = (view = listView, mobile = organizerLayout.matches) => (mobile ? 8 : state.pageSize) * (view === 'compact' ? 2 : 1);
   const organizerCard = '<aside class="dfw-organizer-card" aria-label="For organizers"><p>Hosting something in DFW?</p><div><a href="/submit-event/">Submit your event</a><a href="/advertise/">Advertise with us</a></div></aside>';
 
   const $ = (id) => document.getElementById(id);
@@ -253,6 +260,26 @@
     </article>`;
   }
 
+  /* ---------- compact ticket ---------- */
+  function compactTicket(e) {
+    const saved = window.DFWSaved.has(e.id);
+    const title = esc(e.title);
+    const href = '/event/' + encodeURIComponent(e.id);
+    const heading = isHttps(e.url) ? `<a href="${href}">${title}</a>` : title;
+    return `<article class="ticket compact-ticket" data-id="${esc(e.id)}" style="--cat:${catColor(e.category)}">
+      <div class="compact-stub">${stubFor(e)}</div>
+      <div class="compact-main">
+        <p class="compact-category"><span class="compact-dot" aria-hidden="true"></span>${esc(e.category)}${e.featured ? ' · Editor’s pick' : ''}</p>
+        <h3>${heading}</h3>
+        <p class="compact-meta"><span>${icon('pin')}${esc(e.venue)}${e.area ? ', ' + esc(e.area) : ''}</span><span>${icon('clock')}${esc(timeLabel(e))}</span><span>${icon('ticket')}${esc(e.price || 'Check with the venue')}</span></p>
+      </div>
+      <div class="compact-actions">
+        <button type="button" class="save compact-save" data-save="${esc(e.id)}" aria-pressed="${saved}" aria-label="${saved ? 'Remove' : 'Save'} ${title}">${icon('heart')}</button>
+        ${isHttps(e.url) ? `<a class="compact-open" href="${href}" aria-label="Event details: ${title}">${icon('out')}</a>` : ''}
+      </div>
+    </article>`;
+  }
+
   /* ---------- list ---------- */
   function renderList() {
     const allItems = filtered().slice().sort((a, b) => a._start - b._start);
@@ -282,10 +309,15 @@
         if (!groups.has(k)) groups.set(k, []);
         groups.get(k).push(e);
       }
+      let renderedCount = 0;
       cards.innerHTML = [...groups.entries()].sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, list]) => {
         const { title, sub } = dayTitle(k);
-        return `<section class="group" aria-label="${esc(title)}, ${esc(sub)}"><div class="grouphead"><h3>${esc(title)}</h3><span>${esc(sub)} · ${list.length} ${list.length === 1 ? 'plan' : 'plans'}</span></div>${list.map((e) => ticket(e)).join('')}</section>`;
-      }).join('') + (organizerLayout.matches && items.length === size ? organizerCard : '');
+        return `<section class="group" aria-label="${esc(title)}, ${esc(sub)}"><div class="grouphead"><h3>${esc(title)}</h3><span>${esc(sub)} · ${list.length} ${list.length === 1 ? 'plan' : 'plans'}</span></div>${list.map((e) => {
+          const card = listView === 'compact' ? compactTicket(e) : ticket(e);
+          renderedCount++;
+          return card + (organizerLayout.matches && (items.length >= 8) && renderedCount === 8 ? organizerCard : '');
+        }).join('')}</section>`;
+      }).join('');
     }
     renderMap(allItems);
   }
@@ -379,7 +411,7 @@
   function highlight(id, scroll) {
     document.querySelectorAll('.ticket.is-active').forEach((t) => setActive(t.dataset.id, false));
     setActive(id, true);
-    if (scroll && document.body.dataset.view === 'list') {
+    if (scroll && document.body.dataset.view !== 'map') {
       const card = document.querySelector(`#cards .ticket[data-id="${CSS.escape(id)}"]`);
       if (card) card.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth', block: 'center' });
     }
@@ -478,8 +510,9 @@
       if (save) {
         const id = save.dataset.save;
         const e = state.events.find(item => item.id === id);
+        const scope = save.closest('#cards') ? '#cards' : '.hero-next';
         if (e) window.DFWSaved.set(e, !window.DFWSaved.has(id));
-        document.querySelector(`[data-save="${CSS.escape(id)}"]`)?.focus({preventScroll:true});
+        document.querySelector(`${scope} [data-save="${CSS.escape(id)}"]`)?.focus({preventScroll:true});
         return;
       }
       const cal = ev.target.closest('[data-ics]');
@@ -493,25 +526,45 @@
     $('cards').addEventListener('mouseover', (ev) => { const t = ev.target.closest('.ticket'); if (t) setActive(t.dataset.id, true); });
     $('cards').addEventListener('mouseout', (ev) => { const t = ev.target.closest('.ticket'); if (t && !t.contains(ev.relatedTarget)) setActive(t.dataset.id, false); });
 
-    const setView = (v) => {
+    const setView = (v, persist = true) => {
+      if (!['list', 'compact', 'map'].includes(v)) return;
+      if (v === 'map' && !mapLayout.matches) v = listView;
+      const earlier = listView;
+      if (v !== 'map') {
+        listView = v;
+        if (persist) {
+          try { localStorage.setItem(VIEW_KEY, listView); } catch { /* no storage required */ }
+        }
+        // Keep the current group's first visible event on the new page.
+        if (earlier !== listView) {
+          const firstIndex = (state.page - 1) * listPageSize(earlier);
+          state.page = Math.floor(firstIndex / listPageSize()) + 1;
+        }
+      }
       document.body.dataset.view = v;
       $('viewList').setAttribute('aria-pressed', String(v === 'list'));
+      $('viewCompact').setAttribute('aria-pressed', String(v === 'compact'));
       $('viewMap').setAttribute('aria-pressed', String(v === 'map'));
+      if (earlier !== listView && state.events.length) renderList();
       if (v === 'map') requestAnimationFrame(() => { map?.invalidateSize(); renderMap(latestMapItems); });
     };
+    // Restore the preference without creating a browser-storage entry on first visit.
+    setView(listView, false);
     $('viewList').addEventListener('click', () => setView('list'));
+    $('viewCompact').addEventListener('click', () => setView('compact'));
     $('viewMap').addEventListener('click', () => setView('map'));
     $('mapBackToList').addEventListener('click', () => {
-      setView('list');
-      $('radar-title').focus();
+      setView(listView, false);
+      $(listView === 'compact' ? 'viewCompact' : 'viewList').focus();
     });
     organizerLayout.addEventListener('change', () => {
       if (!state.events.length) return;
-      const previousSize = organizerLayout.matches ? state.pageSize : 8;
+      const previousSize = listPageSize(listView, !organizerLayout.matches);
       state.page = Math.floor((state.page - 1) * previousSize / listPageSize()) + 1;
       renderList();
     });
     mapLayout.addEventListener('change', () => {
+      if (!mapLayout.matches && document.body.dataset.view === 'map') setView(listView, false);
       if ($('mapPanel').getClientRects().length) {
         map?.invalidateSize();
         renderMap(latestMapItems);

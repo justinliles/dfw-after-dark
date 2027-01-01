@@ -15,7 +15,7 @@
   <link rel="preload" href="fonts/big-shoulders-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="styles.css?v=20261219-places">
+  <link rel="stylesheet" href="styles.css?v=20270101-view-style">
 </head>
 <body class="events-page" data-view="list">
 
@@ -95,8 +95,9 @@
             <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
             Saved <span id="savedCount" class="badge" hidden></span>
           </button>
-          <div class="viewswitch" role="group" aria-label="View">
-            <button id="viewList" type="button" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg>List</button>
+          <div class="viewswitch" role="group" aria-label="Event viewing style">
+            <button id="viewList" type="button" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-ticket"/></svg>Full tickets</button>
+            <button id="viewCompact" type="button" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg>Compact</button>
             <button id="viewMap" type="button" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-map"/></svg>Map</button>
           </div>
         </div>
@@ -161,8 +162,8 @@
   </div>
 </footer>
 
-<noscript><p class="noscript">Filters and the map need JavaScript. You can still <a href="#event-directory">browse all event links</a> above.</p></noscript>
+<noscript><style>.viewswitch{display:none!important}</style><p class="noscript">Viewing styles, filters and the map need JavaScript. You can still <a href="#event-directory">browse all event links</a> above.</p></noscript>
 <script src="vendor/leaflet/leaflet.js"></script>
-<script src="/locations.js?v=20261231-city-fallback" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20261221-organizers" defer></script>
+<script src="/locations.js?v=20261231-city-fallback" defer></script><script src="/event-share.js?v=20261217-share" defer></script><script src="/family-picks.js?v=20261203-kids-score" defer></script><script src="/saved-plans.js" defer></script><script src="app.js?v=20270101-view-style" defer></script>
 </body>
 </html>

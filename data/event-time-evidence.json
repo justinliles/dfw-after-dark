@@ -202,5 +202,89 @@
     "source": "https://www.artcentreofplano.org/events-exhibitions/dr7y9q14hrdh9jzmd27lt8ozcbpr6r",
     "checked": "2027-01-01",
     "kind": "gallery"
+  },
+  "burleson-lost-oak-candlelight-christmas-2027-01-02": {
+    "start": "2027-01-02T17:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://lostoakwinery.com/event/candlelight-christmas-tour/2027-01-02/",
+    "checked": "2027-01-01"
+  },
+  "richardson-truck-yard-sarah-schafer-2027-01-02": {
+    "start": "2027-01-02T16:00:00-06:00",
+    "end": "2027-01-02T19:00:00-06:00",
+    "source": "https://truckyard.com/event/sarah-schafer-22/",
+    "checked": "2027-01-01"
+  },
+  "dallas-truck-yard-pennsylvania-slim-2027-01-02": {
+    "start": "2027-01-02T18:00:00-06:00",
+    "end": "2027-01-02T21:00:00-06:00",
+    "source": "https://truckyard.com/event/pennsylvania-slim-21/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-brian-lynn-jones-2027-01-03": {
+    "start": "2027-01-03T13:00:00-06:00",
+    "end": "2027-01-03T16:00:00-06:00",
+    "source": "https://truckyard.com/event/brian-lynn-jones-acoustic-23/",
+    "checked": "2027-01-01"
+  },
+  "richardson-colton-blue-2027-01-03": {
+    "start": "2027-01-03T14:00:00-06:00",
+    "end": "2027-01-03T17:00:00-06:00",
+    "source": "https://truckyard.com/event/colton-blue-55/",
+    "checked": "2027-01-01"
+  },
+  "the-colony-matt-barron-2027-01-05": {
+    "start": "2027-01-05T18:00:00-06:00",
+    "end": "2027-01-05T21:00:00-06:00",
+    "source": "https://truckyard.com/event/matt-barron-acoustic/",
+    "checked": "2027-01-01"
+  },
+  "burleson-holiday-elevated-tasting-2027-01-03": {
+    "start": "2027-01-03T15:30:00-06:00",
+    "end": "2027-01-03T16:15:00-06:00",
+    "source": "https://lostoakwinery.com/event/holiday-elevated-tasting-2/2027-01-03/",
+    "checked": "2027-01-01"
+  },
+  "little-elm-science-of-snow-2027-01-04": {
+    "start": "2027-01-04T16:30:00-06:00",
+    "end": "2027-01-04T17:30:00-06:00",
+    "source": "https://littleelm.libcal.com/event/18270241",
+    "checked": "2027-01-01"
+  },
+  "arlington-flashlight-reading-camp-in-2027-01-04": {
+    "start": "2027-01-04T16:30:00-06:00",
+    "end": "2027-01-04T17:30:00-06:00",
+    "source": "https://arlingtontx.libcal.com/event/17795600",
+    "checked": "2027-01-01"
+  },
+  "cedar-hill-journal-club-2027-01-04": {
+    "start": "2027-01-04T18:30:00-06:00",
+    "end": "2027-01-04T20:00:00-06:00",
+    "source": "https://cedarhilltx.libcal.com/event/18283979",
+    "checked": "2027-01-01"
+  },
+  "grapevine-art-night-adults-2027-01-06": {
+    "start": "2027-01-06T18:00:00-06:00",
+    "end": "2027-01-06T19:30:00-06:00",
+    "source": "https://grapevine.libcal.com/event/18108673",
+    "checked": "2027-01-01"
+  },
+  "little-elm-laser-cutting-2027-01-07": {
+    "start": "2027-01-07T18:00:00-06:00",
+    "end": "2027-01-07T19:30:00-06:00",
+    "source": "https://littleelm.libcal.com/event/18289001",
+    "checked": "2027-01-01"
+  },
+  "southlake-cinema-darte-caravaggio-2027-01-07": {
+    "start": "2027-01-07T18:00:00-06:00",
+    "end": "2027-01-07T20:00:00-06:00",
+    "source": "https://southlake.libcal.com/event/18113265",
+    "checked": "2027-01-01"
+  },
+  "denton-our-daily-bread-benefit-2027-01-06": {
+    "start": "2027-01-06T19:00:00-06:00",
+    "end": "2027-01-06T23:30:00-06:00",
+    "source": "https://rubberglovesdenton.com/events/our-daily-bread-benefit/",
+    "checked": "2027-01-01"
   }
 }

@@ -53,6 +53,13 @@
       "url": "https://www.eventnoire.com/discover?location=Dallas_TX",
       "mode": "editorial-discovery",
       "requiresOrganizerVerification": true
+    },
+    {
+      "id": "dfw-area-insider",
+      "name": "DFW Area Insider",
+      "url": "https://dfwareainsider.com/",
+      "mode": "editorial-discovery",
+      "requiresOrganizerVerification": true
     }
   ]
 }
