@@ -22,6 +22,7 @@ test('event URLs survive rollover without advertising expired events or returnin
   assert.equal(fs.existsSync(path.join(root,'event/wrong-type.html')),false);
   assert.ok(read(file).includes('href="'+url+'"'));
   assert.doesNotMatch(read(file),/Archived listing/);
+  assert.match(read(file),/<link rel="icon" href="\/assets\/favicon\.svg" type="image\/svg\+xml">/);
   assert.match(read('event/already-gone.html'),/Historical &amp; event/);
   assert.match(read('event/already-gone.html'),/noindex,follow/);
   assert.doesNotMatch(read('event/unsafe-link.html'),/javascript:/);
@@ -32,6 +33,7 @@ test('event URLs survive rollover without advertising expired events or returnin
   write('data/changelog.json',JSON.stringify(hist));write('data/events.json','[]');
   build('2026-12-22T15:00:00Z');
   assert.match(read(file),/Archived listing/);
+  assert.match(read(file),/<h1 style="[^"]*white-space:normal;overflow-wrap:anywhere"/);
   assert.ok(read(file).includes('href="'+url+'"'));
   assert.match(read(file),/not a cancellation notice/);
   assert.doesNotMatch(read(file),/EventScheduled|Official event details/);

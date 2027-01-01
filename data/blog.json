@@ -2030,5 +2030,54 @@
         "url": "https://dallascityhall.com/government/citymanager/Documents/FY26-27%20Memos/Combined%20Memos_%2012112026.pdf"
       }
     ]
+  },
+  {
+    "slug": "2027-01-01-the-detour-a-fresh-air-first",
+    "series": "The Detour",
+    "title": "A Fresh-Air First",
+    "description": "Start 2027 outside, then make room for art, discovery and a dog-friendly evening.",
+    "date": "2027-01-01",
+    "sections": [
+      {
+        "heading": "Take one small step into the year",
+        "paragraphs": [
+          "Texas Parks & Wildlife lists First Day Hikes across North Texas. If you are heading out after lunch, the Johnson Branch unit of Ray Roberts Lake offers a 1:30 PM guided hike; Lake Mineral Wells lists a 2 PM Red Trail outing. Check current alerts, entry reservations, trail conditions and the meeting point before driving. Some hikes are already underway this morning."
+        ]
+      },
+      {
+        "heading": "Trade the countdown for a gallery",
+        "paragraphs": [
+          "ArtCentre of Plano is closed January 1, then reopens its usual Tuesday–Saturday gallery schedule. James Gilbreath’s exhibition continues through January 23. Admission to the exhibition is free; call ahead for event closures."
+        ]
+      },
+      {
+        "heading": "A night for the whole pack",
+        "paragraphs": [
+          "Sunday January 3 is the Fort Worth Botanic Garden’s designated Tails & Trails dog night. Timed entry is listed from 5:30 to 8 PM; it is not the trail’s closing time. Bring a ticket and check the garden’s dog rules. Dogs are not admitted to the other light-trail nights, apart from service animals."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "name": "Texas Parks & Wildlife — Johnson Branch First Day Hikes",
+        "url": "https://tpwd.texas.gov/calendar/ray-roberts-lake-johnson-branch-unit/special-events/1st-day-hike-guided-2027/"
+      },
+      {
+        "name": "Texas Parks & Wildlife — Lake Mineral Wells Red Trail",
+        "url": "https://tpwd.texas.gov/calendar/lake-mineral-wells/guided-first-day-hike-red-trail/"
+      },
+      {
+        "name": "ArtCentre of Plano — visitor hours",
+        "url": "https://www.artcentreofplano.org/visit"
+      },
+      {
+        "name": "ArtCentre of Plano — James Gilbreath exhibition",
+        "url": "https://www.artcentreofplano.org/james-gilbreath-exhibition"
+      },
+      {
+        "name": "Fort Worth Botanic Garden — Tails & Trails",
+        "url": "https://fwbg.org/full-calendar/tails-and-trails-night-dec-10/"
+      }
+    ]
   }
 ]
