@@ -50,7 +50,7 @@ test('built event markup has canonical share, initial social metadata, image fal
   assert.match(page,/<meta property="og:image:width" content="1200">/);
   assert.match(page,/<meta property="og:image:height" content="630">/);
   assert.match(page,/<meta property="og:image:alt" content="Out &amp; About DFW event guide/);
-  assert.ok(page.includes('data-event-share="'+id+'"'));assert.ok(html.includes('data-event-share="'+id+'"'));
+  assert.ok(page.includes('data-event-share="'+id+'"'));assert.ok(html.includes('href="/event/'+id+'"')); assert.ok(!html.includes('data-event-share="'+id+'"'));
   assert.match(generic,/dfw-weekend-v1\.jpg/);
   assert.match(page,/Time varies by source; check with organizer/);
   assert.doesNotMatch(page,/"@type":"Event"|12:00 PM|11:59 PM/);

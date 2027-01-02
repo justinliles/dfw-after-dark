@@ -26,14 +26,13 @@ module.exports=(html,relative)=>{
   const current=link=>isCurrent(page,link)?' aria-current="page"':'';
   const infoLinks=info.map(([i,u,t])=>'<a href="'+u+'"'+current(u)+'>'+svg(i)+'<span>'+t+'</span></a>').join('');
   const organizerLinks=organizers.map(([i,u,t])=>'<a href="'+u+'"'+current(u)+'>'+svg(i)+'<span>'+t+'</span></a>').join('');
-  const headerAction='<a class="dfw-phone-submit" href="/submit-event/" aria-label="Submit your event"'+current('/submit-event/')+'><span aria-hidden="true">+</span> Submit</a>';
   const menu='<details class="dfw-phone-menu" data-dfw-mobile-shell><summary>'+svg('menu')+'<span>Menu</span></summary><div class="dfw-phone-sheet"><p id="phone-organizers-label">For organizers</p><nav aria-labelledby="phone-organizers-label" class="dfw-phone-organizers">'+organizerLinks+'</nav><p class="dfw-phone-more">Explore Out &amp; About DFW</p><nav aria-label="More about Out &amp; About DFW">'+infoLinks+'</nav></div></details>';
   const bottom='<nav class="dfw-phone-tabs" aria-label="Main mobile navigation">'+tabs.map(([i,u,t])=>'<a href="'+u+'"'+current(u)+'>'+svg(i)+'<span>'+t+(i==='saved'?'<span data-phone-saved-count></span>':'')+'</span></a>').join('')+'</nav>';
   const footer='<nav class="dfw-phone-footer" aria-label="Mobile footer links">'+organizerLinks+infoLinks+[...quickLinks,...trailing].map(([u,t])=>'<a href="'+u+'"'+current(u)+'>'+t+'</a>').join('')+'</nav>';
   return html
-    .replace(/(<header\b[^>]*class="(?:top|event-header)"[^>]*>[\s\S]*?)(<\/header>)/,(_,header,close)=>header+'<div class="dfw-phone-actions">'+headerAction+menu+'</div>'+close)
+    .replace(/(<header\b[^>]*class="(?:top|event-header)"[^>]*>[\s\S]*?)(<\/header>)/,(_,header,close)=>header+'<div class="dfw-phone-actions">'+menu+'</div>'+close)
     .replace(/<body\b([^>]*)>/,(_,attrs)=>'<body'+attrs+' data-phone-tabs>')
-    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20261221-sticky"><script defer src="/assets/mobile-navigation.js?v=20261221-sticky"></script></head>')
+    .replace('</head>','<link rel="stylesheet" href="/assets/mobile-navigation.css?v=20270102-home"><script defer src="/assets/mobile-navigation.js?v=20270101-release"></script></head>')
     .replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/,original=>{
       // Preserve the desktop markup and credits. The mobile group contains those same shortcuts.
       const compact=original.replace(/(?:\s*·\s*)?<a\b[^>]*href="\/(?:events|search|how-it-works|changelog)(?:\.html|\/)?"[^>]*>[\s\S]*?<\/a>|(?:\s*·\s*)?<a\b[^>]*href="\/(?:blog|sponsored|about|feature-requests)\/"[^>]*>[\s\S]*?<\/a>/g,link=>'<span class="dfw-phone-footer-legacy">'+link+'</span>');

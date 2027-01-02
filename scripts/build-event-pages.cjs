@@ -69,9 +69,15 @@ function detailDateLabel(e) {
 function schemaFor(e,url) {
  // Do not use date-local midnight placeholders as confirmed event hours in structured data.
  if(e.timeTBD) return null;
- const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,...((e.endTBD || (endEvidence[e.id]?.kind && ['seating','gallery','menu'].includes(endEvidence[e.id].kind)))?{}:{endDate:e.end}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
+ const schema = {'@context':'https://schema.org','@type':'Event',name:e.title,startDate:e.start,...((e.endTBD || !Number.isFinite(Date.parse(e.end)) || (endEvidence[e.id]?.kind && ['seating','gallery','menu'].includes(endEvidence[e.id].kind)))?{}:{endDate:e.end}),eventStatus:'https://schema.org/EventScheduled',eventAttendanceMode:'https://schema.org/OfflineEventAttendanceMode',url,description:e.description||e.title,location:{'@type':'Place',name:e.venue,address:{'@type':'PostalAddress',streetAddress:e.address,addressLocality:e.area,addressRegion:'TX',addressCountry:'US'}}};
  // Price strings with ranges/fees are not safe numeric offers; never infer availability.
- if(/^free$/i.test(String(e.price||'').trim())) schema.isAccessibleForFree=true;
+ if(/^free$/i.test(String(e.price||'').trim())) {
+  schema.isAccessibleForFree=true;
+  schema.offers={'@type':'Offer',price:0,priceCurrency:'USD'};
+  if(/^https:\/\//.test(e.ticketUrl||''))schema.offers.url=e.ticketUrl;
+ }
+ // A price/fee range or an unverified ticket link is not a valid fixed-price offer.
+ // No inferred ticket availability, performer or venue imagery.
  return schema;
 }
 for(const e of active) {
@@ -161,7 +167,10 @@ const indexPath=path.join(root,'index.html');
 let index=fs.readFileSync(indexPath,'utf8');
 // Prefer future, confirmed-time featured events and avoid hard-coded daily IDs.
 const now = +clock;
-const upcoming=active.filter(e=>!e.timeTBD&&effectiveEnd(e)>=now);
+// A one-off stops being an editorial recommendation at its start; multi-day
+// confirmed listings may remain featured until their actual end.
+const pickDeadline=e=>!e.endTBD && Number.isFinite(Date.parse(e.end)) && dayKey(new Date(e.start))!==dayKey(new Date(e.end))?Date.parse(e.end):Date.parse(e.start);
+const upcoming=active.filter(e=>!e.timeTBD&&effectiveEnd(e)>now&&pickDeadline(e)>now);
 const featured=upcoming.filter(e=>e.featured);
 const ordered=[...featured,...upcoming].filter((e,i,a)=>a.findIndex(x=>x.id===e.id)===i);
 const shortlist=[];
@@ -190,35 +199,57 @@ function weekendArtwork(e) {
 }
 // The discovery tiles own their art. No shortlist card may reuse it or a previous card's photo.
 const usedArt = new Set([...index.matchAll(/class="weekend-tile"[^>]*>\s*<img src="\/assets\/weekend-edit\/([\w-]+)\.webp"/g)].map(m=>m[1]));
+const categoryIcon='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M24 5v38M5 24h38M11 11l26 26M37 11 11 37" stroke-linecap="round"/><circle cx="24" cy="24" r="14" opacity=".35"/></svg>';
 function renderWeekendArt(e,i) {
  const art=weekendArtwork(e).find(name=>!usedArt.has(name)&&fs.existsSync(path.join(root,'assets','weekend-edit',name+'.webp')));
- if(!art) return '<div class="weekend-art weekend-art-empty" aria-hidden="true"><strong>'+esc(e.area)+'</strong></div>';
+ if(!art) return '<div class="weekend-art weekend-art-empty" aria-hidden="true">'+categoryIcon+'<small>'+esc(e.category||'Local event')+'</small><strong>'+esc(e.area)+'</strong></div>';
  usedArt.add(art);
  const fresh=['holiday-tea','orchestral-brass','winter-stage','backstage-piano'].includes(art);
- return '<div class="weekend-art"><img src="/assets/weekend-edit/'+art+'.webp" width="508" height="'+(fresh?'381':'508')+'" alt="" '+(i===0?'fetchpriority="high"':'loading="lazy"')+'><span>Illustration</span></div>';
+ return '<div class="weekend-art"><img src="/assets/weekend-edit/'+art+'.webp" width="508" height="'+(fresh?'381':'508')+'" alt="" '+(i===0?'fetchpriority="high"':'loading="lazy"')+'></div>';
 }
 const cards=shortlist.map((e,i)=>{
  const event=eventPath(e),rank=i===0?' week-lead':' week-side',price=e.price||'Price: See organizer';
- return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'">'+renderWeekendArt(e,i)+'<div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e)+'<a class="weekend-detail" href="'+event+'">Event details ↗</a>'+share.button(e)+'</div></article>';
+ return '<article class="home-pick'+rank+'" data-dfw-event="'+esc(e.id)+'" data-pick-deadline="'+pickDeadline(e)+'">'+renderWeekendArt(e,i)+'<div class="weekend-copy">'+(i===0?'<span class="weekend-label">THE ONE WE’D PICK</span>':'')+'<span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="'+event+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p><p class="weekend-price">'+esc(price)+'</p><p>'+esc(e.description||'')+'</p>'+family.badge(e,false,true)+'<a class="weekend-detail" href="'+event+'">Event details →</a>'+share.button(e)+'</div></article>';
 }).join('');
 index=index.replace(/(<div id="home-cards"[^>]*>)[\s\S]*?(<\/div><\/section>)/,(_,open,close)=>open+cards+close);
 index=index.replace(/(<p id="home-status"[^>]*>)[\s\S]*?(<\/p>)/,(_,open,close)=>open+'Updated daily · '+shortlist.length+' handpicked DFW plans'+close);
-const familyShortlist = active.filter(e=>effectiveEnd(e)>=now).map(e=>[e,family.assess(e)])
+const familyShortlist = upcoming.map(e=>[e,family.assess(e)])
  .filter(([,r])=>r.status==='recommended' && r.score!==null)
  .sort((a,b)=>b[1].score-a[1].score||Date.parse(a[0].start)-Date.parse(b[0].start))
  .filter(([e],i,a)=>a.findIndex(([x])=>x.title===e.title&&x.venue===e.venue)===i)
  .slice(0,3);
-const familyCards=familyShortlist.map(([e])=>'<article class="home-pick"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+share.button(e)+'</article>').join('');
+const familyCards=familyShortlist.map(([e])=>'<article class="home-pick" data-dfw-event="'+esc(e.id)+'" data-pick-deadline="'+pickDeadline(e)+'"><span class="home-pick-date">'+esc(dateLabel(e))+'</span><h3><a href="/event/'+encodeURIComponent(e.id)+'">'+esc(e.title)+'</a></h3><p>'+esc(e.venue)+' · '+esc(e.area)+'</p>'+family.badge(e)+share.button(e)+'</article>').join('');
 index=index.replace(/(<div id="family-cards"[^>]*>)[\s\S]*?(<\/div><!-- \/family-cards -->)/,(_,open,close)=>open+(familyCards||'<p>No scored family picks right now. Check the full calendar for other listings.</p>')+close);
+const listSchema={'@context':'https://schema.org','@type':'ItemList',name:'The Weekend Edit',itemListElement:shortlist.map((e,i)=>({'@type':'ListItem',position:i+1,name:e.title,url:base+eventPath(e)}))};
+const listNode='<script id="weekend-itemlist" type="application/ld+json">'+JSON.stringify(listSchema).replace(/</g,'\\u003c')+'</script>';
+index=index.replace(/<script id="weekend-itemlist"[^>]*>[\s\S]*?<\/script>/,'').replace('</head>',listNode+'</head>');
 fs.writeFileSync(indexPath,index);
 // Keep a directory in the HTML itself; filters, pagination and map still run separately.
 const browsePath=path.join(root,'events.html');
 const browse=fs.readFileSync(browsePath,'utf8');
 const marker=/(<!-- event-directory:start -->)[\s\S]*?(<!-- event-directory:end -->)/g;
 if([...browse.matchAll(marker)].length!==1) throw Error('Expected one event directory marker pair');
-const eventLinks=active.map(e=>`<li><a href="${eventPath(e)}">${esc(e.title)}</a> <span>· ${esc(e.area)} · ${esc(dateLabel(e))}</span> ${share.button(e)}</li>`).join('\n');
-const eventDirectory=eventLinks?'<ul>\n'+eventLinks+'\n</ul>':'<p>No listings in this week’s calendar yet.</p>';
-fs.writeFileSync(browsePath,browse.replace(marker,(_,start,end)=>start+'\n'+eventDirectory+'\n'+end));
+// Group only exact normalized titles at the same venue and city. Keep every
+// occurrence's distinct, crawlable canonical detail link with its date/time.
+const directoryGroups = new Map();
+const normalizeDirectoryKey = v => String(v||'').trim().replace(/\s+/g,' ').toLowerCase();
+for(const e of active){
+ const key = JSON.stringify([e.title,e.venue,e.area,e.address].map(normalizeDirectoryKey));
+ if(!directoryGroups.has(key))directoryGroups.set(key,[]);
+ directoryGroups.get(key).push(e);
+}
+function directoryDate(e){
+ const d = new Date(e.start),end=new Date(e.end);
+ const short = x=>new Intl.DateTimeFormat('en-US',{timeZone:zone,weekday:'short',month:'short',day:'numeric'}).format(x);
+ if(Number.isFinite(+end)&&dayKey(d)<today&&dayKey(end)>=today)return 'Through '+short(end);
+ return short(d)+(e.timeTBD?' · Check hours':' · '+new Intl.DateTimeFormat('en-US',{timeZone:zone,timeStyle:'short'}).format(d));
+}
+const eventLinks=[...directoryGroups.values()].map(group=>{
+ const e=group[0];
+ return '<li class="directory-event"><div><strong>'+esc(e.title)+'</strong><small>'+esc(e.venue)+' · '+esc(e.area)+'</small></div><div class="directory-dates">'+group.map(o=>'<a href="'+eventPath(o)+'" aria-label="'+esc(o.title+' — '+dateLabel(o))+'">'+esc(directoryDate(o))+'</a>').join('')+'</div></li>';
+}).join('\n');
+const eventDirectory=eventLinks?'<ul class="directory-groups">\n'+eventLinks+'\n</ul>':'<p>No listings in this week’s calendar yet.</p>';
+fs.writeFileSync(browsePath,browse.replace(marker,(_,start,end)=>start+'\n'+eventDirectory+'\n'+end).replace(/(<span id="directory-count">)[\s\S]*?(<\/span>)/,(_,open,close)=>open+active.length+' listings · '+directoryGroups.size+' groups'+close));
 const urls=[...staticPaths,...active.map(eventPath)];
 const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(u=>'<url><loc>'+base+u+'</loc></url>').join('\n')+'\n</urlset>\n';
 fs.writeFileSync(path.join(root,'sitemap.xml'),sitemap);

@@ -131,3 +131,6 @@
     .dfw-phone-tabs a:active>svg{transform:none}
   }
 }
+
+/* Submit remains in Menu, the organizer card and footer; remove redundant header action. */
+@media(max-width:760px){.dfw-phone-submit{display:none}.dfw-phone-menu summary{font-size:.9rem;padding-inline:8px}.dfw-phone-menu summary svg{width:20px;height:20px}}

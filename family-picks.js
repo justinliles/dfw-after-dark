@@ -70,7 +70,12 @@
       evidence.durationMinutes[0]<=evidence.durationMinutes[1] ? evidence.durationMinutes : null;
     const practical = [];
     if (/\b(?:accessible seating|wheelchair accessible|sensory-friendly|adaptive decorating|stroller[- ]friendly|strollers? (?:allowed|welcome)|designated seating)\b/i.test(desc)) practical.push(['published access details',8]);
-    if (/\b(?:free (?:admission|parking)|no registration (?:required|needed))\b/i.test(desc) || /^(?:free\b|no charge)/i.test(e.price || '')) practical.push(['free admission, parking or walk-in access',7]);
+    const admissionText=[desc,e.price,evidence.admissionNote].filter(Boolean).join(' ');
+    const freeAdmission=/\bfree admission\b/i.test(desc)||/^(?:free\b|no charge)/i.test(e.price||'');
+    const freeParking=/\bfree parking\b/i.test(desc);
+    const walkIn=/\bno registration (?:required|needed)\b/i.test(desc);
+    const requiredReservation=/\b(?:reservations?|registration) (?:is |are )?required\b/i.test(admissionText);
+    if(freeAdmission||freeParking||walkIn) practical.push([freeAdmission?(requiredReservation?'free with required reservation':'free admission'):freeParking?'free parking':'no registration required',7]);
     if (/\b(?:advance registration required|registration is required|registration required)\b/i.test(desc)) practical.push(['registration details are published',3]);
     const activity = f ? f[2] : hands ? 36 : 26;
     const ageFit = targetAge ? 25 : family ? 23 : 20;
@@ -95,16 +100,17 @@
     const n=Number(age);
     return Number.isInteger(n) && n>=0 && n<=17 && n>=r.min && (r.max==null || n<=r.max);
   }
-  function badge(e, full=false) {
+  function badge(e, full=false, compact=false) {
     const r=assess(e);
+    if(compact && r.score===null && r.status==='unknown' && !r.rule && !r.allAges && !r.admissionNote && !r.visitorNote)return '';
     const openToAll=r.allAges && !r.rule && r.status!=='adults-only';
-    const label=r.status==='recommended' ? (r.min===0 && r.max===null ? (openToAll?'All ages welcome':'Best for all ages') : 'Best for ages '+band(r.min,r.max))
+    const label=compact&&r.status==='unknown'&&r.rule?r.rule:r.status==='recommended' ? (r.min===0 && r.max===null ? (openToAll?'All ages welcome':'Best for all ages') : 'Best for ages '+band(r.min,r.max))
       : r.status==='adults-only' ? r.rule || 'Adults only' : r.status==='not-recommended' ? 'Kids not recommended' : openToAll ? 'All ages welcome' : 'Age fit not verified';
     return '<div class="family-signal"><div class="family-badges"><span class="family-age" data-family-status="'+r.status+'">'+esc(label)+'</span>'
       +(openToAll && label!=='All ages welcome'?'<span class="family-rule">All ages welcome</span>':'')
-      +(r.rule && r.status!=='adults-only'?'<span class="family-rule">'+esc(r.rule)+'</span>':'')
-      +(r.score!==null?'<span class="family-score">Kids Score <b>'+r.score+'/100</b></span>':'<span class="family-score">Kids Score: not rated</span>')+'</div>'
-      +'<p class="family-why">'+esc([r.admissionNote,r.visitorNote,r.reason].filter(Boolean).join(' '))+'</p>'
+      +(r.rule && r.status!=='adults-only' && label!==r.rule?'<span class="family-rule">'+esc(r.rule)+'</span>':'')
+      +(r.score!==null?'<span class="family-score">Kids Score <b>'+r.score+'/100</b></span>':compact?'':'<span class="family-score">Kids Score: not rated</span>')+'</div>'
+      +'<p class="family-why">'+esc([r.admissionNote,r.visitorNote,compact&&r.status==='unknown'?'':r.reason].filter(Boolean).join(' ').replace(/^[a-z]/,c=>c.toUpperCase()))+'</p>'
       +(full && (r.ageNote||r.rule||r.ageSource)?'<p class="family-why">'+esc(r.ageNote)+(r.ageNote&&r.rule?' · ':'')+(r.rule?'Admission rule from the event listing':'')+' <a href="'+esc(r.ageSource||r.source)+'" target="_blank" rel="noopener noreferrer">Check source ↗</a></p>':'')+'</div>';
   }
   return {assess,qualifies,badge};

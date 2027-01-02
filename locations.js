@@ -66,7 +66,13 @@
     if (!list) return;
     list.replaceChildren();
     const preview = new URLSearchParams(location.search).get('preview');
-    for (const {name,key,count} of cityCounts(items)) {
+    const more=document.getElementById('city-event-more');
+    const remaining=document.getElementById('city-event-remaining');
+    const limit=Number(list.dataset.cityLimit)||Infinity;
+    const cities=cityCounts(items); if(list.dataset.cityOrder!=='alpha')cities.sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name));
+    if(remaining)remaining.replaceChildren();
+    if(more){more.hidden=cities.length<=limit;more.querySelector('summary').textContent='Show all '+cities.length+' cities';more.ontoggle=()=>{more.querySelector('summary').textContent=more.open?'Show fewer cities':'Show all '+cities.length+' cities'};}
+    for (const [index,{name,key,count}] of cities.entries()) {
       const entry = document.createElement('li'), link = document.createElement('a'), badge = document.createElement('span');
       const params = new URLSearchParams({city:key});
       if (preview) params.set('preview',preview);
@@ -75,7 +81,7 @@
       badge.textContent = count;
       link.append(name, badge);
       entry.append(link);
-      list.append(entry);
+      (remaining&&index>=limit?remaining:list).append(entry);
     }
     const empty = document.getElementById('city-events-empty');
     if (empty) empty.hidden = list.children.length > 0;
@@ -85,8 +91,9 @@
   function topButton() {
     const button = document.getElementById('back-to-top');
     if (!button) return;
-    const toggle = () => { button.hidden = window.scrollY < 480; };
-    window.addEventListener('scroll', toggle, {passive:true});
+    let lastY=window.scrollY, rising=false;
+    const toggle = () => { const y=window.scrollY; if(y!==lastY)rising=y<lastY; lastY=y; const overDirectory=document.body.classList.contains('events-page') && [...document.querySelectorAll('.city-events,#event-directory')].some(el=>{const r=el.getBoundingClientRect();return r.top<innerHeight&&r.bottom>0}); button.hidden=y<480 || (document.body.classList.contains('events-page') && (!rising||overDirectory)); };
+    window.addEventListener('scroll', toggle, {passive:true});window.addEventListener('resize',toggle,{passive:true});
     toggle();
     button.addEventListener('click', () => {
       const heading = document.querySelector('main h1');

@@ -1,5 +1,24 @@
 [
   {
+    "id": "batch-tech:189e0925a5417e364fa727e6f77a598e37a63f39",
+    "type": "technology",
+    "date": "2027-01-02T01:22:46+00:00",
+    "title": "Faster homepage and Events browsing",
+    "description": "Mobile-first hero and search, fresh Weekend and Family picks, compact Next Up, scrolling filters, shared Saved counts, sorted expandable cities, grouped weekly directory, accessible Top control, simple email waitlist and verified event metadata.",
+    "baselineCommit": "189e0925a5417e364fa727e6f77a598e37a63f39",
+    "changedPaths": [
+      "app.js",
+      "assets/events-review.css",
+      "assets/mobile-navigation.css",
+      "assets/mobile-navigation.js",
+      "assets/weekend-edit/home.css",
+      "how-it-works.html",
+      "index.html",
+      "mood.html",
+      "styles.css"
+    ]
+  },
+  {
     "id": "batch-tech:92307d94f214e26f7061a97a7ab44ad2d07a8ee2",
     "type": "technology",
     "date": "2027-01-01T18:37:40+00:00",

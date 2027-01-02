@@ -917,3 +917,5 @@ body[data-view="compact"] #cards .group+.group{margin-top:14px}
 
 .mapnote{border-bottom:1px solid var(--line)}
 .mapnote #mapDirectoryJump{color:var(--text);font-weight:750;text-decoration:underline;text-underline-offset:2px}
+
+.city-event-more{margin-top:12px}.city-event-more[hidden]{display:none}.city-event-more summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:10px;color:var(--amber);font-weight:750;list-style:none}.city-event-more summary::-webkit-details-marker{display:none}.city-event-more summary::after{content:"+"}.city-event-more[open] summary::after{content:"−"}.city-event-more summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}

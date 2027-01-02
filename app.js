@@ -110,7 +110,7 @@
     return raw.filter(e => typeof e.start === 'string' && Number.isFinite(Date.parse(e.start)) && (!e.end || Number.isFinite(Date.parse(e.end)))).map((e) => {
       const start = new Date(e.start);
       const end = e.end ? new Date(e.end) : new Date(+start + DEFAULT_DURATION_MS);
-      return { ...e, _family: window.DFWFamily.assess(e), _start: start, _end: end, _keys: eventKeys(e), _today: today };
+      return { ...e, category: e.category === 'Outdoors' ? 'Outdoors & Nature' : e.category, _family: window.DFWFamily.assess(e), _start: start, _end: end, _keys: eventKeys(e), _today: today };
     }).filter((e) => !Number.isNaN(+e._start) && e._end >= t && e._keys.some((k) => keys.includes(k)))
       .map((e) => ({ ...e, _first: e._keys.find((k) => k >= today) || e._keys[0], _multi: e._keys.length > 1 }))
       .sort((a, b) => a._start - b._start);
@@ -159,7 +159,7 @@
     else if (next._first === today) when = `Today at ${F.time.format(next._start)}`;
     else if (next._first === addDays(today, 1)) when = `Tomorrow at ${F.time.format(next._start)}`;
     else when = `${F.wdLong.format(next._start)} at ${F.time.format(next._start)}`;
-    el.innerHTML = `<div class="nexthead"><strong>${selected ? 'Selected day' : 'Next up'}</strong><span>${esc(when)}</span></div>${ticket(next, true)}`;
+    el.innerHTML = `<div class="nexthead"><strong>${selected ? 'Selected day' : 'Next up'}</strong><span>${esc(when)}</span></div><article class="next-mini" data-id="${esc(next.id)}"><div class="next-mini-copy"><a href="/event/${encodeURIComponent(next.id)}">${esc(next.title)}</a><p>${esc(next.venue)} · ${esc(next.area)}</p></div><button type="button" class="save next-mini-save" data-save="${esc(next.id)}" aria-pressed="${window.DFWSaved.has(next.id)}" aria-label="${window.DFWSaved.has(next.id)?'Remove':'Save'} ${esc(next.title)}">${icon('heart')}</button></article>`;
   }
 
   /* ---------- day bar ---------- */
@@ -218,9 +218,9 @@
   }
 
   function renderSavedBadge() {
-    const n = state.events.filter((e) => window.DFWSaved.has(e.id)).length;
+    const n = window.DFWSaved.count();
     const b = $('savedCount');
-    b.hidden = n === 0;
+    b.hidden = false;
     b.textContent = n;
     const t = $('savedToggle');
     t.setAttribute('aria-pressed', String(state.savedOnly));
@@ -254,7 +254,7 @@
           <p>${icon('ticket')}<span>${esc(e.price || 'Check with the venue')}</span></p>
         </div>
         <p class="desc">${esc(e.description)}</p>
-        ${window.DFWFamily.badge(e)}
+        ${window.DFWFamily.badge(e,false,true)}
         <div class="actions">${details}${directions}${e.timeTBD ? '' : `<button type="button" class="btn" data-ics="${esc(e.id)}">${icon('cal')}Add to calendar</button>`}${window.DFWShare.button(e)}</div>
         ${window.DFWSaved.source(e)}
       </div>
@@ -300,7 +300,7 @@
       empty.hidden = false;
       const filtering = state.day !== 'all' || state.category !== 'all' || state.area !== 'all' || state.county !== 'all' || state.q || state.savedOnly || state.family || state.pets;
       empty.innerHTML = filtering
-        ? `<h3>Nothing matches yet</h3><p>${state.savedOnly ? 'You haven’t saved anything in this view.' : 'No verified listings fit these filters.'} Try another day or clear the filters.</p><button type="button" class="btn" data-clear>Clear filters</button>`
+        ? `<h3>Nothing matches yet</h3><p>${state.savedOnly ? 'No saved plans match these filters. Your other saved plans are still on the Saved page.' : 'No verified listings fit these filters.'} Try another day or clear the filters.</p><button type="button" class="btn" data-clear>Clear filters</button>`
         : `<h3>No plans posted yet</h3><p>The next listings haven’t been verified yet. The spots below are open any day.</p>`;
     } else {
       empty.hidden = true;
@@ -508,7 +508,12 @@
     ageSelect.addEventListener('change', () => {
       state.age=ageSelect.value; state.family=true; filterFamily(); syncLocation(); refreshListOnly();
     });
-    document.addEventListener('dfw-saves-changed', () => { if(state.events.length) {renderHero();renderSavedBadge();renderList();} });
+    document.addEventListener('dfw-saves-changed', () => { renderSavedBadge(); if(state.events.length) {renderHero();renderDays();renderChips();renderList();} });
+    renderSavedBadge();
+    const sortCities=order=>{const list=$('city-event-links');list.dataset.cityOrder=order;$('citySortVolume').setAttribute('aria-pressed',String(order==='volume'));$('citySortAlpha').setAttribute('aria-pressed',String(order==='alpha'));loc.showCities(list,state.events);};
+    $('citySortVolume')?.addEventListener('click',()=>sortCities('volume'));$('citySortAlpha')?.addEventListener('click',()=>sortCities('alpha'));
+    if(state.area!=='all'||state.county!=='all'||state.family||state.pets) $('moreFilters').open=true;
+    if(location.hash==='#event-directory') $('eventDirectoryDetails').open=true;
     $('pagination')?.addEventListener('click', ev => {
       const target = ev.target.closest('[data-page]');
       if (!target) return;

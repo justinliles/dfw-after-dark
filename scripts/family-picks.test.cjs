@@ -57,3 +57,11 @@ test('maximum score is 100 when every category is confirmed',()=>{
  const row={...d,description:d.description+' Wheelchair accessible; advance registration required.'};
  assert.equal(assess(row).score,100);
 });
+
+test('free admission and a required reservation never imply walk-in access',()=>{
+ const row=require('../data/events.json').find(e=>e.id==='fort-worth-carter-print-party-2027-01-02');
+ const r=assess(row),html=badge(row,true);
+ assert.equal(r.status,'recommended');assert.equal(r.min,6);assert.equal(r.max,12);
+ assert.match(html,/free with required reservation/);assert.doesNotMatch(html,/walk-in access/);
+ assert.match(assess(d).reason,/free admission/);assert.doesNotMatch(assess(d).reason,/walk-in/);
+});
